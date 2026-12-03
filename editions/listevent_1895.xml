@@ -1023,7 +1023,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12698,6 +12698,7 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb42232.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666a8f97cd334071f7e42797</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950521&amp;seite=1#burgtheater-macbeth</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb42232.html</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
@@ -18237,6 +18238,7 @@
           <eventName n="Veranstaltung">Veranstaltungsbesuch im Ronacher, 1.10.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/585719/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb585719.html</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb585719.html</idno>
           <listBibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>

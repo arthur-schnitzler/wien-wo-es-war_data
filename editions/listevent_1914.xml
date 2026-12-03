@@ -1837,6 +1837,85 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625984" when-iso="1914-01-28">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 28.1.1914</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625984/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/66-vorlesung-am-28011914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb386103">Das Leben nach dem Leitartikel</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386106">Gralsjünger</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386115">Der Bittner und die Bande</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386196">[Das Denkmal eines Schauspielers]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381416">[Schrecken der Unsterblichkeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382605">Ein Fiebertraum</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384762">Wiener Faschingsleben 1913</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386121">Der Sieg des Walzers über den Tango</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386124">Aus dem dunkelsten Österreich</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386130">Das hätte ich nicht erfinden können</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383299">[Die neue Art des Schimpfens]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386169">Ich habe ihn gefunden</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383143">Wahrung berechtigter Interessen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384936">Mitteilungen aus unterrichteten Kreisen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474553" when-iso="1914-01-29">
           <eventName n="Theateraufführung">Aufführung von Die Jüdin von Toledo, 29.1.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474553/</idno>
@@ -4619,7 +4698,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5553,6 +5632,37 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb626028" when-iso="1914-03-11">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 11.3.1914</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626028/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/71-vorlesung-am-11031914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb386169">Ich habe ihn gefunden</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386250">Wie in Deutschland die Unsittlichkeit zustandekommt und wie die Sitte spricht</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -8063,7 +8173,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8381,6 +8491,41 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb626062" when-iso="1914-04-22">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 22.4.1914</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626062/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/77-vorlesung-am-22041914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb384210">[Momentaufnahmen]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381980">[KARL KRAUS: Der Traum ein Wiener Leben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386574">[Der Gipfel der Schamlosigkeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
               </location>
             </place>
           </listPlace>
@@ -9158,7 +9303,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -9819,7 +9964,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10566,6 +10711,37 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb626068" when-iso="1914-05-27">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 27.5.1914</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626068/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/78-vorlesung-am-27051914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385908">[Der Neger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382632">[KARL KRAUS: Der Blitz hat sie getroffen, zerschmettert sind sie, nicht gedacht sollen sie werden]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474976" when-iso="1914-05-28">
           <eventName n="Theateraufführung">Aufführung von Der Traum ein Leben, 28.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474976/</idno>
@@ -11219,7 +11395,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -11369,6 +11545,34 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb626073" when-iso="1914-06-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.6.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb29302">Wiener Tierschutz-Verein</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626073/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/79-vorlesung-am-09061914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -13836,6 +14040,34 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb626077" when-iso="1914-11-19">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 19.11.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb625454">Rekonvaleszenzhäuser</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626077/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/80-vorlesung-am-19111914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb579063" when-iso="1914-11-20">
           <eventName n="Opernaufführung">Aufführung von Hernani, 20.11.1914</eventName>
           <note type="listorg">
@@ -14998,6 +15230,27 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb626081" when-iso="1914-12-16">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 16.12.1914</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626081/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/81-vorlesung-am-16121914</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb516">Musikverein</placeName>
+              <location>
+                <geo>48,201265597319 16,372564182283</geo>
               </location>
             </place>
           </listPlace>

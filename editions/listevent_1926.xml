@@ -138,6 +138,31 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628709" when-iso="1926-01-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.1.1926</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb625475">St. Anna Kinderspital</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628709/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/362-vorlesung-am-01011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210792" when-iso="1926-01-02">
           <eventName n="Filmvorführung">Filmvorführung von Die Frau für vierundzwanzig Stunden, 2.1.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210792/</idno>
@@ -423,6 +448,37 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628713" when-iso="1926-01-03">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 3.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628713/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/363-vorlesung-am-03011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb393497">[Silvesterruf an die Welt]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397701">[Sie haben andere Sorgen]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -813,6 +869,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628718" when-iso="1926-01-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628718/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/364-vorlesung-am-06011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb397024">[Der konfuse Zauberer]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210794" when-iso="1926-01-07">
           <eventName n="Filmvorführung">Filmvorführung von Die Frau im Feuer, 7.1.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210794/</idno>
@@ -1184,6 +1264,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628722" when-iso="1926-01-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628722/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/365-vorlesung-am-09011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30595">Maß für Maß. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -1874,6 +1978,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628765" when-iso="1926-01-14">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 14.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628765/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/368-vorlesung-am-14011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb33043">Und Pippa tanzt!</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb186152" when-iso="1926-01-15">
           <eventName n="Probe">Probe von Komödie der Worte, 15.1.1926</eventName>
           <note type="listorg">
@@ -2149,6 +2277,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628769" when-iso="1926-01-16">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 16.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628769/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/369-vorlesung-am-16011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31943">Der Biberpelz. Eine Diebskomödie</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -2750,6 +2902,34 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628773" when-iso="1926-01-21">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 21.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628773/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/370-vorlesung-am-21011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29827">Die Weber. Schauspiel aus den vierziger Jahren</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397439">Die letzten Tage der Menschheit</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb488623" when-iso="1926-01-22">
           <eventName n="Theateraufführung">Aufführung von Der Liebhaber, 22.1.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/488623/</idno>
@@ -3087,6 +3267,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628778" when-iso="1926-01-24">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 24.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628778/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/371-vorlesung-am-24011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29827">Die Weber. Schauspiel aus den vierziger Jahren</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625075">Neuer Sofiensaal</placeName>
             </place>
           </listPlace>
         </event>
@@ -3508,6 +3712,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628782" when-iso="1926-01-28">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 28.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628782/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/372-vorlesung-am-28011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31623">König Lear. Trauerspiel in fünf Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb488677" when-iso="1926-01-29">
           <eventName n="Theateraufführung">Aufführung von Einen Jux will er sich machen, 29.1.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/488677/</idno>
@@ -3682,6 +3910,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628786" when-iso="1926-01-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.1.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628786/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/373-vorlesung-am-30011926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -5361,6 +5607,24 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628789" when-iso="1926-02-14">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 14.2.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628789/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/374-vorlesung-am-14021926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb488803" when-iso="1926-02-15">
           <eventName n="Theateraufführung">Aufführung von Unverhofft, 15.2.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/488803/</idno>
@@ -5970,6 +6234,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628792" when-iso="1926-02-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.2.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628792/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/375-vorlesung-am-20021926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb54326">Blaubart. Komische Operette in vier Bildern</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb488833" when-iso="1926-02-21">
           <eventName n="Theateraufführung">Aufführung von Onkel Toni, 21.2.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/488833/</idno>
@@ -6434,6 +6725,27 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628796" when-iso="1926-02-24">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 24.2.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628796/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/376-vorlesung-am-24021926-fuer-die-schueler-des-realgymnasiums-wien-i-stubenbastei-6-8</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb563">Saal des Niederösterreichischen Gewerbevereins</placeName>
+              <location>
+                <geo>48,20185 16,36327</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb488869" when-iso="1926-02-25">
           <eventName n="Theateraufführung">Aufführung von Candida, 25.2.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/488869/</idno>
@@ -6505,6 +6817,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628799" when-iso="1926-02-25">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 25.2.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628799/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/377-vorlesung-am-25021926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb185814">Troilus und Cressida. Drama in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -6958,6 +7294,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628803" when-iso="1926-03-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628803/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/378-vorlesung-am-01031926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb32850">Der böse Geist Lumpacivagabundus oder Das liederliche Kleeblatt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210367" when-iso="1926-03-02">
           <eventName n="Opernaufführung">Aufführung von Hochzeit im Fasching, 2.3.1926</eventName>
           <note type="listorg">
@@ -7309,6 +7669,37 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628807" when-iso="1926-03-04">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 4.3.1926</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb37625">Hietzinger Bezirksbücherei</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628807/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/379-vorlesung-am-04031926-fuer-die-unterrichtsorganisation-hietzing-wien-xiii</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31943">Der Biberpelz. Eine Diebskomödie</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625081">Saal »Zum Weissen Engel«</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210805" when-iso="1926-03-05">
           <eventName n="Filmvorführung">Filmvorführung von Liebe macht blind, 5.3.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210805/</idno>
@@ -7499,6 +7890,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628812" when-iso="1926-03-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628812/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/380-vorlesung-am-06031926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb81057">Datterich. Lokalposse in acht Bildern</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -7940,6 +8355,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628816" when-iso="1926-03-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628816/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/381-vorlesung-am-09031926-fuer-die-schueler-des-realgymnasiums-wien-i-stubenbastei-6-8</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77428">Die schlimmen Buben in der Schule</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb563">Saal des Niederösterreichischen Gewerbevereins</placeName>
+              <location>
+                <geo>48,20185 16,36327</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210807" when-iso="1926-03-10">
           <eventName n="Filmvorführung">Filmvorführung von Into the Net, 10.3.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210807/</idno>
@@ -8115,6 +8557,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628820" when-iso="1926-03-11">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 11.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628820/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/382-vorlesung-am-11031926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -8439,6 +8899,49 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628823" when-iso="1926-03-14">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 14.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628823/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/250-wiener-vorlesung-am-14031926-383</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb397878">[Kerr in Paris]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397941">Eine fatale Verwechslung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384978">Pfleget den Fremdenverkehr</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397984">[Verkürzte Achtung]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397993">[Der Nichtgenannte]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -8981,6 +9484,34 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628831" when-iso="1926-03-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628831/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/384-vorlesung-am-20031926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb33043">Und Pippa tanzt!</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb50709">Traumtheater</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb489022" when-iso="1926-03-21">
           <eventName n="Theateraufführung">Aufführung von Der Querulant, 21.3.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/489022/</idno>
@@ -9203,6 +9734,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628836" when-iso="1926-03-22">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 22.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628836/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/385-vorlesung-am-22031926-fuer-den-arbeiter-und-arbeiterinnen-bildungsverein-bildungshort</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb419693">Der Revisor</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625071">Konzertsaal »Zum Auge Gottes«</placeName>
             </place>
           </listPlace>
         </event>
@@ -9504,6 +10059,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628840" when-iso="1926-03-25">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 25.3.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628840/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/386-vorlesung-am-25031926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb50712">Traumstück</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -10726,6 +11305,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628844" when-iso="1926-04-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.4.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628844/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/387-vorlesung-am-06041926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb54326">Blaubart. Komische Operette in vier Bildern</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb250291" when-iso="1926-04-07">
           <eventName n="Feier">Empfang zur Feier des 150-jährigen Bestehens des Burgtheaters, 7.4.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/250291/</idno>
@@ -11104,6 +11707,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628848" when-iso="1926-04-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.4.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628848/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/388-vorlesung-am-09041926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -11518,6 +12139,70 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628851" when-iso="1926-04-12">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 12.4.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628851/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/389-vorlesung-am-12041926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb394725">[In diesem Land]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380762">[Das Ehrenkreuz. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393103">Erzherzog Friedrich</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb88146">Die Raben</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393819">[Im Untergang]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb394815">[Definitionen]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397039">[Optimismus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb394370">[Inschrift]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397102">Bekessys Sendung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393816">[Reklamefahrten zur Hölle]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb50712">Traumstück</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb624987">Festsaal des Kaufmännischen Vereinshauses</placeName>
             </place>
           </listPlace>
         </event>
@@ -20141,6 +20826,54 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628902" when-iso="1926-08-03">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 3.8.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628902/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/395-vorlesung-am-03081926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb397265">Die Stunde</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625079">Renaissance-Bühne</placeName>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628906" when-iso="1926-08-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.8.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628906/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/396-vorlesung-am-09081926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb397265">Die Stunde</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625079">Renaissance-Bühne</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb489682" when-iso="1926-09-01">
           <eventName n="Theateraufführung">Aufführung von Mädel von heute, 1.9.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/489682/</idno>
@@ -23664,6 +24397,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628910" when-iso="1926-10-10">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 10.10.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628910/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/397-vorlesung-am-10101926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb54326">Blaubart. Komische Operette in vier Bildern</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb489931" when-iso="1926-10-11">
           <eventName n="Theateraufführung">Aufführung von Mädel von heute, 11.10.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/489931/</idno>
@@ -25095,6 +25855,109 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628914" when-iso="1926-10-24">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 24.10.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628914/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/398-vorlesung-am-24101926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb398562">[Zum Geburtstag der Republik]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384099">Weg damit!</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398788">[Das Hiesige]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398791">[Zur Aufhebung des Fremdenverkehrs]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398482">Was man für die Reise unter besonderen Umständen braucht</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398914">Um einem dringenden Bedürfnis abzuhelfen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398182">Die weiland Huren</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398527">Die braven Buben in der Schule</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398284">Wenn ich ein Wachauer Dirndl wär</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398491">[Kippchen und Wippchen (Aus einer Bildersammlung)]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398227">Unser neuer Roman</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398248">Allerlei Demonstranten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398314">Vor dem Café Zentral</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398773">[Winke für die Schwangerschaft]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398702">[Das Unmögliche]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398392">[Was Shakespeare dazu sagt]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398705">[Zum Schauspieler nicht befähigt]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398559">[Reflex der Eitelkeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398782">Kopflose Welt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398565">[Ein Bübchenstreich]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb490027" when-iso="1926-10-25">
           <eventName n="Theateraufführung">Aufführung von Das grobe Hemd, 25.10.1926</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/490027/</idno>
@@ -25933,6 +26796,33 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628937" when-iso="1926-11-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.11.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628937/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/399-vorlesung-am-01111926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb76820">Coriolanus</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -27935,6 +28825,57 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb628941" when-iso="1926-11-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.11.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628941/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/400-vorlesung-am-20111926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb384099">Weg damit!</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381980">[KARL KRAUS: Der Traum ein Wiener Leben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398788">[Das Hiesige]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb389655">[Die Fundverheimlichung]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb88146">Die Raben</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383955">[Weiße Frau und schwarzer Mann]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398917">[Ich und wir]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210386" when-iso="1926-11-21">
           <eventName n="Theateraufführung">Aufführung von Dorothea Angermann, 21.11.1926</eventName>
           <note type="listorg">
@@ -29828,6 +30769,33 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb628951" when-iso="1926-12-10">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 10.12.1926</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/628951/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/401-vorlesung-am-10121926</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb56987">Die Großherzogin von Gerolstein</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>

@@ -4237,7 +4237,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5359,7 +5359,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -11158,7 +11158,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13901,7 +13901,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18148,6 +18148,27 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2167">Salten, Felix</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb10815">Bahr, Hermann</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2618">Ganz, Hugo</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb11670">Herzka, Julius</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb12101">Loewy, Siegfried</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2150">Bauer, Julius</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -18249,7 +18270,7 @@
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
             <person role="hat teilnehmend">
-              <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+              <persName key="pmb2173">Schnitzler, Olga</persName>
             </person>
           </listPerson>
           <listPlace>

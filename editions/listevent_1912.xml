@@ -2720,6 +2720,50 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625625" when-iso="1912-02-05">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 5.2.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625625/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/20-vorlesung-am-05021912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb383221">Der kleine Brockhaus</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383308">Morgen jährt sich</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383143">Wahrung berechtigter Interessen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383368">Schlichte Worte</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383362">Jene elegant gekleidete Dame</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383419">Vision vom Wagentürlaufmacher</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb239102" when-iso="1912-02-06">
           <eventName n="Probe">Probe von Marionetten, 6.2.1912</eventName>
           <note type="listorg">
@@ -4782,6 +4826,70 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625680" when-iso="1912-03-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.3.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625680/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/24-vorlesung-am-06031912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb379702">[Fahrende Sänger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381926">[KARL KRAUS: Rhythmus eines österreichischen Sommers]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383485">Blutiger Ausgang einer Faschingsunterhaltung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383254">Ein sympathischer Dichter</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383434">Wie man deutsche Sänger behandelt, da hört sich alles auf</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383455">Wie?</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383458">Wenn ich einmal</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383449">Nicht kennen lernen möchte ich</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383536">Ich rufe die Rettungsgesellschaft</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380762">[Das Ehrenkreuz. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383368">Schlichte Worte</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625083">Saal der Kleinen Bühne</placeName>
             </place>
           </listPlace>
         </event>
@@ -9232,6 +9340,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625697" when-iso="1912-05-02">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 2.5.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625697/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/26-vorlesung-am-02051912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385536">Frühere Verhältnisse</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb516">Musikverein</placeName>
+              <location>
+                <geo>48,201265597319 16,372564182283</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb473011" when-iso="1912-05-03">
           <eventName n="Theateraufführung">Aufführung von Wenn das Herz spricht (Le cœur dispose), 3.5.1912</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473011/</idno>
@@ -10734,6 +10869,77 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625716" when-iso="1912-05-23">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 23.5.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625716/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/28-vorlesung-am-23051912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb381980">[KARL KRAUS: Der Traum ein Wiener Leben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383368">Schlichte Worte</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381962">Der Deutlichkeit halber</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382383">Zweiunddreißig Minuten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382957">Angesichts</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382593">Ein Satz</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383620">Grüß Gott, Doktor</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383758">In Wien wird »Der Mensch« ausgestellt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383143">Wahrung berechtigter Interessen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383536">Ich rufe die Rettungsgesellschaft</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383761">Interview mit einem sterbenden Kind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380762">[Das Ehrenkreuz. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb473071" when-iso="1912-05-24">
           <eventName n="Theateraufführung">Aufführung von Die Makkabäer, 24.5.1912</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473071/</idno>
@@ -11560,6 +11766,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625731" when-iso="1912-06-04">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 4.6.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625731/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/29-vorlesung-am-04061912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625069">Hörsaal des Anatomischen Instituts</placeName>
             </place>
           </listPlace>
         </event>
@@ -16594,6 +16818,37 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625734" when-iso="1912-10-15">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 15.10.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625734/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/30-vorlesung-am-15101912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb384144">[Der Ton]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383955">[Weiße Frau und schwarzer Mann]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb516">Musikverein</placeName>
+              <location>
+                <geo>48,201265597319 16,372564182283</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb473320" when-iso="1912-10-16">
           <eventName n="Theateraufführung">Aufführung von Sommer, 16.10.1912</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473320/</idno>
@@ -18420,6 +18675,37 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625739" when-iso="1912-11-11">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 11.11.1912</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625739/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/31-vorlesung-am-11111912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb377242">[Das Lied vom armen Kind. Von Frank Wedekind]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384996">Landpartie</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
               </location>
             </place>
           </listPlace>
@@ -21332,6 +21618,44 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625758" when-iso="1912-12-18">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 18.12.1912</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb341972">Österreichische Gesellschaft vom Roten Kreuz</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625758/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/35-vorlesung-am-18121912</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb384438">[Untergang der Welt durch schwarze Magie]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384657">[Herbstzeitlosen oder: Heimkehr der Sieger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>

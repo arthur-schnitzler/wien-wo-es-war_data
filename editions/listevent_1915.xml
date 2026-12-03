@@ -1910,6 +1910,100 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb626084" when-iso="1915-02-13">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 13.2.1915</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb37587">Fürsorge für erblindete und invalide Soldaten</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626084/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/82-vorlesung-am-13021915</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb384090">Was fällt Ihnen ein, wir werden doch nicht bitten!</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384933">Verzicht ernster Männer auf die Erfüllung schwerer Berufspflicht</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384561">[Und in Kriegszeiten]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385788">Ischl und die Umgebung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386124">Aus dem dunkelsten Österreich</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383970">Auf der Suche nach Fremden</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383368">Schlichte Worte</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382593">Ein Satz</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381962">Der Deutlichkeit halber</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385749">Wir haben es besser</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386718">Das Grauen wächst</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386616">Eine Schiffskatastrophe — wer ist gerettet?</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384762">Wiener Faschingsleben 1913</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380855">[Das Erdbeben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386286">Jetzt ist die Zeit</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387138">Ein Ruf, der bis ans Ende der Zeit dringt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb183662" when-iso="1915-02-14">
           <eventName n="Liederkonzert">Konzert Olga Schnitzler, 14.2.1915</eventName>
           <note type="listorg">
@@ -5961,7 +6055,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30027">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -11546,6 +11640,56 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb626104" when-iso="1915-10-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.10.1915</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="in Bezug zu">
+                <orgName key="pmb625462">Saalbedienstete des Wiener Konzerthauses</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626104/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/83-vorlesung-am-30101915</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb387207">Die wackre Schalek forcht sich nit</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387237">Der seelische Aufschwung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387279">Zur Musterung empfohlen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387372">[Schweigen, Wort und Tat]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387300">Die Nebensache</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb475669" when-iso="1915-10-31">
           <eventName n="Theateraufführung">Aufführung von Komödie der Worte, 31.10.1915</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/475669/</idno>
@@ -14400,6 +14544,61 @@
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
               <location>
                 <geo>48,210333 16,361139</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb626113" when-iso="1915-12-21">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 21.12.1915</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/626113/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/84-vorlesung-am-21121915</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb387468">Diana-Kriegs-Schokolade</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383221">Der kleine Brockhaus</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387444">Kinder und Vögel sagen die Wahrheit</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387546">[Abschied und Wiederkehr]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387732">[Sonnenthal]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387519">[Elegie auf den Tod eines Lautes]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387336">[Dialog der Geschlechter]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb387333">[Eeextraausgabeee —!]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>

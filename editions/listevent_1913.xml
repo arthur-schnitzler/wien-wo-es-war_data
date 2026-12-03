@@ -2240,6 +2240,41 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625775" when-iso="1913-02-07">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 7.2.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625775/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/39-vorlesung-am-07021913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb381146">[Die chinesische Mauer. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380855">[Das Erdbeben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383299">[Die neue Art des Schimpfens]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb473683" when-iso="1913-02-08">
           <eventName n="Theateraufführung">Aufführung von Das Paar nach der Mode, 8.2.1913</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473683/</idno>
@@ -4345,7 +4380,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4397,7 +4432,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4568,6 +4603,45 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625809" when-iso="1913-03-10">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 10.3.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625809/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/45-vorlesung-am-10031913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb381926">[KARL KRAUS: Rhythmus eines österreichischen Sommers]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb379702">[Fahrende Sänger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382987">Der Grubenhund</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383955">[Weiße Frau und schwarzer Mann]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
               </location>
             </place>
           </listPlace>
@@ -6719,6 +6793,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/510957/</idno>
           <idno type="URL" subtype="spielplan-oper">https://www.mdw.ac.at/imi/operapolitics/spielplan-wiener-oper/web/opus/145#pmb510957</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=ope&amp;datum=19130413&amp;seite=1#oper-goetterdaemmerung</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb510957.html</idno>
           <listBibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
@@ -6931,6 +7006,65 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625821" when-iso="1913-04-16">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 16.4.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625821/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/47-vorlesung-am-16041913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385197">[Warnung vor der Unsterblichkeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383485">Blutiger Ausgang einer Faschingsunterhaltung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384978">Pfleget den Fremdenverkehr</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384954">Der Wirrwarr</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382792">Fiebertraum im Sommerschlaf</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384762">Wiener Faschingsleben 1913</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385107">[Die europäische Kultur hält ihren Einzug]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381002">[Die Schuldigkeit. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383143">Wahrung berechtigter Interessen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb473869" when-iso="1913-04-17">
           <eventName n="Theateraufführung">Aufführung von Die Nibelungen (Hebbel), 17.4.1913</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473869/</idno>
@@ -6941,7 +7075,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -7506,7 +7640,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8225,6 +8359,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/510963/</idno>
           <idno type="URL" subtype="spielplan-oper">https://www.mdw.ac.at/imi/operapolitics/spielplan-wiener-oper/web/opus/140#pmb510963</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=ope&amp;datum=19130505&amp;seite=1#oper-tristan-und-isolde</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb510963.html</idno>
           <listBibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
@@ -8672,7 +8807,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -9352,6 +9487,101 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625833" when-iso="1913-05-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.5.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625833/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/48-vorlesung-am-20051913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385239">Das Schiff der Kultur</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385266">Die Fahrt verlief ohne Zwischenfall</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385452">Militanten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385248">Das kommt von den Vorurteilen, ich bin auch so</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385383">Geheime Verhandlungen mit Zulassung der Presse</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385386">Öffentliche Verhandlungen mit Ausschluß der Presse</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383788">Stadtverordnete besuchen Gemeinderäte</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381980">[KARL KRAUS: Der Traum ein Wiener Leben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385296">Jean Paul und die Nachwelt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384978">Pfleget den Fremdenverkehr</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385191">Das Vaterland ruft</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385470">Andauernde Entspannung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381812">Das ist so allgemein bekannt …</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385401">Der Herausgeber</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384141">[Die Kinder der Zeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384558">Die Berufe und das Strafausmaß</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383143">Wahrung berechtigter Interessen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381002">[Die Schuldigkeit. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb252904">Beethoven-Saal</placeName>
+              <location>
+                <geo>48,210615 16,365541</geo>
               </location>
             </place>
           </listPlace>
@@ -10225,7 +10455,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10437,7 +10667,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10645,7 +10875,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10969,7 +11199,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -11618,7 +11848,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12525,7 +12755,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12918,7 +13148,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12970,7 +13200,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14089,6 +14319,97 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625854" when-iso="1913-09-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.9.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625854/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/49-vorlesung-am-30091913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385545">Wofür man sich erschießt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385482">Noch immer</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385749">Wir haben es besser</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385653">Die Fibel der Großen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385722">Ein Dolmetsch, den man übersetzen muß</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385686">Einen Treffer</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385425">Karpath</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385644">Begleiterscheinungen der Cholera</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385788">Ischl und die Umgebung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385776">Wie? Das schreibt ein Weib?</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385719">Das europäische Konzert</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385590">Es sind ihrer fünf</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385785">Wie alljährlich so auch heuer</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385737">Was höre ich?</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385677">Gedanken</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385680">Erlässe</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385614">[Eine Prostituierte ist ermordet worden]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -15911,6 +16232,41 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625877" when-iso="1913-10-22">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 22.10.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625877/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/51-vorlesung-am-22101913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385803">[Der Löwenkopf oder Die Gefahren der Technik]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385908">[Der Neger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381002">[Die Schuldigkeit. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>
@@ -18065,6 +18421,73 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb625898" when-iso="1913-11-19">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 19.11.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625898/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/57-vorlesung-am-19111913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb385941">Die Sprache der Konzertagentur</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385956">Verleihungen und Ernennungen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb382672">Dryaden gesucht</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384039">In Ischl</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385896">Die Berge, die Eltern und die Gefahren</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385938">Das Organ des Auswärtigen Amtes</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385992">Representative men</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385908">[Der Neger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385905">Die mit dem Tod intim sind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385953">Kompagnons</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386013">Der Mißgriff</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209704" when-iso="1913-11-20">
           <eventName n="Konzert">Richard Strauss-Konzert des Vereins Wiener Tonkünstler, 20.11.1913</eventName>
           <note type="listorg">
@@ -20126,7 +20549,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20178,7 +20601,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20320,6 +20743,85 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb625945" when-iso="1913-12-16">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 16.12.1913</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625945/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/62-vorlesung-am-16121913</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb383221">Der kleine Brockhaus</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386025">Die Maitre</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381794">Eine Kollektion Ansichtskarten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385743">Die Tugenden</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384903">Nicht mehr zu unterscheiden</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381812">Das ist so allgemein bekannt …</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386055">Ein unberufener Kritiker</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386013">Der Mißgriff</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb386058">Non scholae, sed vitae</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb384141">[Die Kinder der Zeit]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385959">[Ich soll Novist werden?]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb385929">[Tod und Tango]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb380762">[Das Ehrenkreuz. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb383955">[Weiße Frau und schwarzer Mann]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>

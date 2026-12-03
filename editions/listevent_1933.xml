@@ -312,6 +312,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630326" when-iso="1933-01-02">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 2.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630326/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/648-vorlesung-am-02011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb76822">Die lustigen Weiber von Windsor</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb501953" when-iso="1933-01-03">
           <eventName n="Theateraufführung">Aufführung von Verstehen wir uns?, 3.1.1933</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/501953/</idno>
@@ -664,6 +688,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630330" when-iso="1933-01-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630330/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/649-vorlesung-am-06011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb398515">Verlorne Liebesmüh</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -1093,6 +1141,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630334" when-iso="1933-01-11">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 11.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630334/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/650-vorlesung-am-11011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30595">Maß für Maß. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -1584,6 +1656,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630338" when-iso="1933-01-16">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 16.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630338/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/651-vorlesung-am-16011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb185814">Troilus und Cressida. Drama in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb502037" when-iso="1933-01-17">
           <eventName n="Theateraufführung">Aufführung von Verstehen wir uns?, 17.1.1933</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/502037/</idno>
@@ -1884,6 +1980,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630342" when-iso="1933-01-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630342/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/652-vorlesung-am-20011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb76821">The Winters Tale</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -2381,6 +2501,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630346" when-iso="1933-01-25">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 25.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630346/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/653-vorlesung-am-25011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb370741">HEINRICH IV.</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -2883,6 +3027,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630350" when-iso="1933-01-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.1.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630350/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/654-vorlesung-am-30011933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb76820">Coriolanus</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb502130" when-iso="1933-01-31">
           <eventName n="Theateraufführung">Aufführung von Anatol, 31.1.1933</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/502130/</idno>
@@ -3212,6 +3380,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630354" when-iso="1933-02-03">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 3.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630354/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/655-vorlesung-am-03021933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb419167">Antonius und Kleopatra</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -3681,6 +3873,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630365" when-iso="1933-02-08">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 8.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630365/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/658-vorlesung-am-08021933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -4172,6 +4382,24 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630368" when-iso="1933-02-13">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 13.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630368/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/659-vorlesung-am-13021933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb502214" when-iso="1933-02-14">
           <eventName n="Theateraufführung">Aufführung von Bargeld lacht, 14.2.1933</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/502214/</idno>
@@ -4472,6 +4700,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630371" when-iso="1933-02-17">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 17.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630371/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/660-vorlesung-am-17021933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -4939,6 +5185,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630374" when-iso="1933-02-22">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 22.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630374/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/661-vorlesung-am-22021933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31623">König Lear. Trauerspiel in fünf Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -5463,6 +5733,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630378" when-iso="1933-03-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.3.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630378/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/662-vorlesung-am-01031933</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31897">The Taming of the Shrew</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -12881,7 +13175,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13154,7 +13448,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13290,7 +13584,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13527,7 +13821,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13759,7 +14053,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14326,7 +14620,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14459,7 +14753,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14659,7 +14953,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14827,7 +15121,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14975,7 +15269,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -15056,7 +15350,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -24700,7 +24994,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -25055,7 +25349,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb34235">Die Nibelungen. Ein deutsches Trauerspiel</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

@@ -861,6 +861,18 @@
             <person role="hat teilnehmend">
               <persName key="pmb10863">Beer-Hofmann, Richard</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11981">Kramer, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8246">Klitsch, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11394">Galafrès, Elsa Marguerite</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -12455,7 +12467,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420620">Gespenster</title>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20093,6 +20105,12 @@
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2173">Schnitzler, Olga</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb10860">Beer-Hofmann, Paula</persName>
             </person>
           </listPerson>
           <listPlace>

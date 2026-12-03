@@ -5706,7 +5706,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420408">Ein Volksfeind</title>
+              <title key="pmb30445">Ein Volksfeind</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -6476,6 +6476,38 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630647" when-iso="1894-02-25">
+          <eventName n="Private Lesung">Private Lesung von Alkestis; [Novellette], 25.2.1894</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630647/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb76471">Alkestis. Ein Trauerspiel nach Euripides</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11740">Hofmannsthal, Hugo von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb190427">Wollzeile 15 (»Berthahof«)</placeName>
+              <location>
+                <geo>48,208656 16,375924</geo>
               </location>
             </place>
           </listPlace>
@@ -8091,7 +8123,7 @@
           </listPlace>
         </event>
         <event xml:id="pmb456318" when-iso="1894-03-11">
-          <eventName n="Theateraufführung">Aufführung von Die Nibelungen (Hebbel), 11.3.1894</eventName>
+          <eventName n="Theateraufführung">Aufführung von Der gehörnte Siegfried; Siegfrieds Tod, 11.3.1894</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/456318/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6669412acd334071f7c94235</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18940311&amp;seite=2#burgtheater-die-nibelungen-hebbel</idno>
@@ -8100,7 +8132,11 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34235">Die Nibelungen</title>
+              <title key="pmb630630">Der gehörnte Siegfried. Vorspiele in einem Akt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb630637">Siegfrieds Tod. Trauerspiel in fünf Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18901,7 +18937,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34370">Fürst Malachoff</title>
+              <title key="pmb34370">Fürst Malachoff. Singspiel in drei Akten frei nach dem Französischen</title>
               <note type="relation-type">ist Premiere von</note>
             </bibl>
           </listBibl>
@@ -18968,6 +19004,27 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630664" when-iso="1894-09-22">
+          <eventName n="Generalprobe">Generalprobe von Fürst Malachoff, 2[2?].9.1894</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630664/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb34370">Fürst Malachoff. Singspiel in drei Akten frei nach dem Französischen</title>
+              <note type="relation-type">ist Generalprobe von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>

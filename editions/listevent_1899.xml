@@ -13044,6 +13044,7 @@
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66701823cd334071f753a1bc</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18990527&amp;seite=1#burgtheater-der-richter-von-zalamea</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18990527&amp;seite=1#burgtheater-der-richter-von-zalamea-2</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb49056.html</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
@@ -21715,7 +21716,7 @@
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
-                <orgName key="pmb42491">Alexander Rosé Concertbüro</orgName>
+                <orgName key="pmb42491">Concert-Bureau Alexander Rosé</orgName>
               </org>
             </listOrg>
           </note>

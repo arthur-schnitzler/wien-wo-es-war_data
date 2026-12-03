@@ -159,6 +159,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630147" when-iso="1932-01-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.1.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630147/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/606-vorlesung-am-01011932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb206841">Vert-vert</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb500009" when-iso="1932-01-02">
           <eventName n="Theateraufführung">Aufführung von Herr Etin erlebt Paris, 2.1.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/500009/</idno>
@@ -2556,6 +2580,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630164" when-iso="1932-01-26">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 26.1.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630164/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/610-vorlesung-am-26011932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb56987">Die Großherzogin von Gerolstein</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb500201" when-iso="1932-01-27">
           <eventName n="Theateraufführung">Aufführung von Die Grillen (Marbach), 27.1.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/500201/</idno>
@@ -2886,6 +2934,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630168" when-iso="1932-01-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.1.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630168/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/611-vorlesung-am-30011932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb362505">Madame l'Archiduc</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb500228" when-iso="1932-01-31">
           <eventName n="Theateraufführung">Aufführung von Spiel im Schloß, 31.1.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/500228/</idno>
@@ -3106,6 +3178,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630172" when-iso="1932-02-02">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 2.2.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630172/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/612-vorlesung-am-02021932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb402267">[Perichole]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -3448,6 +3544,42 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630176" when-iso="1932-02-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.2.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630176/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/613-vorlesung-am-06021932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb392316">[Die Ballade vom Papagei]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402768">[Bureschs Traum]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402717">[»An der Schwelle des Goethe-Jahres «]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402243">[Der Kontakt]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -4634,6 +4766,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630183" when-iso="1932-02-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.2.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630183/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/614-vorlesung-am-20021932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -8211,7 +8361,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420408">Ein Volksfeind</title>
+              <title key="pmb30445">Ein Volksfeind</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8596,7 +8746,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420408">Ein Volksfeind</title>
+              <title key="pmb30445">Ein Volksfeind</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8670,7 +8820,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420408">Ein Volksfeind</title>
+              <title key="pmb30445">Ein Volksfeind</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8744,7 +8894,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420408">Ein Volksfeind</title>
+              <title key="pmb30445">Ein Volksfeind</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10773,6 +10923,24 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630186" when-iso="1932-04-30">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 30.4.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630186/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/615-vorlesung-am-30041932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb311149" when-iso="1932-05-01">
           <eventName n="Theateraufführung">Aufführung von Faust (Festaufführung), 1.5.1932</eventName>
           <note type="listorg">
@@ -12642,6 +12810,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630205" when-iso="1932-05-25">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 25.5.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630205/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/620-vorlesung-am-25051932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77019">La princesse de Trébizonde</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb500882" when-iso="1932-05-26">
           <eventName n="Theateraufführung">Aufführung von Flachsmann als Erzieher, 26.5.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/500882/</idno>
@@ -12904,6 +13096,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630209" when-iso="1932-05-28">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 28.5.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630209/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/621-vorlesung-am-28051932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb402267">[Perichole]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -13239,6 +13455,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630213" when-iso="1932-06-01">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 1.6.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630213/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/622-vorlesung-am-01061932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb206841">Vert-vert</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb500915" when-iso="1932-06-02">
           <eventName n="Theateraufführung">Aufführung von Das Leben ist schön, 2.6.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/500915/</idno>
@@ -13466,6 +13706,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630217" when-iso="1932-06-04">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 4.6.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630217/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/623-vorlesung-am-04061932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -18466,6 +18724,37 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630220" when-iso="1932-09-29">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 29.9.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630220/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/624-vorlesung-am-29091932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb402870">[Hüben und Drüben]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402876">Was die Sozialdemokratie auf ihre Fahnen geschrieben hat</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb501278" when-iso="1932-09-30">
           <eventName n="Theateraufführung">Aufführung von Alles für Marion, 30.9.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/501278/</idno>
@@ -18781,6 +19070,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630225" when-iso="1932-10-03">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 3.10.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630225/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/625-vorlesung-am-03101932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb56823">Die Seufzerbrücke</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -19106,6 +19419,70 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630229" when-iso="1932-10-07">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 7.10.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630229/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/626-vorlesung-am-07101932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb32444">Der Alpenkönig und der Menschenfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402891">Aus der Bewegung</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403088">Radioglück</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb402987">[Die Prostituierten]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403127">[Trunkener Schmetterlingsgeist]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb53642">Worte in Versen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403208">Tragisch</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403065">Ala ist groß</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403062">Die Temperamente</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb403382">Ein Aufschrei</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397367">Die Sprache</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
             </place>
           </listPlace>
         </event>
@@ -19454,6 +19831,24 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630243" when-iso="1932-10-11">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 11.10.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630243/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/627-vorlesung-am-11101932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -20208,6 +20603,30 @@
               <location>
                 <geo>48,203 16,3691</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630246" when-iso="1932-10-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.10.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630246/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/628-vorlesung-am-20101932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb164523">Talisman</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>
@@ -21875,6 +22294,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630264" when-iso="1932-11-06">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 6.11.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630264/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/632-vorlesung-am-06111932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb403472">[Sakrileg an George oder Sühne an Shakespeare?]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb311200" when-iso="1932-11-07">
           <eventName n="Theateraufführung">Aufführung von Faust (Festaufführung), 7.11.1932</eventName>
           <note type="listorg">
@@ -23416,6 +23859,24 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630300" when-iso="1932-11-25">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 25.11.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630300/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/641-vorlesung-am-25111932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb501686" when-iso="1932-11-26">
           <eventName n="Theateraufführung">Aufführung von Spatz, 26.11.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/501686/</idno>
@@ -24739,6 +25200,30 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630318" when-iso="1932-12-09">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 9.12.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630318/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/646-vorlesung-am-09121932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb56821">Die Schwätzerin von Saragossa</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb501785" when-iso="1932-12-10">
           <eventName n="Theateraufführung">Aufführung von Verstehen wir uns?, 10.12.1932</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/501785/</idno>
@@ -24997,6 +25482,30 @@
               <location>
                 <geo>48,210333 16,361139</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630322" when-iso="1932-12-12">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 12.12.1932</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630322/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/647-vorlesung-am-12121932</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb397024">[Der konfuse Zauberer]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>

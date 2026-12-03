@@ -298,6 +298,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630528" when-iso="1936-01-03">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 3.1.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630528/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/693-vorlesung-am-03011936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb403710">»Eisenbahnheiraten«</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb506457" when-iso="1936-01-04">
           <eventName n="Theateraufführung">Aufführung von Die Millionärin, 4.1.1936</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/506457/</idno>
@@ -920,6 +947,33 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630532" when-iso="1936-01-10">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 10.1.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630532/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/694-vorlesung-am-10011936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31623">König Lear. Trauerspiel in fünf Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
               </location>
             </place>
           </listPlace>
@@ -1561,7 +1615,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -1875,6 +1929,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630536" when-iso="1936-01-20">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 20.1.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630536/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/695-vorlesung-am-20011936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb164523">Talisman</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb506535" when-iso="1936-01-21">
           <eventName n="Theateraufführung">Aufführung von Die Millionärin, 21.1.1936</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/506535/</idno>
@@ -1907,7 +1988,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb420381">Ein Puppenheim (= Nora)</title>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -2523,6 +2604,33 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630540" when-iso="1936-01-28">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 28.1.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630540/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/696-vorlesung-am-28011936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77407">Der Verschwender.  Original-Zaubermärchen in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb1013">Urania</placeName>
+              <location>
+                <geo>48,211453732859 16,383906681096</geo>
               </location>
             </place>
           </listPlace>
@@ -3974,6 +4082,27 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630544" when-iso="1936-02-14">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 14.2.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630544/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/697-vorlesung-am-14021936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
               </location>
             </place>
           </listPlace>
@@ -6321,6 +6450,27 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630547" when-iso="1936-03-13">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 13.3.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630547/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/698-vorlesung-am-13031936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb310915" when-iso="1936-03-14">
           <eventName n="Theateraufführung">Aufführung von Ein Glas Wasser, 14.3.1936</eventName>
           <note type="listorg">
@@ -7438,6 +7588,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630550" when-iso="1936-03-27">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 27.3.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630550/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/699-vorlesung-am-27031936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb403671">Liebesgeschichten und Heiratssachen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb311368" when-iso="1936-03-28">
           <eventName n="Theateraufführung">Aufführung von Der Kanzler von Tirol, 28.3.1936</eventName>
           <note type="listorg">
@@ -8036,6 +8213,85 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630554" when-iso="1936-04-02">
+          <eventName n="Vorlesung">Vorlesung von Karl Kraus, 2.4.1936</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630554/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/content/700-vorlesung-am-02041936</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb398994">[Mein Widerspruch]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb395088">[An den Bürger]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb392222">[Ich habe einen Blick gesehn]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397298">[Radio]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb397301">[Das Kind]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393992">[Dein Fehler]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb399226">[Der Reim]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb398788">[Das Hiesige]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb395001">Der Grund</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393759">[Todesfurcht]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb381100">[Die Welt der Plakate. Von Karl Kraus]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb388417">[Diplomaten]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb88146">Die Raben</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb393816">[Reklamefahrten zur Hölle]</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11988">Kraus, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <location>
+                <geo>48,200771836002 16,377197811369</geo>
               </location>
             </place>
           </listPlace>

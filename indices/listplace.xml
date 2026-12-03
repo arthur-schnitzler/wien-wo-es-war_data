@@ -2300,8 +2300,8 @@
         </place>
         <place xml:id="pmb563">
           <placeName>Saal des Niederösterreichischen Gewerbevereins</placeName>
-          <desc type="entity_type">Bürogebäude (K.BUR)</desc>
-          <desc type="entity_type_id">64</desc>
+          <desc type="entity_type">Veranstaltungssaal</desc>
+          <desc type="entity_type_id">5118</desc>
           <location type="coords">
             <geo>48,20185 16,36327</geo>
           </location>
@@ -11395,6 +11395,26 @@
             <bibl type="collections" n="28">Brahms Online</bibl>
           </listBibl>
         </place>
+        <place xml:id="pmb407174">
+          <placeName>Weigl’s altdeutscher Festsaal</placeName>
+          <desc type="entity_type">Veranstaltungssaal</desc>
+          <desc type="entity_type_id">5118</desc>
+          <location type="coords">
+            <geo>48,1834135470109 16,3202898095854</geo>
+          </location>
+          <location type="located_in_place">
+            <placeName key="pmb405849">Dreherpark</placeName>
+            <geo>48,18341354701089 16,320289809585393</geo>
+          </location>
+          <location type="located_in_place">
+            <placeName key="pmb62">XII., Meidling</placeName>
+            <geo>48,17192 16,32586</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407174/</idno>
+          <listBibl>
+            <bibl type="collections" n="28">Brahms Online</bibl>
+          </listBibl>
+        </place>
         <place xml:id="pmb407176">
           <placeName>Fest-Saal des k. k. Waisenhauses</placeName>
           <desc type="entity_type">Veranstaltungsgebäude (K.VSB)</desc>
@@ -11529,6 +11549,244 @@
           <idno type="URL" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/Strau%C3%9Fpalais</idno>
           <listBibl>
             <bibl type="collections" n="120">Max Kalbeck: Tagebücher</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb624987">
+          <placeName>Festsaal des Kaufmännischen Vereinshauses</placeName>
+          <desc type="entity_type">Saal</desc>
+          <desc type="entity_type_id">4373</desc>
+          <location type="located_in_place">
+            <placeName key="pmb143138">Kaufmännischer Verein</placeName>
+            <geo>48,20483 16,37234</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/624987/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20619</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625059">
+          <placeName>Bildungsheim Hietzing</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb63">XIII., Hietzing</placeName>
+            <geo>48,17547 16,29101</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625059/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20634</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625061">
+          <placeName>Ehemaliges Militärkasino</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb183389">Militärkasino</placeName>
+            <geo>48,201387 16,375009</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625061/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20494</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625063">
+          <placeName>Festsaal der Neuen Hofburg</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb341494">Neue Hofburg, am Heldenplatz</placeName>
+            <geo>48,20570149057657 16,364781614681128</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625063/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20547</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625065">
+          <placeName>Festsaal des Ingenieur- und Architektenvereines</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb168900">Österreichischer Ingenieur- und Architektenverein</placeName>
+            <geo>48,20204 16,36338</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625065/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_9901</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625067">
+          <placeName>Großer Saal des Volksheims</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb599">Volkshochschule Ottakring</placeName>
+            <geo>48,206694 16,333972</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625067/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_19872</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625069">
+          <placeName>Hörsaal des Anatomischen Instituts</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb183224">Anatomisches Institut</placeName>
+            <geo>48,217654 16,358541</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625069/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_19156</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625071">
+          <placeName>Konzertsaal »Zum Auge Gottes«</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb185321">Restaurant und Konzertsaal »Zum Auge Gottes«</placeName>
+            <geo>48,230809 16,354136</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625071/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20618</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625073">
+          <placeName>Neuer Saal der Hofburg</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb341494">Neue Hofburg, am Heldenplatz</placeName>
+            <geo>48,20570149057657 16,364781614681128</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625073/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20576</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625075">
+          <placeName>Neuer Sofiensaal</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625075/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20614</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625077">
+          <placeName>Offenbach-Saal</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625077/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20704</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625079">
+          <placeName>Renaissance-Bühne</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb280">Renaissancetheater</placeName>
+            <geo>48,201139 16,349222</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625079/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20517</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625081">
+          <placeName>Saal »Zum Weissen Engel«</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb200831">Zum weißen Engel</placeName>
+            <geo>48,185868 16,301021</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625081/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20616</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625083">
+          <placeName>Saal der Kleinen Bühne</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625083/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_19153</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625085">
+          <placeName>Stadtratssitzungssaal</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625085/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20571</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625087">
+          <placeName>Verbandheim Mariahilf</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb56">VI., Mariahilf</placeName>
+            <geo>48,19522 16,35032</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625087/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20581</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
+          </listBibl>
+        </place>
+        <place xml:id="pmb625089">
+          <placeName>Weigl’s Antoniussaal</placeName>
+          <desc type="entity_type">Volksbildungsanstalt (K.VBA)</desc>
+          <desc type="entity_type_id">78</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625089/</idno>
+          <idno type="URL" subtype="kraus-vorleser">https://www.kraus-vorleser.wienbibliothek.at/der-vorleser#kraus_veranstaltungsort_20626</idno>
+          <listBibl>
+            <bibl type="collections" n="123">Karl Kraus: Der Vorleser</bibl>
           </listBibl>
         </place>
       </listPlace>
