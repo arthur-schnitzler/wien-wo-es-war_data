@@ -87,12 +87,18 @@
                     <p><ref target="https://schnitzler-briefe.acdh.oeaw.ac.at/" type="URL"
                             >https://schnitzler-briefe.acdh.oeaw.ac.at/</ref></p>
                 </div>
+                <div type="datengeber" xml:id="kraus-vorleser">
+                    <head>Karl Kraus: Der Vorleser</head>
+                    <p>Katharina Prager hat auf "Karl Kraus Online" die 700 Vorlesungen des Satirikers und Kulturkritikers Karl Kraus (1874–1936) auf Basis von Christian Wagenknechts erstmaliger Verlistung mit Abrechnungen, Reiseunterlagen, Ankündigungen, Rezensionen, Korrespondenzen, Film- und Tonaufnahmen etc. verknüpft und erforschbar gemacht.</p>
+                    <p><ref target="https://www.kraus-vorleser.wienbibliothek.at/der-vorleser" type="URL"
+                            >https://www.kraus-vorleser.wienbibliothek.at/der-vorleser</ref></p>
                 <div type="datengeber" xml:id="kalbeck">
                     <head>Max Kalbeck</head>
                     <p><title>Max Kalbeck: Praktiken des Netzwerkens in Wien um 1900</title></p>
                     <p><ref target="https://www.mdw.ac.at/imi/max-kalbeck/" type="URL"
                             >https://www.mdw.ac.at/imi/max-kalbeck/</ref></p>
                 </div>
+            
                 
             </div>
             <div type="in-vorbereitung">
