@@ -264,7 +264,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408818/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000093.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -294,7 +294,7 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+              <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
               <location>
                 <geo>48,206783 16,366551</geo>
               </location>
@@ -1205,7 +1205,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409160/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000094.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3983,7 +3983,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4257,7 +4257,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409062/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000096.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4322,7 +4322,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4677,7 +4677,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5039,7 +5039,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5057,7 +5057,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409804/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000097.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5758,7 +5758,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -6031,7 +6031,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409170/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000098.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6728,7 +6728,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -7634,7 +7634,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12272,7 +12272,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -17105,7 +17105,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

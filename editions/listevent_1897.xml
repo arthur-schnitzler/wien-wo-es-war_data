@@ -170,14 +170,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407846/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001473.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="120">Max Kalbeck: Tagebücher</bibl>
           </listBibl>
           <listBibl>
-            <bibl>
-              <title key="pmb203731">Streichquintett Nr. 2 G-Dur, op. 111</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
             <bibl>
               <title key="pmb203731">Streichquintett Nr. 2 G-Dur, op. 111</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -208,12 +204,6 @@
             </person>
           </listPerson>
           <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
-              <location>
-                <geo>48,209167 16,366111</geo>
-              </location>
-            </place>
             <place>
               <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
               <location>
@@ -724,7 +714,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408526/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001474.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -816,7 +806,7 @@
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001476.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001475.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <note type="references">Doppelkonzert</note>
           <listBibl>
@@ -1141,7 +1131,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408958/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001477.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -1364,7 +1354,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410850/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001478.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -1452,7 +1442,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407454/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001480.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -1488,7 +1478,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409078/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001479.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -1720,7 +1710,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407552/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001481.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <note type="references">4. Abonnement-Soirée des Böhmischen Streichquartetts</note>
           <listBibl>
@@ -1940,7 +1930,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409608/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001482.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2065,7 +2055,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407740/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001483.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2201,7 +2191,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409164/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001484.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2295,7 +2285,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409192/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001486.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2673,7 +2663,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408038/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001487.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2968,7 +2958,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/623593/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001488.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="120">Max Kalbeck: Tagebücher</bibl>
           </listBibl>
           <note type="references">None</note>
@@ -3070,7 +3060,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409268/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001489.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3161,7 +3151,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408188/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001490.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3188,7 +3178,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410385/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001491.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3342,7 +3332,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408256/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001492.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3488,7 +3478,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411198/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001493.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3709,7 +3699,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407282/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001494.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3932,7 +3922,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408304/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001496.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4328,7 +4318,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408598/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001497.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4468,7 +4458,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409420/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001498.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4567,7 +4557,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410820/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001499.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4695,7 +4685,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407426/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001500.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4821,7 +4811,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407476/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001501.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5186,7 +5176,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409134/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001502.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5718,7 +5708,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408150/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001503.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5884,6 +5874,41 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630900" when-iso="1897-02-26">
+          <eventName n="Privates Treffen">Brahms-Diner, 26.2.1897</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630900/</idno>
+          <listBibl>
+            <bibl type="collections" n="120">Max Kalbeck: Tagebücher</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb19070">Kantor, Rosa</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb10989">Brahms, Johannes</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb11857">Kalbeck, Max</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb19855">Kupelwieser, Anna</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb346028">Schneegans, Ludwig</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2202">Singer, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb363596">Mölker Bastei 3</placeName>
+              <location>
+                <geo>48,21315857725242 16,362349693768472</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb35071" when-iso="1897-02-27">
           <eventName n="Theateruraufführung">Uraufführung von Das Tschaperl 27.2.1897</eventName>
           <note type="listorg">
@@ -5896,7 +5921,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35071/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/208907/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35071.html</idno>
-          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb208907.html</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35071.html</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
           </listBibl>
@@ -5934,7 +5959,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408208/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001505.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5968,7 +5993,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409284/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001504.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6290,7 +6315,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408318/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001506.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6408,7 +6433,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409940/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001507.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6549,7 +6574,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408510/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001508.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6726,7 +6751,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410024/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001510.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6753,7 +6778,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411286/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001509.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6942,7 +6967,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408666/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001512.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6991,7 +7016,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409422/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001511.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7065,7 +7090,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409048/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001513.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7144,7 +7169,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409064/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001514.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7315,7 +7340,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409086/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001515.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7446,7 +7471,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407578/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001516.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7525,7 +7550,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407646/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001517.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7655,7 +7680,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409630/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001518.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7801,7 +7826,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409652/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001519.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7919,7 +7944,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407836/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001521.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7953,7 +7978,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410986/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001520.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -8301,7 +8326,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408068/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001522.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -8467,7 +8492,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409786/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001523.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -8550,7 +8575,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409810/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001524.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -8850,7 +8875,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409294/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001525.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9222,7 +9247,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407294/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001526.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9290,7 +9315,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407870/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001527.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9537,7 +9562,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408409/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001529.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9677,7 +9702,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408468/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001531.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9707,7 +9732,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409974/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001530.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9831,7 +9856,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409430/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001534.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9858,7 +9883,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409998/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001533.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9940,7 +9965,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410028/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001536.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9967,7 +9992,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411288/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001535.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10078,7 +10103,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410058/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001537.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10300,7 +10325,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409504/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001539.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10627,7 +10652,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409740/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001540.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10683,7 +10708,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409758/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001541.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10800,7 +10825,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411096/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001545.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11025,7 +11050,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411208/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001547.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11146,7 +11171,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408930/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001548.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11292,7 +11317,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409360/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001550.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11319,7 +11344,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411250/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001549.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11374,7 +11399,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409368/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001551.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11554,7 +11579,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410842/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001552.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -11987,7 +12012,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410230/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001554.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -13208,7 +13233,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410004/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001563.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -18131,7 +18156,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408966/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001566.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -18635,7 +18660,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411216/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001567.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19034,7 +19059,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408424/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001568.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19113,7 +19138,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408478/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001569.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19232,7 +19257,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410006/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001570.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19288,7 +19313,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408592/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001571.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19717,7 +19742,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409082/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001572.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19818,7 +19843,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410358/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001573.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20010,7 +20035,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407612/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001574.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20137,7 +20162,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407682/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001575.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20295,7 +20320,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407804/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001576.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20600,7 +20625,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407986/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001577.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20757,7 +20782,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409248/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001578.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20979,7 +21004,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408194/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001579.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21116,6 +21141,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12534">Robert, Emerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8330">Krastel, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2868">Kutschera, Victor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -21150,6 +21198,90 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630718" when-iso="1897-11-28">
+          <eventName n="Theateraufführung">Aufführung von Madame Sans-Gêne, 28.11.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb92987">Théâtre du Vaudeville</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630718/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30379">Madame Sans-Gêne. Comédie en 3 actes et 1 prologue</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb23784">Réjane</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630732" when-iso="1897-11-28">
+          <eventName n="Theateraufführung">Aufführung von Ledige Leute, 28.11.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630732/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb33085">Ledige Leute. Wiener Stück in drei Acten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb105918">Übermasser, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb14953">Glümer, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154425">Pahlen, Gisela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154179">Zell</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154024">Czasta, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12929">Tewele, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2249">Korff, Arnold</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -21354,7 +21486,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407854/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001582.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21381,7 +21513,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410996/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001581.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21721,7 +21853,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408488/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001583.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21823,7 +21955,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409378/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001584.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21859,7 +21991,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410753/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001585.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21990,7 +22122,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411334/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001586.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -22498,7 +22630,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409554/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001587.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -22709,7 +22841,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407694/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001588.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -22945,7 +23077,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409710/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-001589.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>

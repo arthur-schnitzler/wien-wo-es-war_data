@@ -6610,7 +6610,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -9995,9 +9995,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -10260,9 +10260,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -10575,9 +10575,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -11317,9 +11317,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -11669,9 +11669,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -11755,9 +11755,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -19248,7 +19248,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

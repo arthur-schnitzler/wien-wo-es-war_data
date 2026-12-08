@@ -2173,7 +2173,7 @@
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb44649.html</note>
           </location>
           <location type="located_in_place">
-            <placeName key="pmb48198">Redoutensäle</placeName>
+            <placeName key="pmb48198">Redoutensäle [Hofburg]</placeName>
             <geo>48,206783 16,366551</geo>
             <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/48198/</note>
             <note type="IDNO" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/Redoutensäle</note>
@@ -2251,12 +2251,19 @@
           <desc type="entity_type">Theater</desc>
           <desc type="entity_type_id">1012</desc>
           <location type="located_in_place">
-            <placeName key="pmb43280">Jantsch-Theater</placeName>
-            <geo>48,217566 16,3957</geo>
+            <placeName key="pmb1209">Lustspieltheater [Wien]</placeName>
+            <geo>48,21766 16,3957</geo>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/1209/</note>
             <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/43280/</note>
+            <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q1703110</note>
+            <note type="IDNO" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/F%C3%BCrsttheater</note>
+            <note type="IDNO" subtype="wikipedia">https://de.wikipedia.org/wiki/Lustspielkino</note>
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb43280.html</note>
+            <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb1209.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb43280.html</note>
+            <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb1209.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb43280.html</note>
+            <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb1209.html</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb50">Wien</placeName>
@@ -3159,11 +3166,15 @@
             <placeName key="pmb1209">Lustspieltheater [Wien]</placeName>
             <geo>48,21766 16,3957</geo>
             <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/1209/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/43280/</note>
             <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q1703110</note>
             <note type="IDNO" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/F%C3%BCrsttheater</note>
             <note type="IDNO" subtype="wikipedia">https://de.wikipedia.org/wiki/Lustspielkino</note>
+            <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb43280.html</note>
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb1209.html</note>
+            <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb43280.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb1209.html</note>
+            <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb43280.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb1209.html</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/37242/</idno>

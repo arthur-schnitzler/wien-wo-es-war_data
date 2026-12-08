@@ -1346,9 +1346,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -5983,7 +5983,7 @@
               <persName key="pmb27368">Wydenbruck, Maria von</persName>
             </person>
             <person role="hat teilnehmend">
-              <persName key="pmb179933">Czernin-Chudenitz, Maria Klotilda Gräfin von und zu</persName>
+              <persName key="pmb179933">Czernin-Chudenitz, Maria Klotilda von und zu</persName>
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb15184">Czernin-Chudenitz, Ottokar von</persName>
@@ -9475,9 +9475,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -9782,9 +9782,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -14591,9 +14591,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -14760,9 +14760,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>
@@ -15227,9 +15227,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
               <location>
-                <geo>48,1954 16,3685</geo>
+                <geo>48,195462648962 16,368888859417</geo>
               </location>
             </place>
           </listPlace>

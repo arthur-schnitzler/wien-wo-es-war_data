@@ -124,7 +124,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -806,7 +806,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409052/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000252.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -1453,7 +1453,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407788/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000253.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2405,7 +2405,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409184/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000254.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3669,7 +3669,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4746,7 +4746,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409046/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000256.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6213,7 +6213,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409384/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000258.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6386,7 +6386,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411344/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000259.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6914,7 +6914,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409138/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000260.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7746,7 +7746,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409858/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000261.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9340,9 +9340,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+              <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
               <location>
-                <geo>48,217566 16,3957</geo>
+                <geo>48,21766 16,3957</geo>
               </location>
             </place>
           </listPlace>
@@ -11336,7 +11336,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13840,7 +13840,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -16487,7 +16487,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411156/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000264.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -17081,7 +17081,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -17851,7 +17851,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407600/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000265.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19220,7 +19220,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409366/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000266.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19292,7 +19292,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408534/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000267.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19547,7 +19547,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/410066/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000268.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -19844,7 +19844,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/408718/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000269.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20104,7 +20104,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407616/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000270.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21068,7 +21068,7 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409906/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/EA-000271.html</idno>
           <listBibl>
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -21107,7 +21107,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb34251">Norma</title>
+              <title key="pmb34251">Norma. Tragedia lirica</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

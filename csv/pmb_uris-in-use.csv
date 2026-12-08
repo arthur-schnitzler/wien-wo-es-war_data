@@ -2185,6 +2185,7 @@ pmb_id,entity_type,uri,domain
 133493,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb133493.html,wien-wo-es-war
 133639,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb133639.html,wien-wo-es-war
 133713,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb133713.html,wien-wo-es-war
+133727,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb133727.html,wien-wo-es-war
 133731,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb133731.html,wien-wo-es-war
 135048,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb135048.html,wien-wo-es-war
 140839,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb140839.html,wien-wo-es-war
@@ -4781,6 +4782,9 @@ pmb_id,entity_type,uri,domain
 625300,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb625300.html,wien-wo-es-war
 630630,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630630.html,wien-wo-es-war
 630637,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630637.html,wien-wo-es-war
+630758,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630758.html,wien-wo-es-war
+630834,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630834.html,wien-wo-es-war
+630843,bibl,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630843.html,wien-wo-es-war
 35068,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb35068.html,wien-wo-es-war
 35071,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb35071.html,wien-wo-es-war
 35077,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb35077.html,wien-wo-es-war
@@ -69325,6 +69329,21 @@ pmb_id,entity_type,uri,domain
 630605,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630605.html,wien-wo-es-war
 630647,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630647.html,wien-wo-es-war
 630664,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630664.html,wien-wo-es-war
+630691,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630691.html,wien-wo-es-war
+630700,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630700.html,wien-wo-es-war
+630708,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630708.html,wien-wo-es-war
+630718,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630718.html,wien-wo-es-war
+630732,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630732.html,wien-wo-es-war
+630801,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630801.html,wien-wo-es-war
+630811,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630811.html,wien-wo-es-war
+630838,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630838.html,wien-wo-es-war
+630846,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630846.html,wien-wo-es-war
+630850,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630850.html,wien-wo-es-war
+630864,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630864.html,wien-wo-es-war
+630868,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630868.html,wien-wo-es-war
+630900,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630900.html,wien-wo-es-war
+630943,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630943.html,wien-wo-es-war
+630947,event,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630947.html,wien-wo-es-war
 29205,org,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb29205.html,wien-wo-es-war
 29236,org,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb29236.html,wien-wo-es-war
 29237,org,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb29237.html,wien-wo-es-war
@@ -71411,6 +71430,7 @@ pmb_id,entity_type,uri,domain
 20960,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb20960.html,wien-wo-es-war
 20969,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb20969.html,wien-wo-es-war
 20974,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb20974.html,wien-wo-es-war
+21028,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21028.html,wien-wo-es-war
 21050,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21050.html,wien-wo-es-war
 21063,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21063.html,wien-wo-es-war
 21069,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21069.html,wien-wo-es-war
@@ -71425,6 +71445,7 @@ pmb_id,entity_type,uri,domain
 21194,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21194.html,wien-wo-es-war
 21197,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21197.html,wien-wo-es-war
 21229,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21229.html,wien-wo-es-war
+21232,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21232.html,wien-wo-es-war
 21236,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21236.html,wien-wo-es-war
 21237,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21237.html,wien-wo-es-war
 21258,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb21258.html,wien-wo-es-war
@@ -72144,6 +72165,7 @@ pmb_id,entity_type,uri,domain
 105765,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb105765.html,wien-wo-es-war
 105773,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb105773.html,wien-wo-es-war
 105865,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb105865.html,wien-wo-es-war
+105918,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb105918.html,wien-wo-es-war
 106180,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb106180.html,wien-wo-es-war
 106257,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb106257.html,wien-wo-es-war
 106286,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb106286.html,wien-wo-es-war
@@ -72214,6 +72236,7 @@ pmb_id,entity_type,uri,domain
 114490,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114490.html,wien-wo-es-war
 114581,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114581.html,wien-wo-es-war
 114598,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114598.html,wien-wo-es-war
+114666,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114666.html,wien-wo-es-war
 114705,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114705.html,wien-wo-es-war
 114783,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114783.html,wien-wo-es-war
 114810,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb114810.html,wien-wo-es-war
@@ -73750,7 +73773,7 @@ pmb_id,entity_type,uri,domain
 153938,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb153938.html,wien-wo-es-war
 153975,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb153975.html,wien-wo-es-war
 154015,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154015.html,wien-wo-es-war
-154016,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154016.html,wien-wo-es-war
+154024,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154024.html,wien-wo-es-war
 154086,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154086.html,wien-wo-es-war
 154103,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154103.html,wien-wo-es-war
 154113,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154113.html,wien-wo-es-war
@@ -73762,6 +73785,7 @@ pmb_id,entity_type,uri,domain
 154233,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154233.html,wien-wo-es-war
 154305,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154305.html,wien-wo-es-war
 154315,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154315.html,wien-wo-es-war
+154425,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154425.html,wien-wo-es-war
 154426,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154426.html,wien-wo-es-war
 154495,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154495.html,wien-wo-es-war
 154497,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb154497.html,wien-wo-es-war
@@ -74293,6 +74317,7 @@ pmb_id,entity_type,uri,domain
 298971,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb298971.html,wien-wo-es-war
 298982,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb298982.html,wien-wo-es-war
 300504,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb300504.html,wien-wo-es-war
+301181,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb301181.html,wien-wo-es-war
 301610,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb301610.html,wien-wo-es-war
 302011,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb302011.html,wien-wo-es-war
 303360,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb303360.html,wien-wo-es-war
@@ -74360,6 +74385,7 @@ pmb_id,entity_type,uri,domain
 342310,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb342310.html,wien-wo-es-war
 342366,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb342366.html,wien-wo-es-war
 342514,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb342514.html,wien-wo-es-war
+346028,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb346028.html,wien-wo-es-war
 346297,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb346297.html,wien-wo-es-war
 347760,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb347760.html,wien-wo-es-war
 353860,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb353860.html,wien-wo-es-war
@@ -74875,7 +74901,6 @@ pmb_id,entity_type,uri,domain
 418944,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418944.html,wien-wo-es-war
 418946,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418946.html,wien-wo-es-war
 418948,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418948.html,wien-wo-es-war
-418949,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418949.html,wien-wo-es-war
 418951,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418951.html,wien-wo-es-war
 418954,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418954.html,wien-wo-es-war
 418955,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb418955.html,wien-wo-es-war
@@ -75042,6 +75067,7 @@ pmb_id,entity_type,uri,domain
 623671,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb623671.html,wien-wo-es-war
 623914,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb623914.html,wien-wo-es-war
 624093,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb624093.html,wien-wo-es-war
+630859,person,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb630859.html,wien-wo-es-war
 1,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb1.html,wien-wo-es-war
 2,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb2.html,wien-wo-es-war
 4,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb4.html,wien-wo-es-war
@@ -75127,7 +75153,6 @@ pmb_id,entity_type,uri,domain
 40992,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb40992.html,wien-wo-es-war
 41254,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb41254.html,wien-wo-es-war
 41376,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb41376.html,wien-wo-es-war
-43280,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb43280.html,wien-wo-es-war
 43528,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb43528.html,wien-wo-es-war
 44649,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb44649.html,wien-wo-es-war
 45128,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb45128.html,wien-wo-es-war
@@ -75196,7 +75221,6 @@ pmb_id,entity_type,uri,domain
 185868,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185868.html,wien-wo-es-war
 185870,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185870.html,wien-wo-es-war
 185914,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185914.html,wien-wo-es-war
-185928,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185928.html,wien-wo-es-war
 185937,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185937.html,wien-wo-es-war
 185942,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185942.html,wien-wo-es-war
 185959,place,https://wien-wo-es-war.acdh.oeaw.ac.at/pmb185959.html,wien-wo-es-war

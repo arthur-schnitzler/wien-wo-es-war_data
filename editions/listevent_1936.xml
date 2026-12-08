@@ -2163,6 +2163,34 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630868" when-iso="1936-01-23">
+          <eventName n="Theateraufführung">Aufführung von Ein Puppenheim, 23.1.1936</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36247">Burgtheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630868/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
+              <location>
+                <geo>48,210333 16,361139</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb506550" when-iso="1936-01-24">
           <eventName n="Theateraufführung">Aufführung von Die Dame mit den Türkisen, 24.1.1936</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/506550/</idno>

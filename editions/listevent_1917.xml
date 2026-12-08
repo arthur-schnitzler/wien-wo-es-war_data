@@ -20342,6 +20342,54 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630850" when-iso="1917-12-22">
+          <eventName n="Theateraufführung">Aufführung von Klein Eyolf, 22.12.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36247">Burgtheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630850/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77003">Klein Eyolf. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb630859">Ecker, Ottmar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
+              <location>
+                <geo>48,210333 16,361139</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582706" when-iso="1917-12-23">
           <eventName n="Opernaufführung">Aufführung von Ariadne auf Naxos, 23.12.1917</eventName>
           <note type="listorg">

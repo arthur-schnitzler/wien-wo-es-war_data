@@ -4035,7 +4035,7 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb30757.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0072 - op. 68 - Symphonie Nr. 1 c-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -6001,7 +6001,7 @@
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1034.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0094 - op. 90 - Symphonie Nr. 3 F-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -7653,7 +7653,7 @@
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1618.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0087 - op. 83 - Klavierkonzert Nr. 2 B-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -9021,7 +9021,7 @@
           </figure>
         </bibl>
         <bibl xml:id="pmb33724">
-          <title type="main">Neigung</title>
+          <title type="main">Neigung. Schauspiel in vier Aufzügen</title>
           <author key="pmb2416" role="hat-geschaffen">David, Jakob Julius</author>
           <date notBefore-iso="1898-01-01" when-iso="1898-01-01">1898</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/33724/</idno>
@@ -9029,7 +9029,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb33724.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_703beab572</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb33724.html</idno>
-          <note type="work_kind">Text</note>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb33748">
           <title type="main">Der Empfindsame. Eine Burleske</title>
@@ -9407,15 +9410,26 @@
           </figure>
         </bibl>
         <bibl xml:id="pmb34251">
-          <title type="main">Norma</title>
+          <title type="main">Norma. Tragedia lirica</title>
+          <title type="legacy-name-merge">Norma</title>
+          <title type="legacy-name-merge">Norma</title>
           <author key="pmb6211" role="hat-geschaffen">Bellini, Vincenzo</author>
           <date notBefore-iso="1831-01-01" when-iso="1831-01-01">1831</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/34251/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/201322/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/305777/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb34251.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300017855</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q320353</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_81.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Norma_(Oper)</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34251.html</idno>
+          <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=11079986</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb34251.html</idno>
           <idno type="URL" subtype="spielplan-oper">https://www.mdw.ac.at/imi/operapolitics/spielplan-wiener-oper/web/opus/363</idno>
           <note type="collections">
+            <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
           </note>
           <note type="work_kind">Oper</note>
@@ -17649,7 +17663,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb78198.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0046 - op. 45 - Ein deutsches Requiem.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Messe</note>
         </bibl>
@@ -17667,7 +17681,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1924.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0041 - op. 40 - Horntrio Es-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -17687,7 +17701,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1573.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0120 - op. 115 - Klarinettenquintett h-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -17707,7 +17721,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1574.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0119 - op. 114 - Klarinettentrio a-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -17729,7 +17743,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_673.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0015 - op. 15 - Klavierkonzert Nr. 1 d-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17750,7 +17764,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1817.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0025 - op. 25 - Klavierquartett Nr. 1 g-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -17773,7 +17787,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3622.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0063 - op. 60 - Klavierquartett Nr. 3 c-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17795,7 +17809,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1301.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0034 - op. 34 - Klavierquintett f-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17817,7 +17831,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1871.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0001 - op. 1 - Klaviersonate Nr. 1 C-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -17837,7 +17851,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3226.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0005 - op. 5 - Klaviersonate Nr. 3 f-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17862,7 +17876,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3378.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0008 - op. 8 - Klaviertrio Nr. 1 H-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17886,7 +17900,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviertrio_Nr._2_C-Dur_op._87</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0091 - op. 87 - Klaviertrio Nr. 2 C-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Kammermusik (mit Klavier)</note>
@@ -17907,7 +17921,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Doppelkonzert_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0107 - op. 102 - Doppelkonzert a-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Instrumentalkonzert</note>
@@ -17926,7 +17940,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1302.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0026 - op. 26 - Klavierquartett Nr. 2 A-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17951,7 +17965,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Alt-Rhapsodie</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0055 - op. 53 - Alt-Rhapsodie. Fragment aus Goethes Harzreise im Winter.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
@@ -17970,7 +17984,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_760.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0011 - op. 11 - Serenade Nr. 1 D-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -17992,7 +18006,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_761.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0016 - op. 16 - Serenade Nr. 2 A-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -18018,7 +18032,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb78215.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0018 - op. 18 - Streichsextett Nr. 1 B-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -18041,7 +18055,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb78216.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0037 - op. 36 - Streichsextett Nr. 2 G-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -18062,7 +18076,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1475.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0077 - op. 73 - Symphonie Nr. 2 D-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
@@ -18085,7 +18099,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/4._Sinfonie_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0103 - op. 98 - Symphonie Nr. 4 e-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -18100,7 +18114,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb78223.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0057 - op. 55 - Triumphlied.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -18115,7 +18129,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb78225.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0058 - op. 56a - Variationen für Orchester B-Dur über ein Thema von Joseph Haydn.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Orchesterwerk</note>
@@ -18137,7 +18151,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Zigeunerlieder_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0108 - op. 103 - Zigeunerlieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -32156,9 +32170,12 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <title type="main">Madame Sans-Gêne. Komödie in vier Acten</title>
           <author key="pmb12624" role="hat-geschaffen">Sardou, Victorien</author>
           <author key="pmb2797" role="hat-geschaffen">Moreau, Émile</author>
-          <date when-iso="1894-01-13">1894-01-13</date>
+          <date notBefore-iso="1894-01-01" when-iso="1894-01-01">1894</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/118280/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb118280.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb118670">
@@ -32421,6 +32438,28 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/133193/</idno>
           <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb133713.html</idno>
           <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb133193.html</idno>
+        </bibl>
+        <bibl xml:id="pmb133727">
+          <title type="main">Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Male aufgeführt im Burgtheater am 27. Februar)</title>
+          <title type="werk_bibliografische-angabe">Hermann Bahr: Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Mal aufgeführt am 27. Februar). I. In: Wiener Theater. (1892–1898). Berlin: S. Fischer 1899, S. 36–54.</title>
+          <title type="werk_bibliografische-angabe">Hermann Bahr: Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Mal aufgeführt am 27. Februar). II. In: Wiener Theater. (1892–1898). Berlin: S. Fischer 1899, S. 54–59.</title>
+          <title type="werk_bibliografische-angabe">Hermann Bahr: Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Male aufgeführt im Burgtheater am 27. Februar). In: Die Zeit, Jg. 2, 2.3.1895, S. 139–140.</title>
+          <title type="werk_link">https://bahr.univie.ac.at/sites/all/txt/die-zeit/22-139.pdf</title>
+          <title type="werk_link">https://bahr.univie.ac.at/sites/all/txt/die-zeit/22-140.pdf</title>
+          <title type="legacy-name-merge">Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Mal aufgeführt am 27. Februar). I</title>
+          <title type="legacy-name-merge">Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Mal aufgeführt am 27. Februar). II</title>
+          <author key="pmb10815" role="hat-geschaffen">Bahr, Hermann</author>
+          <date when-iso="1895-03-02">1895-03-02</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/133727/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/133063/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/133199/</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb133727.html</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb133199.html</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb133063.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Rezension</note>
         </bibl>
         <bibl xml:id="pmb133731">
           <title type="main">Schattenspiel. (Schauspiel in vier Acten von Henry A. Jones; deutsch von Carl Lindau. Zum ersten Mal aufgeführt im Deutschen Volkstheater am 1. Februar 1895)</title>
@@ -33175,18 +33214,27 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_7a329caa7e</idno>
         </bibl>
         <bibl xml:id="pmb164120">
-          <title type="main">Das Fest auf Solhaug</title>
+          <title type="main">Das Fest auf Solhaug. Schauspiel in drei Aufzügen</title>
           <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
+          <author key="pmb301181" role="hat-ubersetzt">Klingenfeld, Emma</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164120/</idno>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164120</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_1f420963c5</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb164133">
-          <title type="main">Nordische Heerfahrt</title>
+          <title type="main">Nordische Heerfahrt. Trauerspiel in vier Akten</title>
           <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164133/</idno>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164133</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_00a8576b34</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb164192">
           <title type="main">Amphitryon</title>
@@ -38177,7 +38225,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Violinkonzert_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0081 - op. 77 - Violinkonzert D-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Instrumentalkonzert</note>
@@ -38220,7 +38268,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_621.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0045 - op. 44 - Zwölf Lieder und Romanzen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -38241,7 +38289,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_622.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0097 - op. 93a - Sechs Lieder und Romanzen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="43">Wiener Schnitzler – Schnitzlers Wien</bibl>
           </note>
           <note type="work_kind">Lieder</note>
@@ -38259,7 +38307,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_623.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0096 - op. 92 - Vier Quartette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -38422,7 +38470,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Violinsonate_Nr._1_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0082 - op. 78 - Violinsonate Nr. 1 G-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Kammermusik (Streicher)</note>
@@ -38488,7 +38536,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_931.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0121 - op. 116 - Sieben Fantasien.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -38585,7 +38633,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1059.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0115 - op. 110 - Drei Motetten.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -38646,7 +38694,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Drei_Intermezzi_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0122 - op. 117 - Drei Intermezzi.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
@@ -38909,7 +38957,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Vier_ernste_Ges%C3%A4nge</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0126 - op. 121 - Vier Ernste Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
@@ -38927,7 +38975,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1478.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0088 - op. 84 - Fünf Romanzen und Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -38946,7 +38994,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0123 - op. 118 - Sechs Klavierstücke.html</idno>
           <idno type="URL" subtype="wikipedia">https://en.wikipedia.org/wiki/Six_Pieces_for_Piano,_Op._118_(Brahms)</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
           </note>
@@ -38999,7 +39047,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1576.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0040 - op. 39 - Walzer.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39016,7 +39064,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1582.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0106 - op. 101 - Klaviertrio Nr. 3 c-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39033,7 +39081,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1585.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0110 - op. 105 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39054,7 +39102,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1586.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0111 - op. 106 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39076,7 +39124,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1587.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0112 - op. 107 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39093,7 +39141,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1591.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0113 - op. 108 - Violinsonate Nr. 3 d-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39108,10 +39156,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411648/</idno>
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300026641</idno>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1592.html</idno>
-          <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0116%20-%20op.%20111%20-%20Streichquintett%20Nr.%202%20G-Dur.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0116 - op. 111 - Streichquintett Nr. 2 G-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39128,7 +39175,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1595.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0124 - op. 119 - Vier Klavierstücke.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39145,7 +39192,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1604.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0071 - op. 67 - Streichquartett Nr. 3 B-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39217,7 +39264,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1654.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0033 - op. 33 - Magelone-Romanzen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39238,7 +39285,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3329.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0066 - op. 63 - Neun Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39257,7 +39304,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/1._Streichquintett_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0092 - op. 88 - Streichquintett Nr. 1 F-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Kammermusik (Streicher)</note>
@@ -39299,7 +39346,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1846.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0023 - op. 23 - Variationen Es-Dur für Klavier zu 4 Händen über ein Thema von Schumann.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39318,7 +39365,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Vier_Balladen_op._10</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0010 - op. 10 - Vier Balladen für Klavier.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
@@ -39335,7 +39382,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1872.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0002 - op. 2 - Klaviersonate Nr. 2 fis-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39353,7 +39400,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1873.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0004 - op. 4 - Scherzo es-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39374,7 +39421,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1874.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0003 - op. 3 - Sechs Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39391,7 +39438,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1925.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0039 - op. 38 - Violoncellosonate Nr. 1 e-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39462,7 +39509,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2183.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0073 - op. 69 - Neun Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39483,7 +39530,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2184.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0074 - op. 70 - Vier Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39505,7 +39552,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2185.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0075 - op. 71 - Fünf Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39543,7 +39590,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2454.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0118 - op. 113 - 13 Kanons.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39562,7 +39609,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2455.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0117 - op. 112 - Sechs Quartette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39679,7 +39726,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2829.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0104 - op. 99 - Violoncellosonate Nr. 2 F-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39698,7 +39745,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Variationen_und_Fuge_%C3%BCber_ein_Thema_von_H%C3%A4ndel</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0024 - op. 24 - Variationen und Fuge B-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
@@ -39717,7 +39764,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2831.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0080 - op. 76 - Acht Klavierstücke.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39734,7 +39781,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2832.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0083 - op. 79 - Zwei Rhapsodien für Klavier.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39753,7 +39800,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Violinsonate_Nr._2_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0105 - op. 100 - Violinsonate Nr. 2 A-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Kammermusik (Streicher)</note>
@@ -39820,7 +39867,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3254.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0017 - op. 17 - Vier Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39838,7 +39885,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3268.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0089 - op. 85 - Sechs Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39861,7 +39908,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3272.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0090 - op. 86 - Sechs Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39882,7 +39929,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3291.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0050 - op. 49 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39901,7 +39948,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3303.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0032 - op. 32 - Neun Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39919,7 +39966,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3338.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0044 - op. 43 - Vier Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
           </note>
@@ -39939,7 +39986,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3343.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0049 - op. 48 - Sieben Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39970,7 +40017,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3383.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0014 - op. 14 - Acht Lieder und Romanzen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -39990,7 +40037,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3385.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0109 - op. 104 - Fünf Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -40013,7 +40060,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3386.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0062 - op. 59 - Acht Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -40034,7 +40081,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3387.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0064 - op. 61 - Vier Duette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -40055,7 +40102,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3388.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0043 - op. 42 - Drei Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
           </note>
@@ -40074,7 +40121,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3389.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0047 - op. 46 - Vier Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -40093,7 +40140,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3391.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0095 - op. 91 - Zwei Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
@@ -41630,7 +41677,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_4126.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0065 - op. 62 - Sieben Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
@@ -41649,7 +41696,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_4151.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0079 - op. 75 - Balladen und Romanzen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
@@ -41722,7 +41769,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_4970.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0035 - op. 34bis - Sonate f-Moll für 2 Klaviere.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
@@ -41740,7 +41787,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Ave_Maria_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0012 - op. 12 - Ave Maria F-Dur.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
@@ -41759,7 +41806,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_5218.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0067 - op. 64 - Drei Quartette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
@@ -41775,7 +41822,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_5620.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0078 - op. 74 - Zwei Motetten.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
@@ -41857,7 +41904,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Variationen_%C3%BCber_ein_Thema_von_Paganini_(Brahms)</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0036 - op. 35 - Studien für Klavier a-Moll: Variationen über ein Thema von Paganini.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
@@ -41890,7 +41937,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_6626.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0048 - op. 47 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
@@ -51872,7 +51919,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411428/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0006 - op. 6 - Sechs Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -51883,7 +51930,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411430/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0007 - op. 7 - Sechs Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -51894,7 +51941,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411434/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0009 - op. 9 - 16 Variationen fis-Moll für Klavier über ein Thema von Robert Schumann.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
         </bibl>
@@ -51905,7 +51952,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411442/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0013 - op. 13 - Begräbnisgesang.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -51916,7 +51963,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411454/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0019 - op. 19 - Fünf Gedichte.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -51927,7 +51974,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411456/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0020 - op. 20 - Drei Duette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -51938,7 +51985,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411458/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0021 - op. 21 - Variationen für Klavier.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
         </bibl>
@@ -51949,7 +51996,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411460/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0022 - op. 22 - Sieben Marienlieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -51960,7 +52007,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411470/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0027 - op. 27 - Der 13. Psalm.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -51971,7 +52018,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411472/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0028 - op. 28 - Vier Duette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -51982,7 +52029,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411474/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0029 - op. 29 - Zwei Motetten.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -51993,7 +52040,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411478/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0031 - op. 31 - Drei Quartette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52004,7 +52051,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411500/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0042 - op. 41 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52016,7 +52063,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411518/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0051 - op. 50 - Rinaldo. Kantate von Goethe.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Kantate</note>
         </bibl>
@@ -52027,7 +52074,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411520/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0052 - op. 51 - Zwei Streichquartette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Streichquartett</note>
         </bibl>
@@ -52037,7 +52084,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411522/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0053 - op. 52 - Liebeslieder. Walzer.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52047,7 +52094,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411528/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0056 - op. 54 - Schicksalslied.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52058,7 +52105,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411536/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0060 - op. 57 - Acht Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52069,7 +52116,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411538/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0061 - op. 58 - Acht Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52082,7 +52129,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0068 - op. 65 - Neue Liebeslieder. Walzer.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0069 - op. 65a - Neue Liebeslieder. Walzer.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52093,7 +52140,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411556/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0070 - op. 66 - Fünf Duette.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52104,7 +52151,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411568/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0076 - op. 72 - Fünf Lieder und Gesänge.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52115,7 +52162,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411584/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0084 - op. 80 - Akademische Festouvertüre c-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Ouvertüre</note>
         </bibl>
@@ -52126,7 +52173,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411586/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0085 - op. 81 - Tragische Ouvertüre d-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Ouvertüre</note>
         </bibl>
@@ -52137,7 +52184,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411588/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0086 - op. 82 - Nänie (von Friedrich Schiller).html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52148,7 +52195,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411602/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0093 - op. 89 - Gesang der Parzen (von Goethe).html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52159,7 +52206,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411612/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0098 - op. 93b - Tafellied. Dank der Damen.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
@@ -52170,7 +52217,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411614/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0099 - op. 94 - Fünf Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52181,7 +52228,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411616/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0100 - op. 95 - Sieben Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52192,7 +52239,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411618/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0101 - op. 96 - Vier Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52203,7 +52250,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411620/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0102 - op. 97 - Sechs Lieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Lieder</note>
         </bibl>
@@ -52214,7 +52261,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411666/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0125 - op. 120 - Zwei Klarinettensonaten.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Kammermusik (Bläser)</note>
         </bibl>
@@ -52224,7 +52271,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411670/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0127 - op. posth. 122 - Elf Choralvorspiele.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411672">
@@ -52233,7 +52280,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411672/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0128 - WoO 1 - Ungarische Tänze.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411684">
@@ -52242,7 +52289,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411684/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0134 - WoO 7 - Choralvorspiel und Fuge über »O Traurigkeit, o Herzeleid«.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411686">
@@ -52251,7 +52298,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411686/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0135 - WoO 8 - Fuge as-Moll.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411700">
@@ -52260,7 +52307,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411700/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0142 - WoO posth. 15 - Kadenz zum 1. Satz von Mozarts Klavierkonzert c-Moll KV 491.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411732">
@@ -52269,7 +52316,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411732/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0158 - WoO 31 - Volks-Kinderlieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411736">
@@ -52278,7 +52325,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411736/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0160 - WoO 33 - 49 Deutsche Volkslieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411738">
@@ -52287,7 +52334,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411738/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0161 - WoO 34 - 14 Deutsche Volkslieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb411740">
@@ -52296,7 +52343,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/411740/</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0162 - WoO posth. 35 - 12 Deutsche Volkslieder.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb419104">
@@ -54723,7 +54770,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
         </bibl>
         <bibl xml:id="pmb420249">
           <title type="main">Disraeli</title>
-          <author key="pmb418949" role="hat-geschaffen">Mayer, Louise Maria</author>
+          <author key="pmb21232" role="hat-geschaffen">Mayer, Louise Marie</author>
           <author key="pmb3183" role="hat-geschaffen">Rundt, Arthur</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/420249/</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_cc4ee7ac9f</idno>
@@ -57441,7 +57488,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb510651.html</idno>
           <idno type="URL" subtype="brahms-online">https://brahms-online.oeaw.ac.at/JBWV_0059%20-%20op.%2056b%20-%20Variationen%20f%C3%BCr%202%20Klaviere%20B-Dur%20%C3%BCber%20ein%20Thema%20von%20Joseph%20Haydn.html</idno>
           <note type="collections">
-            <bibl type="collections" n="28">Brahms Online</bibl>
+            <bibl type="collections" n="28">Brahms-online</bibl>
           </note>
           <note type="work_kind">Klavier solo</note>
         </bibl>
@@ -59608,6 +59655,36 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <title type="main">Siegfrieds Tod. Trauerspiel in fünf Akten</title>
           <author key="pmb2404" role="hat-geschaffen">Hebbel, Friedrich</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630637/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
+        </bibl>
+        <bibl xml:id="pmb630758">
+          <title type="main">Norma. Oper in zwei Akten</title>
+          <author key="pmb6211" role="hat-geschaffen">Bellini, Vincenzo</author>
+          <author key="pmb114666" role="hat-ubersetzt">Seyfried, Joseph</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630758/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Oper</note>
+        </bibl>
+        <bibl xml:id="pmb630834">
+          <title type="main">Das Hünengrab</title>
+          <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
+          <author key="pmb301181" role="hat-ubersetzt">Klingenfeld, Emma</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630834/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Einakter</note>
+        </bibl>
+        <bibl xml:id="pmb630843">
+          <title type="main">Auf der Sonnenseite. Lustspiel in drei Aufzügen</title>
+          <author key="pmb11845" role="hat-geschaffen">Kadelburg, Gustav</author>
+          <author key="pmb14328" role="hat-geschaffen">Blumenthal, Oskar</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630843/</idno>
           <note type="collections">
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>

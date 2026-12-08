@@ -441,6 +441,34 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb630943" when-iso="1919-01-11">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 11.1.1919</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630943/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb633">Kammerspiele Wien</placeName>
+              <location>
+                <geo>48,211111 16,375833</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb478321" when-iso="1919-01-12">
           <eventName n="Theateraufführung">Aufführung von Jugendfreunde, 12.1.1919</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/478321/</idno>
@@ -9915,6 +9943,39 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb630947" when-iso="1919-06-14">
+          <eventName n="Theaterpremiere">Aufführung von Gespenster, 14.6.1919</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb37214">Neue Wiener Bühne</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630947/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb12274">Moissi, Alexander</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb34399">Neue Wiener Bühne</placeName>
+              <location>
+                <geo>48,2195962 16,3589845</geo>
               </location>
             </place>
           </listPlace>
