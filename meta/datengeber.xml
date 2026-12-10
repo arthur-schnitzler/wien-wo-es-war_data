@@ -93,6 +93,11 @@
                     <p><ref target="https://www.kraus-vorleser.wienbibliothek.at/der-vorleser" type="URL"
                             >https://www.kraus-vorleser.wienbibliothek.at/der-vorleser</ref></p>
                 </div>
+                                <div type="datengeber" xml:id="anton-kuh_vortraege">
+                    <head>Anton Kuh: Vorträge in Wien</head>
+                    <p>Eine Zusammenstellung von Walter Schübler.</p>
+                </div>
+
                 <div type="datengeber" xml:id="kalbeck">
                     <head>Max Kalbeck</head>
                     <p><title>Max Kalbeck: Praktiken des Netzwerkens in Wien um 1900</title></p>
