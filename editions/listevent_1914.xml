@@ -3132,7 +3132,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4693,8 +4693,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474694/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667c0f08cd334071f74b2272</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19140302&amp;seite=1#burgtheater-ein-puppenheim-nora</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77295#pmb474694</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6341,8 +6343,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474763/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667c13a7cd334071f74b9946</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19140319&amp;seite=1#burgtheater-rosmersholm</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94731#pmb474763</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -9298,8 +9302,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474898/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b42d3ced60fbe1f4f3c</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19140505&amp;seite=1#burgtheater-gespenster</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79582#pmb474898</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -14206,8 +14212,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/475141/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667c56dacd334071f75157a0</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19141124&amp;seite=1#burgtheater-john-gabriel-borkman</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79382#pmb475141</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98935#pmb475141</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15158,8 +15167,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/475186/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667c5f70cd334071f75205cd</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19141215&amp;seite=1#burgtheater-hedda-gabler</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79250#pmb475186</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94615#pmb475186</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15673,7 +15685,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

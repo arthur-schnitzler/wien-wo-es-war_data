@@ -751,6 +751,7 @@
             <note type="IDNO" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb280.html</note>
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb280.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb280.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14141</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb50">Wien</placeName>
@@ -1118,6 +1119,10 @@
           <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb29767.html</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29767.html</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29767.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33213</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
           <note type="apis_dates">
             <date from-iso="1901-01-01" to-iso="1903-01-01">1901 – 1903</date>
           </note>
@@ -2035,9 +2040,11 @@
           <idno type="URL" subtype="schnitzler-fischer">https://biblio.ub.uni-freiburg.de/sf/#pmb35053</idno>
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/KS00009794</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35053.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33854</idno>
           <listBibl>
             <bibl type="collections" n="86">Arthur Schnitzler (DLA-Marbach)</bibl>
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>
@@ -2101,8 +2108,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35597.html</idno>
           <idno type="URL" subtype="schnitzler-fischer">https://biblio.ub.uni-freiburg.de/sf/#pmb35597</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35597.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/32597</idno>
           <listBibl>
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
           </listBibl>
           <note type="apis_dates">
@@ -2145,6 +2154,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb185621.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb185621.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/36246/</idno>
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/122950-3</idno>
@@ -2210,6 +2220,9 @@
             <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q109377820</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb14.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb14.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14147</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832|https://ibsenstage.hf.uio.no/pages/venue/14147</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
@@ -2219,6 +2232,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb185621.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb185621.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/36247/</idno>
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/38633-9</idno>
@@ -2232,9 +2246,11 @@
           <idno type="URL" subtype="schnitzler-fischer">https://biblio.ub.uni-freiburg.de/sf/#pmb36247</idno>
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/KS00006075</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb36247.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/32678|https://ibsenstage.hf.uio.no/pages/organisation/32843</idno>
           <listBibl>
             <bibl type="collections" n="86">Arthur Schnitzler (DLA-Marbach)</bibl>
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
           </listBibl>
           <note type="apis_dates">
@@ -2344,6 +2360,7 @@
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb20.html</note>
             <note type="IDNO" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/KS00004119</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb20.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13562</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb57">VII., Neubau</placeName>
@@ -2764,6 +2781,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb37.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb37.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb37.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12211</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/36996/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/341863/</idno>
@@ -3040,6 +3058,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb34399.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34399.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb34399.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14137</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb50681">Wasagasse</placeName>
@@ -4439,6 +4458,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb60854.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb60854.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb60854.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/18951</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb53">III., Landstraße</placeName>
@@ -4776,6 +4796,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb77.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb77.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb77.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14031</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/39666/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/304545/</idno>
@@ -4838,6 +4859,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb40.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb40.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb40.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13060</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb51915">Josefstädter Straße</placeName>
@@ -4854,8 +4876,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb39689.html</idno>
           <idno type="URL" subtype="schnitzler-fischer">https://biblio.ub.uni-freiburg.de/sf/#pmb39689</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb39689.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/34781</idno>
           <listBibl>
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
             <bibl type="collections" n="77">Karl Kraus: SemanticKraus</bibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
@@ -5170,6 +5194,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb40.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb40.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb40.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13060</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb44649">Schlosstheater Schönbrunn</placeName>
@@ -5257,7 +5282,7 @@
           </listBibl>
         </org>
         <org xml:id="pmb45434">
-          <orgName>Neues Theater</orgName>
+          <orgName>Neues Theater [Berlin]</orgName>
           <desc type="entity_type">Theater</desc>
           <desc type="entity_type_id">1012</desc>
           <location type="located_in_place">
@@ -5299,8 +5324,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb45434.html</idno>
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/KS00019899</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb45434.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33174</idno>
           <listBibl>
             <bibl type="collections" n="86">Arthur Schnitzler (DLA-Marbach)</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
           </listBibl>
         </org>
@@ -5801,6 +5828,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb520.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb520.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb520.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12456</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb51">I., Innere Stadt</placeName>
@@ -6009,6 +6037,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb118.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb118.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb118.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12472</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb52">II., Leopoldstadt</placeName>
@@ -6488,6 +6517,10 @@
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Secessionsb%C3%BChne</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb142554.html</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb142554.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33209</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
           <note type="apis_dates">
             <date from-iso="1898-01-01" to-iso="1901-01-01">1898 – 1901</date>
           </note>
@@ -6533,6 +6566,7 @@
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb37.html</note>
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb37.html</note>
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb37.html</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12211</note>
           </location>
           <location type="located_in_place">
             <placeName key="pmb50">Wien</placeName>
@@ -7717,7 +7751,9 @@
           <desc type="entity_type_id">991</desc>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/200360/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb200360.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33168</idno>
           <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>
         </org>
@@ -8106,7 +8142,9 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/211366/</idno>
           <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q130902076</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb211366.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33192|https://ibsenstage.hf.uio.no/pages/organisation/33081</idno>
           <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
           </listBibl>
@@ -11164,6 +11202,48 @@
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb58.html</note>
           </location>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625492/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+        </org>
+        <org xml:id="pmb630927">
+          <orgName>Divadelní spolek »Vlastenecká Omladina« i Viden</orgName>
+          <desc type="entity_type">Theatergruppe</desc>
+          <desc type="entity_type_id">985</desc>
+          <location type="located_in_place">
+            <placeName key="pmb50">Wien</placeName>
+            <geo>48,208333 16,373056</geo>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/50/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/2316/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/20954/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/33999/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/65221/</note>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/65223/</note>
+            <note type="IDNO" subtype="geonames">https://sws.geonames.org/2761369/</note>
+            <note type="IDNO" subtype="geonames">https://sws.geonames.org/2761333/</note>
+            <note type="IDNO" subtype="gnd">https://d-nb.info/gnd/4066009-6</note>
+            <note type="IDNO" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb50.html</note>
+            <note type="IDNO" subtype="legalkraus">https://www.kraus.wienbibliothek.at/legalkraus/pmb50.html</note>
+            <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q1741</note>
+            <note type="IDNO" subtype="wikipedia">https://de.wikipedia.org/wiki/Wien</note>
+            <note type="IDNO" subtype="schnitzler-interviews">https://schnitzler-interviews.acdh.oeaw.ac.at/pmb50.html</note>
+            <note type="IDNO" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb50.html</note>
+            <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb50.html</note>
+            <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb50.html</note>
+            <note type="IDNO" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/DWplace00347</note>
+            <note type="IDNO" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/DWplace00066</note>
+            <note type="IDNO" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/DWplace00085</note>
+            <note type="IDNO" subtype="schnitzler-fischer">https://biblio.ub.uni-freiburg.de/sf/#pmb50</note>
+            <note type="IDNO" subtype="schoenberg-ue">https://www.schoenberg-ue.at/ue/places/place.9.11</note>
+            <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb50.html</note>
+          </location>
+          <location type="located_in_place">
+            <placeName key="pmb630929">Turnergasse 9</placeName>
+            <geo>48,19069 16,335908</geo>
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630929/</note>
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12489</note>
+          </location>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630927/</idno>
           <listBibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>

@@ -333,7 +333,7 @@
               <persName key="pmb12740">Schwarzkopf, Gustav</persName>
             </person>
             <person role="hat teilnehmend">
-              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+              <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb2167">Salten, Felix</persName>
@@ -899,7 +899,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -2668,8 +2668,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/463950/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61afdd3ced60fbe1e56b6</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030208&amp;seite=1#burgtheater-gespenster</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb463950</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3314,7 +3316,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -7785,8 +7787,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/464169/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61affd3ced60fbe1e6186</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030424&amp;seite=1#burgtheater-die-frau-vom-meere</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -8782,7 +8786,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12821,7 +12825,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -16975,7 +16979,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18498,6 +18502,40 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb631073" when-iso="1903-11-26">
+          <eventName n="Lesung">Lesung von Maria Luggin, 26.11.1903</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631073/</idno>
+          <listBibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb32203">Sylvesternacht. Ein Dialog</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631078">Garabella</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb32452">Rache</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb20668">Luggin, Marie</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb300200">Eisenbahnbeamtenclub</placeName>
+              <location>
+                <geo>48,201886 16,363363</geo>
               </location>
             </place>
           </listPlace>
@@ -20432,7 +20470,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

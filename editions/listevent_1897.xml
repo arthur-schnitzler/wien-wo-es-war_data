@@ -1837,9 +1837,11 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208895.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61adfd3ced60fbe1de9c4</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970116&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb208895</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2003,8 +2005,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458748/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dd174cd334071f725ba57</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970117&amp;seite=2#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb458748</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2171,7 +2175,7 @@
           </listBibl>
           <listPerson>
             <person role="hat mitwirkend">
-              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+              <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
@@ -2233,8 +2237,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458754/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dcff6cd334071f7259a45</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970119&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb458754</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -2540,8 +2546,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458766/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dd163cd334071f725b8d9</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970122&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb458766</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3084,6 +3092,9 @@
             <person role="hat mitwirkend">
               <persName key="pmb9617">Röntgen, Julius</persName>
             </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb11857">Kalbeck, Max</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -3197,8 +3208,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458784/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dd249cd334071f725ccfa</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970127&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb458784</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3231,10 +3244,18 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat teilnehmend">
+              <persName key="pmb11857">Kalbeck, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12521">Richter, Hans</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
@@ -3778,8 +3799,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458802/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6672bca7cd334071f78904cb</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970202&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb458802</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5898,6 +5921,9 @@
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb2202">Singer, Wilhelm</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb630957">Politzer, Johanna</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -12340,7 +12366,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14065,7 +14091,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14703,7 +14729,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -16220,7 +16246,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -17329,7 +17355,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -23517,7 +23543,7 @@
           </listBibl>
           <listPerson>
             <person role="hat teilnehmend">
-              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+              <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat mitwirkend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>

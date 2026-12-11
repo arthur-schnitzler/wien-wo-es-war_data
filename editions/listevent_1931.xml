@@ -14607,8 +14607,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/499010/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61bdfd3ced60fbe219ed7</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19310527&amp;seite=1#burgtheater-die-kronpraetendenten</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79943#pmb499010</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15566,7 +15568,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -16063,7 +16065,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -16895,7 +16897,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18712,7 +18714,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -19541,8 +19543,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/499259/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6697961b6af2b0e29faa0aaf</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19310910&amp;seite=1#burgtheater-peer-gynt</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79850#pmb499259</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/99601#pmb499259</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -20760,8 +20765,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/499334/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66979a386af2b0e29faa680d</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19310922&amp;seite=1#burgtheater-die-kronpraetendenten</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79943#pmb499334</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -24814,7 +24821,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -25770,6 +25777,32 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb634686" when-iso="1931-11-15">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »Warum haben wir kein Geld?«, 15.11.1931</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634686/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634597">Warum haben wir kein Geld?</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
               </location>
             </place>
           </listPlace>
@@ -27466,7 +27499,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

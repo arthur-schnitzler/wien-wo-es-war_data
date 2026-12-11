@@ -333,6 +333,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -712,6 +715,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -1165,6 +1171,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -1677,6 +1686,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -2004,6 +2016,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -2525,6 +2540,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -3048,6 +3066,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -3404,6 +3425,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -3891,6 +3915,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -3964,6 +3991,32 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb634694" when-iso="1933-02-09">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »Schützet Franz Joseph!«, 9.2.1933</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634694/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634601">Schützet Franz Joseph!</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb634621">Konzerthaus Wien. Mozart-Saal</placeName>
+              <location>
+                <geo>48,200642 16,377946</geo>
               </location>
             </place>
           </listPlace>
@@ -4397,6 +4450,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -4718,6 +4774,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -5209,6 +5268,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -5757,6 +5819,9 @@
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb625077">Offenbach-Saal</placeName>
+              <location>
+                <geo>48,199739 16,367274</geo>
+              </location>
             </place>
           </listPlace>
         </event>
@@ -7797,7 +7862,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -8201,7 +8266,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13672,7 +13737,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -14008,7 +14073,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18598,7 +18663,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -24165,7 +24230,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

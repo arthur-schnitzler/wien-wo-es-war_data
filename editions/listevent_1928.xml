@@ -3881,6 +3881,32 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb634666" when-iso="1928-02-07">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »Anton Kuhs Panoptikum. Von Grinzing bis Peking«, 7.2.1928</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634666/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634587">Anton Kuhs Panoptikum. Von Grinzing bis Peking</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb634621">Konzerthaus Wien. Mozart-Saal</placeName>
+              <location>
+                <geo>48,200642 16,377946</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb492671" when-iso="1928-02-08">
           <eventName n="Theateraufführung">Aufführung von Es Ist mein Wille!, 8.2.1928</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/492671/</idno>
@@ -8545,6 +8571,32 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb634670" when-iso="1928-03-22">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »In Wien spukt’s«, 22.3.1928</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634670/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634589">In Wien spukt’s</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb634621">Konzerthaus Wien. Mozart-Saal</placeName>
+              <location>
+                <geo>48,200642 16,377946</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb313987" when-iso="1928-03-23">
           <eventName n="Theateraufführung">Aufführung von Das Nachfolge Christi-Spiel, 23.3.1928</eventName>
           <note type="listorg">
@@ -12090,8 +12142,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/493184/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61bbfd3ced60fbe211ef7</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19280505&amp;seite=1#burgtheater-gespenster</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79928#pmb493184</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15249,7 +15303,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18377,7 +18431,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -22565,8 +22619,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/493877/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/669249ee6af2b0e29f3d26ee</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19281029&amp;seite=1#burgtheater-gespenster</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79928#pmb493877</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -24557,6 +24613,32 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb634674" when-iso="1928-11-19">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »Österreich und der Goldfüllfederkönig«, 19.11.1928</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634674/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634591">Österreich und der Goldfüllfederkönig</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb634621">Konzerthaus Wien. Mozart-Saal</placeName>
+              <location>
+                <geo>48,200642 16,377946</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb235176" when-iso="1928-11-20">
           <eventName n="Theateraufführung">Aufführung von Der lebende Leichnam, 20.11.1928</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/235176/</idno>
@@ -24652,7 +24734,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -25291,7 +25373,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

@@ -3303,8 +3303,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/478453/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667d43becd334071f764514b</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19190313&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79345#pmb478453</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94859#pmb478453</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -3427,6 +3430,32 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb634564" when-iso="1919-03-14">
+          <eventName n="Vortrag">Vortrag von Anton Kuh: »Wedekind, der Revolutionär«, 14.3.1919</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634564/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb634567">Wedekind, der Revolutionär</title>
+              <note type="relation-type">ist Lesung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb168900">Österreichischer Ingenieur- und Architektenverein</placeName>
+              <location>
+                <geo>48,20204 16,36338</geo>
               </location>
             </place>
           </listPlace>
@@ -3794,8 +3823,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/478477/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667d4600cd334071f76487d2</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19190322&amp;seite=1#burgtheater-die-wildente</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb478477</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94611#pmb478477</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4433,6 +4465,26 @@
               <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
               <location>
                 <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb634610" when-iso="1919-04-01">
+          <eventName n="Vortrag">Conférence von Anton Kuh zu Frank Wedekinds »Die Büchse der Pandora«, 1.4.1919</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634610/</idno>
+          <listBibl>
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb8363">Kuh, Anton</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb34399">Neue Wiener Bühne</placeName>
+              <location>
+                <geo>48,2195962 16,3589845</geo>
               </location>
             </place>
           </listPlace>
@@ -15171,8 +15223,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/478981/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667f033c4801253dbd1320e5</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19191018&amp;seite=1#burgtheater-klein-eyolf</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98937#pmb478981</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15958,7 +16012,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

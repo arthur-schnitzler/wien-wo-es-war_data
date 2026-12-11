@@ -3368,37 +3368,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457947" when-iso="1896-02-07">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 7.2.1896</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Liebelei, 7.2.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457947/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c0a28cd334071f702040d</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960207&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457950" when-iso="1896-02-07">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 7.2.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457950/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c0a28cd334071f702040d</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c0a4acd334071f70206a4</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960207&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960207&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -4204,8 +4188,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457974/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c0c71cd334071f70235c4</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960216&amp;seite=2#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94960#pmb457974</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -4528,7 +4514,7 @@
               <note type="relation-type">ist Premiere von</note>
             </bibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Premiere von</note>
             </bibl>
           </listBibl>
@@ -4618,7 +4604,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -4713,39 +4699,23 @@
           </listPlace>
         </event>
         <event xml:id="pmb457989" when-iso="1896-02-21">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 21.2.1896</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Freudlose Liebe, 21.2.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457989/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c1546cd334071f702eeba</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960221&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457992" when-iso="1896-02-21">
-          <eventName n="Theateraufführung">Aufführung von Freudlose Liebe, 21.2.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457992/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c1546cd334071f702eeba</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c1560cd334071f702f0f0</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960221&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960221&amp;seite=1#burgtheater-freudlose-liebe</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5027,7 +4997,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -5352,7 +5322,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -6066,7 +6036,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -6711,7 +6681,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -10818,7 +10788,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -11173,7 +11143,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -12013,7 +11983,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -13198,11 +13168,14 @@
             </listOrg>
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/168391/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458262/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458265/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb168391.html</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c6630cd334071f7096054</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c6648cd334071f70962b2</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb168391.html</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1#burgtheater-rechte-der-seele-liebelei</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -13272,29 +13245,6 @@
             </place>
           </listPlace>
         </event>
-        <event xml:id="pmb458262" when-iso="1896-06-09">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 9.6.1896</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458262/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c6630cd334071f7096054</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
         <event xml:id="pmb551128" when-iso="1896-06-09">
           <eventName n="Opernaufführung">Aufführung von Der Trompeter von Säkkingen, 9.6.1896</eventName>
           <note type="listorg">
@@ -13329,8 +13279,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458268/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c8bf9cd334071f70c57ee</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960610&amp;seite=1#burgtheater-die-kronpraetendenten</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94939#pmb458268</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -15319,39 +15271,23 @@
           </listPlace>
         </event>
         <event xml:id="pmb458352" when-iso="1896-09-06">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 6.9.1896</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Freudlose Liebe, 6.9.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458352/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666d3247cd334071f7191920</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960906&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb458355" when-iso="1896-09-06">
-          <eventName n="Theateraufführung">Aufführung von Freudlose Liebe, 6.9.1896</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458355/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666d3247cd334071f7191920</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666d3267cd334071f7191c8d</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960906&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960906&amp;seite=1#burgtheater-freudlose-liebe</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb78370">Freudlose Liebe</title>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -24449,8 +24385,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458661/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dcaa8cd334071f72523d0</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18961218&amp;seite=1#burgtheater-klein-eyolf</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78666#pmb458661</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94959#pmb458661</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -25180,8 +25119,11 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458679/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666dcc9fcd334071f7254f34</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18961228&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78626#pmb458679</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94961#pmb458679</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>

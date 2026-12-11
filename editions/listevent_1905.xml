@@ -160,7 +160,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -2090,7 +2090,7 @@
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
             <person role="hat teilnehmend">
-              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+              <persName key="pmb11036">Burckhard, Max</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -4875,7 +4875,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -6206,8 +6206,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/466005/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b0dd3ced60fbe1e900f</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19050320&amp;seite=1#burgtheater-hedda-gabler</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79250#pmb466005</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -7935,7 +7937,7 @@
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
             <person role="hat teilnehmend">
-              <persName key="pmb11036">Burckhard, Max Eugen</persName>
+              <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat mitwirkend">
               <persName key="pmb15983">Erl, Dora</persName>
@@ -9868,7 +9870,7 @@
                 <orgName key="pmb45430">Kleines Theater</orgName>
               </org>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
             </listOrg>
           </note>
@@ -10027,7 +10029,7 @@
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
               <org role="veranstaltet von">
                 <orgName key="pmb45430">Kleines Theater</orgName>
@@ -10527,7 +10529,7 @@
                 <orgName key="pmb45430">Kleines Theater</orgName>
               </org>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
             </listOrg>
           </note>
@@ -11513,7 +11515,7 @@
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
               <org role="veranstaltet von">
                 <orgName key="pmb45430">Kleines Theater</orgName>
@@ -11738,7 +11740,7 @@
                 <orgName key="pmb45430">Kleines Theater</orgName>
               </org>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
             </listOrg>
           </note>
@@ -12429,7 +12431,7 @@
                 <orgName key="pmb45430">Kleines Theater</orgName>
               </org>
               <org role="veranstaltet von">
-                <orgName key="pmb45434">Neues Theater</orgName>
+                <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
               </org>
               <org role="veranstaltet von">
                 <orgName key="pmb45417">Reinhardt-Bühnen</orgName>
@@ -16880,7 +16882,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -22125,7 +22127,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -23364,7 +23366,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+              <title key="pmb30937">Le nozze di Figaro KV 492</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

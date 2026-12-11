@@ -834,9 +834,11 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10573561</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_66142e0319</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29915.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8547</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
           <note type="references"> </note>
@@ -1172,8 +1174,10 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10576103</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_23e754f00f</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29955.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8545</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -1244,8 +1248,10 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10673853</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_7af5db0e02</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29971.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8544</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -1510,8 +1516,10 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10573562</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_5d3b574452</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb30027.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8542</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
@@ -2608,7 +2616,7 @@
         </bibl>
         <bibl xml:id="pmb30289">
           <title type="main">Jene Asra,… Komödie in 4 Akten</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date notBefore-iso="1909-01-01" when-iso="1909-01-01">1909</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/30289/</idno>
           <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb30289.html</idno>
@@ -3064,7 +3072,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb30445.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_07d60bda87</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb30445.html</idno>
-          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420408.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8543</idno>
+          <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </note>
           <note type="work_kind">Mehraktiges Drama</note>
           <note type="references"> </note>
         </bibl>
@@ -3221,7 +3232,7 @@
           <title type="main">’s Katherl. Volksstück in fünf Aufzügen</title>
           <title type="person_pseudonym">Georg Oberlindober</title>
           <title type="legacy-name-merge">’s Katherl</title>
-          <author key="pmb11036" role="hat-unter-pseudonym-geschrieben">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-unter-pseudonym-geschrieben">Burckhard, Max</author>
           <date>1897-11-25</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/30478/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/77004/</idno>
@@ -3745,7 +3756,7 @@
         </bibl>
         <bibl xml:id="pmb30673">
           <title type="main">Rat Schrimpf. Komödie in fünf Akten</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date>1905-04-13</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/30673/</idno>
           <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb30673.html</idno>
@@ -3931,7 +3942,7 @@
         </bibl>
         <bibl xml:id="pmb30743">
           <title type="main">Die verflixten Frauenzimmer</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date when-iso="1908-11-28">1908-11-28</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/30743/</idno>
           <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb30743.html</idno>
@@ -4523,7 +4534,7 @@
           <note type="work_kind">Text</note>
         </bibl>
         <bibl xml:id="pmb30937">
-          <title type="main">Le nozze di Figaro [KV 492]</title>
+          <title type="main">Le nozze di Figaro KV 492</title>
           <title type="werk_namensvariante">Figaros Hochzeit</title>
           <author key="pmb12303" role="hat-geschaffen-vertonung">Mozart, Wolfgang Amadeus</author>
           <author key="pmb15232" role="hat-geschaffen">Da Ponte, Lorenzo</author>
@@ -4732,7 +4743,7 @@
         </bibl>
         <bibl xml:id="pmb31079">
           <title type="main">Cicero und Horaz</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date notBefore-iso="1903-01-01" when-iso="1903-01-01">1903</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/31079/</idno>
           <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb31079.html</idno>
@@ -4820,7 +4831,7 @@
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb31157">
-          <title type="main">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+          <title type="main">Baumeister Solness. Schauspiel in drei Aufzügen</title>
           <title type="legacy-name-merge">Baumeister Solness</title>
           <title type="legacy-name-merge">Baumeister Solneß. Schauspiel in drei Aufzügen</title>
           <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
@@ -4836,8 +4847,10 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10828701</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_807667439e</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb31157.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8548</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -5423,8 +5436,10 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10588053</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_5f5e6be3d3</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb31395.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8528</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -5450,7 +5465,9 @@
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164137</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31403.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_31c0e18c34</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8552</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -5866,9 +5883,11 @@
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10797954</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_b506890049</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb31557.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8539</idno>
           <note type="collections">
             <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
             <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -8018,6 +8037,18 @@
           <idno type="URL" subtype="tmp-burgtheater">bt_work_bb6ffc2e07</idno>
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
+        <bibl xml:id="pmb32452">
+          <title type="main">Rache</title>
+          <title type="werk_bibliografische-angabe">Neues Wiener Tagblatt, 12. 4. 1903</title>
+          <author key="pmb4494" role="hat-geschaffen">Busse, Carl Hermann</author>
+          <date when-iso="1903-04-12">1903-04-12</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/32452/</idno>
+          <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb32452.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Novellette</note>
+        </bibl>
         <bibl xml:id="pmb32474">
           <title type="main">Robert und Bertram, oder: Die lustigen Vagabunden. Posse mit Gesang in vier Abtheilungen</title>
           <author key="pmb4934" role="hat-geschaffen">Raeder, Gustav</author>
@@ -8239,6 +8270,10 @@
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164129</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb32604.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_87a048b739</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8535</idno>
+          <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </note>
           <note type="work_kind">Mehraktiges Drama</note>
           <note type="references"> </note>
         </bibl>
@@ -8880,7 +8915,7 @@
         </bibl>
         <bibl xml:id="pmb33450">
           <title type="main">Die Bürgermeisterwahl. Ländliche Comödie in vier Acten</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date when-iso="1897-11-20">1897-11-20</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/33450/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb33450.html</idno>
@@ -9423,7 +9458,6 @@
           <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q320353</idno>
           <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_81.html</idno>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Norma_(Oper)</idno>
-          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34251.html</idno>
           <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=11079986</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb34251.html</idno>
           <idno type="URL" subtype="spielplan-oper">https://www.mdw.ac.at/imi/operapolitics/spielplan-wiener-oper/web/opus/363</idno>
@@ -9965,6 +9999,10 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb40061.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_6182ae6ee0</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb40061.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8546</idno>
+          <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </note>
           <note type="work_kind">Mehraktiges Drama</note>
           <note type="references"> </note>
         </bibl>
@@ -10712,6 +10750,18 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
             <bibl type="collections" n="77">Karl Kraus: SemanticKraus</bibl>
           </note>
           <note type="work_kind">Drama</note>
+        </bibl>
+        <bibl xml:id="pmb51907">
+          <title type="main">Der Affe Zarathustras</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <date notBefore-iso="1925-01-01" when-iso="1925-01-01">1925</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/51907/</idno>
+          <idno type="URL" subtype="legalkraus">https://www.kraus.wienbibliothek.at/legalkraus/pmb51907.html</idno>
+          <idno type="URL" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/pmb51907</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
         </bibl>
         <bibl xml:id="pmb52009">
           <title type="main">Die schwarze Mali. Sketch</title>
@@ -11594,6 +11644,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <author key="pmb11740" role="hat-geschaffen">Hofmannsthal, Hugo von</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/76471/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb76471.html</idno>
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76471.html</idno>
           <note type="collections">
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -13402,6 +13453,10 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/77001/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb77001.html</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb77001.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8537</idno>
+          <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </note>
           <note type="work_kind">Drama</note>
         </bibl>
         <bibl xml:id="pmb77003">
@@ -13414,7 +13469,9 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164127</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb77003.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_951ddb8817</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8549</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -18415,13 +18472,17 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <note type="work_kind">Drama</note>
         </bibl>
         <bibl xml:id="pmb78370">
-          <title type="main">Freudlose Liebe</title>
+          <title type="main">Freudlose Liebe. Schauspiel in drei Akten</title>
           <author key="pmb11431" role="hat-geschaffen">Giacosa, Giuseppe</author>
+          <author key="pmb4076" role="hat-ubersetzt">Eisenschitz, Otto</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/78370/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb78370.html</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb78370.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_450dd9858b</idno>
-          <note type="work_kind">Drama</note>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb78398">
           <title type="main">Hexenfang</title>
@@ -32009,19 +32070,6 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb93235.html</idno>
           <note type="work_kind">Rezension</note>
         </bibl>
-        <bibl xml:id="pmb93243">
-          <title type="main">Diritti dell’anima. Commedia in un atto</title>
-          <title type="namensvariante">Rechte der Seele</title>
-          <author key="pmb11431" role="hat-geschaffen">Giacosa, Giuseppe</author>
-          <date when-iso="1894-02-26">1894-02-26</date>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/93243/</idno>
-          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q3709049</idno>
-          <idno type="URL" subtype="tmp-burgtheater">bt_work_88fed7d0c1</idno>
-          <note type="collections">
-            <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
-          </note>
-          <note type="work_kind">Einakter</note>
-        </bibl>
         <bibl xml:id="pmb93246">
           <title type="main">Burgtheater. (»Liebelei« von Arthur Schnitzler. – »Rechte der Seele« von Giacosa.)</title>
           <title type="werk_unter-diesem-namen-oder-kurzel-veroffentlicht">L. A. Terne</title>
@@ -32575,7 +32623,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
         <bibl xml:id="pmb142548">
           <title type="main">Wienerinnen. Lustspiel in drei Aufzügen von Hermann Bahr. Aufgeführt zum erstenmale im Deutschen Volkstheater am 3. October 1900.</title>
           <title type="werk_bibliografische-angabe">Max Burckhard: Wienerinnen. Lustspiel in drei Aufzügen von Hermann Bahr. Aufgeführt zum erstenmale im Deutschen Volkstheater am 3. October 1900. In: Die Zeit, Bd. 25, Nr. 314, 6. 10. 1900, S. 10–11</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date>1900-10-06</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/142548/</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb142548.html</idno>
@@ -32926,7 +32974,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
         <bibl xml:id="pmb148448">
           <title type="main">Schnitzlers »Lebendige Stunden«</title>
           <title type="werk_bibliografische-angabe">Max Burckhard: Schnitzlers »Lebendige Stunden«. In: Die Zeit. Wiener Wochenschrift, Bd. 31, Nr. 397, 10.5.1902, S. 90–91.</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date when-iso="1902-05-10">1902-05-10</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/148448/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb148448.html</idno>
@@ -33220,7 +33268,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164120/</idno>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164120</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_1f420963c5</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8532</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -33231,7 +33281,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164133/</idno>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164133</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_00a8576b34</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8534</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -33606,7 +33658,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
         <bibl xml:id="pmb168892">
           <title type="main">In der Schule des Lebens</title>
           <title type="werk_link">https://books.google.at/books?id=DS86oe4XZjIC&amp;pg=PA517&amp;hl=de&amp;source=gbs_toc_r&amp;cad=2</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date when-iso="1896-08-01">1896-08-01</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/168892/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb168892.html</idno>
@@ -33619,7 +33671,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
         <bibl xml:id="pmb168896">
           <title type="main">Dulfein. Ein Liebesmärchen</title>
           <title type="werk_link">https://anno.onb.ac.at/cgi-content/anno?aid=nfp&amp;datum=18970309&amp;seite=1</title>
-          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max Eugen</author>
+          <author key="pmb11036" role="hat-geschaffen">Burckhard, Max</author>
           <date>1897-01-19</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/168896/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb168896.html</idno>
@@ -34081,7 +34133,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb195360.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_0dc0f22dec</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb195360.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8540</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -40758,7 +40812,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164125</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb257475.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_f94c471bc9</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8551</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -41511,7 +41567,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/335199/</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb335199.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8536</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
@@ -59637,6 +59695,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb2646" role="hat-geschaffen">Speidel, Felix</author>
           <date notBefore-iso="1907-01-01" when-iso="1907-01-01">1907</date>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625300/</idno>
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb625300.html</idno>
           <note type="collections">
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -59665,6 +59724,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb6211" role="hat-geschaffen">Bellini, Vincenzo</author>
           <author key="pmb114666" role="hat-ubersetzt">Seyfried, Joseph</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630758/</idno>
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630758.html</idno>
           <note type="collections">
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
@@ -59675,7 +59735,9 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
           <author key="pmb301181" role="hat-ubersetzt">Klingenfeld, Emma</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630834/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8529</idno>
           <note type="collections">
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Einakter</note>
@@ -59689,6 +59751,204 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
+        </bibl>
+        <bibl xml:id="pmb630934">
+          <title type="main">Nora. Rodinný obraz ve 3 jedn</title>
+          <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630934/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
+        </bibl>
+        <bibl xml:id="pmb631078">
+          <title type="main">Garabella</title>
+          <author key="pmb12611" role="hat-geschaffen">Salus, Hugo</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631078/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Gedicht</note>
+        </bibl>
+        <bibl xml:id="pmb634567">
+          <title type="main">Wedekind, der Revolutionär</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634567/</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634569">
+          <title type="main">Die Erotik des Bürgers</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634569/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634571">
+          <title type="main">Dilettanten der Liebe</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634571/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634573">
+          <title type="main">Ein Pferd, ein Pferd…</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634573/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634575">
+          <title type="main">Die jüdischen Reichen</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634575/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634577">
+          <title type="main">Österreich 1924</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634577/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634579">
+          <title type="main">Was ist unsittliche Kunst?</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634579/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634583">
+          <title type="main">Der Breitner ist schuld!</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634583/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634585">
+          <title type="main">Skandal in Wien</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634585/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634587">
+          <title type="main">Anton Kuhs Panoptikum. Von Grinzing bis Peking</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634587/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634589">
+          <title type="main">In Wien spukt’s</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634589/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634591">
+          <title type="main">Österreich und der Goldfüllfederkönig</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634591/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634593">
+          <title type="main">Anton Kuh liest Zeitung (mit entsprechenden Randbemerkungen)</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634593/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634595">
+          <title type="main">Sachlichkeit in der Erotik</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634595/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634597">
+          <title type="main">Warum haben wir kein Geld?</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634597/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634599">
+          <title type="main">Goethe und die deutsche Reichspräsidentenwahl</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634599/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634601">
+          <title type="main">Schützet Franz Joseph!</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634601/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634603">
+          <title type="main">Das konfiszierte Gehirn oder Vom Hydepark zum Wurstelprater</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634603/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634605">
+          <title type="main">Hamlet oder Das Genie auf dem Tandelmarkt</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634605/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
+        </bibl>
+        <bibl xml:id="pmb634607">
+          <title type="main">Das dümmste Jahrhundert seit Christi Geburt</title>
+          <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634607/</idno>
+          <note type="collections">
+            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+          </note>
+          <note type="work_kind">Vortrag</note>
         </bibl>
       </listBibl>
     </body>

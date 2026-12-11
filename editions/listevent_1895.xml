@@ -3814,8 +3814,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457065/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666abf12cd334071f7e80a33</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950204&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78626#pmb457065</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -5292,9 +5294,11 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208731.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666ad3fdcd334071f7e9b87e</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950219&amp;seite=1#burgtheater-die-kronpraetendenten</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94942#pmb208731</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -6042,9 +6046,11 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208733.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad9d3ced60fbe1dceba</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950227&amp;seite=1#burgtheater-klein-eyolf</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78666#pmb208733</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -10377,8 +10383,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457254/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6669a743cd334071f7d1de34</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950421&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78626#pmb457254</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -12788,8 +12796,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457347/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666a903acd334071f7e434ec</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950522&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78626#pmb457347</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -16327,8 +16337,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457464/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666ae9d0cd334071f7eb75bb</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950906&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94960#pmb457464</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
@@ -18902,10 +18914,13 @@
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35203/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457551/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457554/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35203.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad9d3ced60fbe1dd1df</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61adbd3ced60fbe1dd7fc</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35203.html</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951009&amp;seite=1#burgtheater-liebelei-premiere-von-rechte-der-seele</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951009&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
@@ -19106,29 +19121,6 @@
             </place>
           </listPlace>
         </event>
-        <event xml:id="pmb457554" when-iso="1895-10-09">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 9.10.1895</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457554/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61adbd3ced60fbe1dd7fc</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951009&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
         <event xml:id="pmb549929" when-iso="1895-10-09">
           <eventName n="Opernaufführung">Aufführung von Hamlet, 9.10.1895</eventName>
           <note type="listorg">
@@ -19159,7 +19151,7 @@
           </listPlace>
         </event>
         <event xml:id="pmb42426" when-iso="1895-10-10">
-          <eventName n="Theateraufführung">2. Aufführung von Liebelei, 10.10.1895</eventName>
+          <eventName n="Theateraufführung">2. Aufführung von Liebelei; Rechte der Seele, 10.10.1895</eventName>
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
@@ -19168,11 +19160,14 @@
             </listOrg>
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/42426/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457557/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457560/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb42426.html</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af1d0cd334071f7ec1f50</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af1e0cd334071f7ec20d1</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb42426.html</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1#burgtheater-liebelei-schauspiel-in-drei-akten</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -19205,29 +19200,6 @@
               <persName key="pmb2167">Salten, Felix</persName>
             </person>
           </listPerson>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457557" when-iso="1895-10-10">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 10.10.1895</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457557/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af1d0cd334071f7ec1f50</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -19481,37 +19453,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457566" when-iso="1895-10-12">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 12.10.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Liebelei; Rechte der Seele, 12.10.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457566/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af33acd334071f7ec3e26</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951012&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457569" when-iso="1895-10-12">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 12.10.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457569/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af33acd334071f7ec3e26</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af347cd334071f7ec3f9c</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951012&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951012&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -19786,11 +19742,14 @@
             </listOrg>
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/199341/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457578/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457581/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb199341.html</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af52dcd334071f7ec6738</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af544cd334071f7ec68e9</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb199341.html</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1#burgtheater-liebelei-rechte-der-seele</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -19812,29 +19771,6 @@
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
           </listPerson>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457578" when-iso="1895-10-15">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 15.10.1895</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457578/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af52dcd334071f7ec6738</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -20168,7 +20104,7 @@
           </listPlace>
         </event>
         <event xml:id="pmb199362" when-iso="1895-10-20">
-          <eventName n="Theateraufführung">5. Aufführung von Liebelei, 20.10.1895</eventName>
+          <eventName n="Theateraufführung">5. Aufführung von Rechte der Seele; Liebelei, 20.10.1895</eventName>
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
@@ -20177,10 +20113,13 @@
             </listOrg>
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/199362/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457596/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457599/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb199362.html</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af820cd334071f7eca571</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af82fcd334071f7eca6a0</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2#burgtheater-liebelei-schauspiel-in-drei-akten</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -20188,6 +20127,10 @@
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -20221,29 +20164,6 @@
           <listBibl>
             <bibl>
               <title key="pmb30951">König Richard der Zweite. In fünf Aufzügen</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457596" when-iso="1895-10-20">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 20.10.1895</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457596/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af820cd334071f7eca571</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20618,37 +20538,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457614" when-iso="1895-10-26">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 26.10.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Liebelei, 26.10.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457614/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666afaa9cd334071f7ecda7f</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951026&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457617" when-iso="1895-10-26">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 26.10.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457617/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666afaa9cd334071f7ecda7f</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666afabacd334071f7ecdbc3</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951026&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951026&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -21684,37 +21588,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457653" when-iso="1895-11-06">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 6.11.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Liebelei, 6.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457653/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0ab2cd334071f7ee277c</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951106&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457656" when-iso="1895-11-06">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 6.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457656/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0ab2cd334071f7ee277c</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0ac5cd334071f7ee28c9</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951106&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951106&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -22662,37 +22550,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457683" when-iso="1895-11-15">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 15.11.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Liebelei; Rechte der Seele, 15.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457683/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b10efcd334071f7eea7b5</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951115&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457686" when-iso="1895-11-15">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 15.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457686/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b10efcd334071f7eea7b5</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b1100cd334071f7eea929</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951115&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951115&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -23513,7 +23385,7 @@
           </listPlace>
         </event>
         <event xml:id="pmb208794" when-iso="1895-11-24">
-          <eventName n="Theateraufführung">11. Aufführung von Liebelei, 24.11.1895</eventName>
+          <eventName n="Theateraufführung">11. Aufführung von Liebelei; Rechte der Seele, 24.11.1895</eventName>
           <note type="listorg">
             <listOrg>
               <org role="veranstaltet von">
@@ -23522,10 +23394,13 @@
             </listOrg>
           </note>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/208794/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457722/</idno>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457725/</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208794.html</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2cdecd334071f7f0eb5b</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2d04cd334071f7f0ee5d</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1#burgtheater-rechte-der-seele-schauspiel-in-einem-act</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -23566,29 +23441,6 @@
           <listBibl>
             <bibl>
               <title key="pmb420853">König Heinrich VI. 1. Teil</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457722" when-iso="1895-11-24">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 24.11.1895</eventName>
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457722/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2cdecd334071f7f0eb5b</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -24179,37 +24031,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457746" when-iso="1895-11-30">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 30.11.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Liebelei, 30.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457746/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b1831cd334071f7ef40ef</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951130&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457749" when-iso="1895-11-30">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 30.11.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457749/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b1831cd334071f7ef40ef</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b1841cd334071f7ef4224</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951130&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951130&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -24756,37 +24592,21 @@
           </listPlace>
         </event>
         <event xml:id="pmb457767" when-iso="1895-12-05">
-          <eventName n="Theateraufführung">Aufführung von Rechte der Seele, 5.12.1895</eventName>
+          <eventName n="Theateraufführung">Aufführung von Rechte der Seele; Liebelei, 5.12.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457767/</idno>
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0576cd334071f7edbc52</idno>
-          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951205&amp;seite=1#burgtheater-rechte-der-seele</idno>
-          <listBibl>
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-          </listBibl>
-          <listBibl>
-            <bibl>
-              <title key="pmb93243">Diritti dell’anima. Commedia in un atto</title>
-              <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-          </listBibl>
-          <listPlace>
-            <place>
-              <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
-              <location>
-                <geo>48,210333 16,361139</geo>
-              </location>
-            </place>
-          </listPlace>
-        </event>
-        <event xml:id="pmb457770" when-iso="1895-12-05">
-          <eventName n="Theateraufführung">Aufführung von Liebelei, 5.12.1895</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457770/</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0576cd334071f7edbc52</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b0588cd334071f7edbdc9</idno>
+          <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951205&amp;seite=1#burgtheater-rechte-der-seele</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951205&amp;seite=1#burgtheater-liebelei</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
           </listBibl>
           <listBibl>
+            <bibl>
+              <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
               <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
               <note type="relation-type">ist Aufführung von</note>
@@ -25756,8 +25576,10 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457800/</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2f2fcd334071f7f11b93</idno>
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951215&amp;seite=2#burgtheater-die-stuetzen-der-gesellschaft</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94960#pmb457800</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
           <listBibl>
             <bibl>
