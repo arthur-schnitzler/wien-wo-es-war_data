@@ -6811,6 +6811,58 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb637481" when-iso="1888-03-19">
+          <eventName n="Theaterpremiere">Premiere von Nora, 19.3.1888</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637481/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/76480#1888-03-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28443">Berg, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633790">Bukovics</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157380">Franker, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb155808">Goßmann, Friederike</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307965">Gunz, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634313">Schamberg, Julie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb324073" when-iso="1888-03-20">
           <eventName n="Theateraufführung">Aufführung von König Heinrich IV.  2. Teil, 20.3.1888</eventName>
           <note type="listorg">
@@ -7003,6 +7055,58 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637492" when-iso="1888-03-21">
+          <eventName n="Theateraufführung">Aufführung von Nora, 21.3.1888</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637492/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/76480#1888-03-21</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28443">Berg, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633790">Bukovics</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157380">Franker, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb155808">Goßmann, Friederike</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307965">Gunz, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634313">Schamberg, Julie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>

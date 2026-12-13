@@ -878,6 +878,33 @@
           <note type="work_kind">Mehraktiges Drama</note>
           <note type="references"> </note>
         </bibl>
+        <bibl xml:id="pmb29919">
+          <title type="main">Komödie der Liebe</title>
+          <title type="legacy-name-merge">Komödie der Liebe</title>
+          <title type="legacy-name-merge">Komödie der Liebe</title>
+          <title type="legacy-name-merge">Komödie der Liebe</title>
+          <title type="legacy-name-merge">Die Comödie der Liebe</title>
+          <author key="pmb11798" role="hat-geschaffen">Ibsen, Henrik</author>
+          <date notBefore-iso="1862-01-01" when-iso="1862-01-01">1862</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/29919/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164111/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164119/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/164128/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/306122/</idno>
+          <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb29919.html</idno>
+          <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164111</idno>
+          <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164119</idno>
+          <idno type="URL" subtype="bahr-tsn">https://bahr-textverzeichnis.acdh.oeaw.ac.at/TSN-listperson.html#pmb164128</idno>
+          <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/work/single.xhtml?id=10867654</idno>
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29919.html</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/work/8538</idno>
+          <note type="collections">
+            <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </note>
+          <note type="work_kind">Mehraktiges Drama</note>
+          <note type="references">   </note>
+        </bibl>
         <bibl xml:id="pmb29923">
           <title type="main">Der Weg ins Freie. Roman</title>
           <title type="werk_bibliografische-angabe">Die neue Rundschau, Jg. 19, H. 1–6, Januar–Juni 1908</title>
@@ -2713,6 +2740,27 @@
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
           </note>
           <note type="work_kind">Oper</note>
+        </bibl>
+        <bibl xml:id="pmb30371">
+          <title type="main">Streichquintett C-Dur D 956</title>
+          <title type="legacy-name-merge">Streichquintett C-Dur D 956</title>
+          <title type="legacy-name-merge">Quintette, Violine (2), Viola, Violoncello (2), D 956 (C-Dur)</title>
+          <author key="pmb12729" role="hat-geschaffen">Schubert, Franz</author>
+          <date notBefore-iso="1853-01-01" when-iso="1853-01-01">1853</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/30371/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/77654/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/203438/</idno>
+          <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb30371.html</idno>
+          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb30371.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300141483</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1416.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (Streicher)</note>
+          <note type="references"> </note>
         </bibl>
         <bibl xml:id="pmb30375">
           <title type="main">Das Prinzip. Lustspiel</title>
@@ -5699,6 +5747,18 @@
           <figure>
             <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Greta_Pfeil-Sigurd_Wallen-Gamla_Heidelberg.jpg/250px-Greta_Pfeil-Sigurd_Wallen-Gamla_Heidelberg.jpg" />
           </figure>
+        </bibl>
+        <bibl xml:id="pmb31507">
+          <title type="main">Klaviertrio g-Moll, op. 15</title>
+          <author key="pmb3952" role="hat-geschaffen">Smetana, Bedřich</author>
+          <date notBefore-iso="1855-01-01" when-iso="1855-01-01">1855</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/31507/</idno>
+          <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb31507.html</idno>
+          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb31507.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (mit Klavier)</note>
         </bibl>
         <bibl xml:id="pmb31511">
           <title type="main">Hanneles Himmelfahrt. Traumdichtung in zwei Teilen</title>
@@ -12252,12 +12312,15 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb76668">
-          <title type="main">Der Wunsch</title>
+          <title type="main">Der Wunsch. Märchenspiel in einem Akt</title>
           <author key="pmb2570" role="hat-geschaffen">Lothar, Rudolf</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/76668/</idno>
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb76668.html</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76668.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_e145c87ffb</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
           <note type="work_kind">Einakter</note>
         </bibl>
         <bibl xml:id="pmb76670">
@@ -14165,6 +14228,41 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Instrumentalkonzert</note>
+        </bibl>
+        <bibl xml:id="pmb77151">
+          <title type="main">Klaviersonate Nr. 30 E-Dur, op. 109</title>
+          <title type="legacy-name-merge">Sonaten, Klavier, op. 109 (E-Dur)</title>
+          <author key="pmb10866" role="hat-geschaffen">Beethoven, Ludwig van</author>
+          <date notBefore-iso="1820-01-01" when-iso="1820-01-01">1820</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/77151/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/205052/</idno>
+          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb77151.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300016875</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q146752</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2545.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviersonate_Nr._30_(Beethoven)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb77152">
+          <title type="main">Klaviersonate Nr. 32 c-Moll, op. 111</title>
+          <title type="legacy-name-merge">Klaviersonate c-Moll, op. 111</title>
+          <author key="pmb10866" role="hat-geschaffen">Beethoven, Ludwig van</author>
+          <date notBefore-iso="1822-01-01" when-iso="1822-01-01">1822</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/77152/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/201437/</idno>
+          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb77152.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300016891</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q146793</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_153.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviersonate_Nr._32_(Beethoven)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
         </bibl>
         <bibl xml:id="pmb77164">
           <title type="main">Messe C-Dur, op. 86</title>
@@ -21536,6 +21634,24 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Mehraktiges Drama</note>
+        </bibl>
+        <bibl xml:id="pmb80307">
+          <title type="main">Klaviersonate Nr. 2 b-Moll, op. 35</title>
+          <title type="legacy-name-merge">Sonaten, Klavier, op. 35 (b-Moll)</title>
+          <author key="pmb14959" role="hat-geschaffen">Chopin, Frédéric</author>
+          <date notBefore-iso="1839-01-01" when-iso="1839-01-01">1839</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/80307/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/205753/</idno>
+          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb80307.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300037864</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q284448</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3068.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviersonate_Nr._2_(Chopin)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
         </bibl>
         <bibl xml:id="pmb80311">
           <title type="main">Wiener Leut'</title>
@@ -37968,6 +38084,23 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Verdi_Ernani_libretto_German.jpg/250px-Verdi_Ernani_libretto_German.jpg" />
           </figure>
         </bibl>
+        <bibl xml:id="pmb201508">
+          <title type="main">Erlkönig</title>
+          <author key="pmb11461" role="hat-geschaffen">Goethe, Johann Wolfgang von</author>
+          <author key="pmb12729" role="hat-geschaffen">Schubert, Franz</author>
+          <date notBefore-iso="1821-01-01" when-iso="1821-01-01">1821</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/201508/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/30022026X</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q1134417</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_205.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Erlk%C3%B6nig_(Schubert)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+          </note>
+          <figure>
+            <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Schubert_-_Erlk%C3%B6nig_-_M._1-5.svg/250px-Schubert_-_Erlk%C3%B6nig_-_M._1-5.svg.png" />
+          </figure>
+        </bibl>
         <bibl xml:id="pmb201517">
           <title type="main">Dinorah</title>
           <author key="pmb8931" role="hat-geschaffen">Meyerbeer, Giacomo</author>
@@ -38693,6 +38826,19 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           </note>
           <note type="work_kind">Chormusik</note>
         </bibl>
+        <bibl xml:id="pmb202952">
+          <title type="main">Klaviersonate h-Moll</title>
+          <author key="pmb8679" role="hat-geschaffen">Liszt, Franz</author>
+          <date from-iso="1852-01-01" to-iso="1853-01-01">1852 – 1853</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/202952/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/30009471X</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1076.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
         <bibl xml:id="pmb202956">
           <title type="main">Jean de Paris</title>
           <author key="pmb195221" role="hat-geschaffen">Boieldieu, François</author>
@@ -38888,6 +39034,19 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
           <note type="work_kind">Oratorium</note>
+        </bibl>
+        <bibl xml:id="pmb203296">
+          <title type="main">Klaviersonate B-Dur D 960</title>
+          <author key="pmb12729" role="hat-geschaffen">Schubert, Franz</author>
+          <date notBefore-iso="1828-01-01" when-iso="1828-01-01">1828</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/203296/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300141939</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1299.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
         </bibl>
         <bibl xml:id="pmb203322">
           <title type="main">Der Ring des Nibelungen. Dritter Tag: Götterdämmerung</title>
@@ -39425,6 +39584,40 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <note type="work_kind">Klavier solo</note>
           <note type="references"> </note>
         </bibl>
+        <bibl xml:id="pmb204104">
+          <title type="main">Klaviersonate C-Dur, op. 53</title>
+          <author key="pmb10866" role="hat-geschaffen">Beethoven, Ludwig van</author>
+          <date notBefore-iso="1805-01-01" when-iso="1805-01-01">1805</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/204104/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300016786</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q146535</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1857.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviersonate_Nr._21_(Beethoven)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+          <figure>
+            <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Waldstein.PNG/250px-Waldstein.PNG" />
+          </figure>
+        </bibl>
+        <bibl xml:id="pmb204106">
+          <title type="main">Klaviersonate f-Moll, op. 2 Nr. 1</title>
+          <author key="pmb10866" role="hat-geschaffen">Beethoven, Ludwig van</author>
+          <date notBefore-iso="1795-01-01" when-iso="1795-01-01">1795</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/204106/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300016506</idno>
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q145813</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1858.html</idno>
+          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Klaviersonate_Nr._1_(Beethoven)</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+          <figure>
+            <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Beethoven_Sonate_1_mvt1.jpg/250px-Beethoven_Sonate_1_mvt1.jpg" />
+          </figure>
+        </bibl>
         <bibl xml:id="pmb204139">
           <title type="main">Klaviersonate Nr. 2 fis-Moll, op. 2</title>
           <title type="legacy-name-merge">Klaviersonate Nr. 2 fis-Moll, op. 2</title>
@@ -39498,6 +39691,19 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           </note>
           <note type="work_kind">Kammermusik (Streicher)</note>
         </bibl>
+        <bibl xml:id="pmb204210">
+          <title type="main">Klaviersonate Nr. 2 g-Moll, op. 22</title>
+          <author key="pmb12733" role="hat-geschaffen">Schumann, Robert</author>
+          <date from-iso="1833-01-01" to-iso="1835-01-01">1833 – 1835</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/204210/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300146558</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_1926.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
         <bibl xml:id="pmb204214">
           <title type="main">Doppelquartett e-Moll, op. 87</title>
           <author key="pmb9968" role="hat-geschaffen">Spohr, Louis</author>
@@ -39510,6 +39716,19 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
           <note type="work_kind">Kammermusik (Streicher)</note>
+        </bibl>
+        <bibl xml:id="pmb204388">
+          <title type="main">Variationen und Fuge für Klavier Es-Dur, op. 35</title>
+          <author key="pmb10866" role="hat-geschaffen">Beethoven, Ludwig van</author>
+          <date notBefore-iso="1802-01-01" when-iso="1802-01-01">1802</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/204388/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300017537</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_2036.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
         </bibl>
         <bibl xml:id="pmb204455">
           <title type="main">Mireille</title>
@@ -39904,6 +40123,18 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="13">No WikiData-ID found</bibl>
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb205964">
+          <title type="main">Soirées de Vienne</title>
+          <author key="pmb8679" role="hat-geschaffen">Liszt, Franz</author>
+          <date notBefore-iso="1852-01-01" when-iso="1852-01-01">1852</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/205964/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300213506</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_3244.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb205984">
@@ -41772,6 +42003,18 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <note type="collections">
             <bibl type="collections" n="30">Hanslick Online</bibl>
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb362416">
+          <title type="main">Du bist die Ruh</title>
+          <author key="pmb39101" role="hat-geschaffen">Rückert, Friedrich</author>
+          <author key="pmb12729" role="hat-geschaffen">Schubert, Franz</author>
+          <date notBefore-iso="1823-01-01" when-iso="1823-01-01">1823</date>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/362416/</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/300274068</idno>
+          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_work_id_4805.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="30">Hanslick Online</bibl>
           </note>
         </bibl>
         <bibl xml:id="pmb362444">
@@ -59769,6 +60012,494 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
             <bibl type="collections" n="24">manually created entity</bibl>
           </note>
           <note type="work_kind">Gedicht</note>
+        </bibl>
+        <bibl xml:id="pmb631095">
+          <title type="main">Cellosonate op. 24</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631095/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0006.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (mit Klavier)</note>
+        </bibl>
+        <bibl xml:id="pmb631101">
+          <title type="main">Quartett op. 13</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631101/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0009.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (Streicher)</note>
+        </bibl>
+        <bibl xml:id="pmb631107">
+          <title type="main">Sonate f-Moll op. 1</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631107/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0012.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb631125">
+          <title type="main">Streichquartett op. 20</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631125/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0021.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (Streicher)</note>
+        </bibl>
+        <bibl xml:id="pmb631129">
+          <title type="main">Zemlinsky</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631129/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0023.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631135">
+          <title type="main">Die Sonne sinkt</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631135/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0026.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631137">
+          <title type="main">Hoffmann</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631137/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0027.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631145">
+          <title type="main">Streicher</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631145/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0031.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631157">
+          <title type="main">Acherontisches Frösteln</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631157/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0037.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631159">
+          <title type="main">B. Köhler</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631159/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0038.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631177">
+          <title type="main">Erntelieder</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631177/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0047.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631183">
+          <title type="main">G. Brecher</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631183/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0050.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631187">
+          <title type="main">H. Bischoff</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631187/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0052.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631195">
+          <title type="main">Jentsch</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631195/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0056.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631207">
+          <title type="main">O. Naumann</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631207/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0062.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631209">
+          <title type="main">Pfitzner</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631209/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0063.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631213">
+          <title type="main">R. Strauss</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631213/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0065.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631217">
+          <title type="main">Schillings</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631217/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0067.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631241">
+          <title type="main">Th. Streicher</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631241/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0079.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631243">
+          <title type="main">Traumbilder</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631243/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0080.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631251">
+          <title type="main">Vrieslander</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631251/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0084.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631255">
+          <title type="main">»Aus den Knospen quellen sachte« op. 14/I</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631255/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0086.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631261">
+          <title type="main">»Gieb mir« op. 10/6</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631261/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0089.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631263">
+          <title type="main">»Heiterkeit, güldene komm« Nietzsche</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631263/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0090.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631265">
+          <title type="main">»Meine weissen Ara« op. 14/IV</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631265/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0091.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631267">
+          <title type="main">»Nacht für Nacht« op. 10/8 Marschalk</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631267/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0092.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb631269">
+          <title type="main">»Schenk ein« Stolzenberg</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631269/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0093.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631273">
+          <title type="main">»Sieh, mein Kind« op. 14/III und »Waller im Schnee« op. 14/V:1-4</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631273/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0095.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631275">
+          <title type="main">»Vigilien«[-Gesänge] op. 12</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631275/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0096.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Lied</note>
+        </bibl>
+        <bibl xml:id="pmb631277">
+          <title type="main">»Weidenwald« op. 16</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631277/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0097.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631291">
+          <title type="main">Fuge C-Dur</title>
+          <author key="pmb10806" role="hat-geschaffen-vertonung">Bach, Johann Sebastian</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631291/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0104.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb631595">
+          <title type="main">Nocturne cis-Moll</title>
+          <author key="pmb14959" role="hat-geschaffen-vertonung">Chopin, Frédéric</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631595/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0256.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb631621">
+          <title type="main">Polnische Lieder</title>
+          <author key="pmb14959" role="hat-geschaffen-vertonung">Chopin, Frédéric</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631621/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0269.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Lied</note>
+        </bibl>
+        <bibl xml:id="pmb631931">
+          <title type="main">Streichquartett F-Dur op. 50/5</title>
+          <author key="pmb11624" role="hat-geschaffen-vertonung">Haydn, Joseph</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/631931/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0424.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Kammermusik (Streicher)</note>
+        </bibl>
+        <bibl xml:id="pmb632106">
+          <title type="main">Harmonies du soir</title>
+          <author key="pmb8679" role="hat-geschaffen-vertonung">Liszt, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632106/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0512.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb632114">
+          <title type="main">Tarantella aus »Venezia e Napoli«</title>
+          <author key="pmb8679" role="hat-geschaffen-vertonung">Liszt, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632114/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0516.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb632176">
+          <title type="main">Andantino</title>
+          <author key="pmb8679" role="hat-geschaffen-vertonung">Liszt, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632176/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0547.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb632182">
+          <title type="main">Arpeggio</title>
+          <author key="pmb8679" role="hat-geschaffen-vertonung">Liszt, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632182/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0550.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb632674">
+          <title type="main">Impromptu c-Moll</title>
+          <author key="pmb12729" role="hat-geschaffen-vertonung">Schubert, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632674/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0796.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb632686">
+          <title type="main">Moment musical Nr. 2</title>
+          <author key="pmb12729" role="hat-geschaffen-vertonung">Schubert, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632686/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0802.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb632710">
+          <title type="main">Impromptu as-Moll</title>
+          <author key="pmb12729" role="hat-geschaffen-vertonung">Schubert, Franz</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/632710/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_0814.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+          <note type="work_kind">Klavier solo</note>
+        </bibl>
+        <bibl xml:id="pmb633220">
+          <title type="main">Valse impromptu für Klavier op. 6</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633220/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1069.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633222">
+          <title type="main">»Urworte Orphisch« op. 19 (Ulanowsky, Grube) Gutheil</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633222/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1070.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633228">
+          <title type="main">Toccata, Adagio</title>
+          <author key="pmb10806" role="hat-geschaffen-vertonung">Bach, Johann Sebastian</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633228/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1073.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633358">
+          <title type="main">Lieder</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633358/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1138.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633368">
+          <title type="main">Lieder (»Sommernacht«, »Acherontisches Frösteln«, »Mein Stern«, »Himmelfahrt«, »Geheimnis«, »Die Sonne sinkt«, »Helle Nacht«, »Ideale Landschaft«, »Vigilien II«, »Schöne Junitage«, »Aus den Knospen quellen sachte«, »Waller im Schnee II«</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633368/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1143.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633372">
+          <title type="main">Lieder Brahms</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633372/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1145.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633378">
+          <title type="main">Lieder op. 16</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633378/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1148.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633380">
+          <title type="main">Lieder opp. 11/3, 17/2, 17/3, 10/4, 14/V</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633380/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1149.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633382">
+          <title type="main">Lieder: »Heißt es viel dich bitten« op. 14/II</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633382/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1150.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633438">
+          <title type="main">Ballade</title>
+          <author key="pmb28247" role="hat-geschaffen-vertonung">Ansorge, Konrad</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633438/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1178.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633490">
+          <title type="main">Berceuse</title>
+          <author key="pmb14959" role="hat-geschaffen-vertonung">Chopin, Frédéric</author>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633490/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1204.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
+        </bibl>
+        <bibl xml:id="pmb633673">
+          <title type="main">Sonate Nr. 2 e-Moll op. 21</title>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/633673/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_temp_werk_1321.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </note>
         </bibl>
         <bibl xml:id="pmb634567">
           <title type="main">Wedekind, der Revolutionär</title>

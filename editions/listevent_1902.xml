@@ -10857,6 +10857,112 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638712" when-iso="1902-05-09">
+          <eventName n="Theaterpremiere">Premiere von Peer Gynt, 9.5.1902</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb29767">Akademischer Verein für Kunst und Literatur</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638712/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79179#1902-05-09</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633782">Brenneis, Vally, von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633783">Brenner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb14581">Broda, Moritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154198">Furlani</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2349">Gutheil-Schoder, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633998">Hofbauer</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12022">Körner, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154086">Licho, Adolf Edgar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634157">Mentzl, P.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634166">Moncza</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634256">Reingruber, Jenny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb49827">Retty, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb156903">Russeck, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634322">Schmidt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26873">Weiss, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148776">Wiecke, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb305046">Gutheil, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209256" when-iso="1902-05-10">
           <eventName n="Theateraufführung">Aufführung von Die Hoffnung auf Segen, 10.5.1902</eventName>
           <note type="listorg">
@@ -10939,6 +11045,112 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638741" when-iso="1902-05-10">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 10.5.1902</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb29767">Akademischer Verein für Kunst und Literatur</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638741/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79179#1902-05-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633782">Brenneis, Vally, von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633783">Brenner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb14581">Broda, Moritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154198">Furlani</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2349">Gutheil-Schoder, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633998">Hofbauer</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12022">Körner, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154086">Licho, Adolf Edgar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634157">Mentzl, P.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634166">Moncza</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634256">Reingruber, Jenny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb49827">Retty, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb156903">Russeck, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634322">Schmidt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26873">Weiss, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148776">Wiecke, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb305046">Gutheil, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -22558,6 +22770,73 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638844" when-iso="1902-12-12">
+          <eventName n="Theaterpremiere">Premiere von Nora, 12.12.1902</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638844/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/96337#1902-12-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb154362">Blaha, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633900">Gartner, Regina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633910">Gerzhofer, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633951">Hanke, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4179">Jensen, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28392">Krauß, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634128">Maihardt, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3335">Petri, Lilli</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634334">Schrodt, Therese</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634392">Stiassni, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
               </location>
             </place>
           </listPlace>

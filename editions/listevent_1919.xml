@@ -3305,6 +3305,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19190313&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79345#pmb478453</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94859#pmb478453</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79345#pmb478453|https://ibsenstage.hf.uio.no/pages/event/94859#pmb478453</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -3315,6 +3316,65 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2642">Speidel-Haeberle, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634065">Kosch, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634067">Krall, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19901">Kutschera, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20522">Bubna-Littitz, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9858">Seidler, Alma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10995">Brandt, Theodor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -3825,6 +3885,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19190322&amp;seite=1#burgtheater-die-wildente</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb478477</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94611#pmb478477</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb478477|https://ibsenstage.hf.uio.no/pages/event/94611#pmb478477</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -3835,6 +3896,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2642">Speidel-Haeberle, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21713">Müller, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb22228">Osten, Susanne von der</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9858">Seidler, Alma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -15234,6 +15348,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634135">Manhart, T.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

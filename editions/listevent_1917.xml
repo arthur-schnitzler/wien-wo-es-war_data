@@ -8979,6 +8979,85 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640763" when-iso="1917-05-05">
+          <eventName n="Theaterpremiere">Premiere von Die Wildente, 5.5.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640763/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79670#1917-05-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb300494">Barnay, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633812">Danegger, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634023">Jacobsen, Grete</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634028">Jenny, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634095">Kühne, Felix</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634141">Marlitz, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb175671">Mauth, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634165">Momber, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634270">Riedl, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634303">Sanden, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634333">Schreiber, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634366">Sering, Maja</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10074">Straub, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634408">Stärk, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634507">Wolfgang, Martin</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb477103" when-iso="1917-05-06">
           <eventName n="Theateraufführung">Aufführung von Torquato Tasso, 6.5.1917</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/477103/</idno>
@@ -9382,6 +9461,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640783" when-iso="1917-05-11">
+          <eventName n="Theaterpremiere">Premiere von Nora, 11.5.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640783/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79671#1917-05-11</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb300494">Barnay, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6145">Bassermann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633810">Danegger, Berta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb337701">Hartwig, Mela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb170177">Höllering, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634141">Marlitz, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634333">Schreiber, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb298077" when-iso="1917-05-12">
           <eventName n="Panoramabesuch">Besuch des Kaiserpanoramas [Wien, Schubertring 4], 12.5.1917</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/298077/</idno>
@@ -9584,6 +9718,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640795" when-iso="1917-05-14">
+          <eventName n="Theateraufführung">Aufführung von Nora, 14.5.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640795/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79671#1917-05-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb300494">Barnay, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6145">Bassermann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633810">Danegger, Berta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb337701">Hartwig, Mela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb170177">Höllering, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634141">Marlitz, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634333">Schreiber, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
               </location>
             </place>
           </listPlace>
@@ -11284,6 +11473,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640807" when-iso="1917-06-12">
+          <eventName n="Theaterpremiere">Premiere von Hedda Gabler, 12.6.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb211375">Wiener Stadttheater [8. Wiener Gemeindebezirk]</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640807/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98697#1917-06-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb12022">Körner, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634138">Manstedt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634263">Rhoden, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25679">Strobl, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634460">Walter, Kurt</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb211373">Wiener Stadttheater [8. Wiener Gemeindebezirk]</placeName>
+              <location>
+                <geo>48,21327 16,34629</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb477223" when-iso="1917-06-13">
           <eventName n="Theateraufführung">Aufführung von Könige, 13.6.1917</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/477223/</idno>
@@ -11436,6 +11671,40 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640816" when-iso="1917-06-15">
+          <eventName n="Theaterpremiere">Premiere von Nora, 15.6.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640816/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/93964#1917-06-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633849">Erwin, Gertrud</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -11910,6 +12179,134 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640821" when-iso="1917-08-14">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 14.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640821/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640836" when-iso="1917-08-15">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 15.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640836/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582082" when-iso="1917-08-16">
           <eventName n="Opernaufführung">Aufführung von Das Heimchen am Herd, 16.8.1917</eventName>
           <note type="listorg">
@@ -11935,6 +12332,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640851" when-iso="1917-08-16">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 16.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640851/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-16</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -12022,6 +12483,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640866" when-iso="1917-08-17">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 17.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640866/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-17</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582090" when-iso="1917-08-18">
           <eventName n="Opernaufführung">Aufführung von Aida, 18.8.1917</eventName>
           <note type="listorg">
@@ -12051,6 +12576,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640881" when-iso="1917-08-18">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 18.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640881/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-18</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582094" when-iso="1917-08-19">
           <eventName n="Opernaufführung">Aufführung von Die Lustigen Weiber von Windsor, 19.8.1917</eventName>
           <note type="listorg">
@@ -12076,6 +12665,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640896" when-iso="1917-08-19">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 19.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640896/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -12207,6 +12860,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640911" when-iso="1917-08-20">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 20.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640911/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-20</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209887" when-iso="1917-08-21">
           <eventName n="Theateraufführung">Aufführung von Gabriel Schillings Flucht. Drama, 21.8.1917</eventName>
           <note type="listorg">
@@ -12241,6 +12958,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640926" when-iso="1917-08-21">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 21.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640926/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-21</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582110" when-iso="1917-08-22">
           <eventName n="Opernaufführung">Aufführung von Don Juan (Don Giovanni), 22.8.1917</eventName>
           <note type="listorg">
@@ -12266,6 +13047,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640941" when-iso="1917-08-22">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 22.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640941/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-22</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -12299,6 +13144,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640956" when-iso="1917-08-23">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 23.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640956/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-23</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582118" when-iso="1917-08-24">
           <eventName n="Opernaufführung">Aufführung von Die Hugenotten, 24.8.1917</eventName>
           <note type="listorg">
@@ -12324,6 +13233,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640971" when-iso="1917-08-24">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 24.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640971/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-24</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -12499,6 +13472,70 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640986" when-iso="1917-08-28">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 28.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640986/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-28</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb582138" when-iso="1917-08-29">
           <eventName n="Opernaufführung">Aufführung von Der Prophet, 29.8.1917</eventName>
           <note type="listorg">
@@ -12524,6 +13561,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641001" when-iso="1917-08-29">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 29.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641001/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-29</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -12611,6 +13712,70 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641016" when-iso="1917-08-30">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 30.8.1917</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641016/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94057#1917-08-30</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11071">Carlsen, Traute</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18387">Hoffmann-Harnisch, Wolfgang A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8707">Loos, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121638">Schroth, Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -15062,6 +16227,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9571">Rosar, Annie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

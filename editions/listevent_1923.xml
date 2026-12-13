@@ -8466,6 +8466,83 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633792">Burg, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633825">Dreger, Gerda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633880">Franker, Hilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7430">Glossy, Blanka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19668">Krall, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634091">König, Hanns</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20522">Bubna-Littitz, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5765">Mell, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9735">Schmöle, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634394">Stillmark, Lisl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25641">Strebinger, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -17891,6 +17968,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -20473,6 +20570,79 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641244" when-iso="1923-09-15">
+          <eventName n="Theaterpremiere">Premiere von Peer Gynt, 15.9.1923</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641244/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/83264#1923-09-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633811">Danegger, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633915">Goetze, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634027">Janower, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19250">Keller, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8246">Klitsch, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2868">Kutschera, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12368">Nowotny, Aurel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634279">Rodenberg, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634403">Strahl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634419">Thiele, Ria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4040">Bernau, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -27825,6 +27995,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19231120&amp;seite=1#burgtheater-klein-eyolf</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79595#pmb484003</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98939#pmb484003</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79595#pmb484003|https://ibsenstage.hf.uio.no/pages/event/98939#pmb484003</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -27835,6 +28006,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634394">Stillmark, Lisl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

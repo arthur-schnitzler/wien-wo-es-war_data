@@ -4584,6 +4584,92 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633721">Arnau, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6173">Baumeister, Bernhard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178468">Bayer, Friedrich Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb170704">Bleibtreu, Sigmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633891">Fuchs, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307964">Gunther, Oswald Mathias</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17889">Hartmann, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116736">Hübner, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb61729">Pospischil, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634276">Robert, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb176897">Rüden, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634297">Röckel, Louisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2680">Schratt, Katharina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12714">Schreiner, Jakob</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308679">Schäffer, Lothar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25031">Slanar, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181425">Stätter, Philipp</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb64898">Strodtmann, Adolf Heinrich</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -5165,6 +5251,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637646" when-iso="1892-02-25">
+          <eventName n="Theateraufführung">Aufführung von Casa di bambola, 25.2.1892</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb211366">Compagnia Drammatica della Città di Roma</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637646/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77249#1892-02-25</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb154536">Andò, Flavio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633776">Bradil, C.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11201">Duse, Eleonora</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633908">Geri, A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634127">Magazzari</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154329">Mazzanti, Ettore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634282">Ropolo, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634521">Zampieri, Vittorio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121246">Capuana, Luigi</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -22693,6 +22840,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637673" when-iso="1892-11-15">
+          <eventName n="Theateraufführung">Aufführung von Casa di bambola, 15.11.1892</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb211366">Compagnia Drammatica della Città di Roma</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637673/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77251#1892-11-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb154536">Andò, Flavio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633776">Bradil, C.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11201">Duse, Eleonora</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633908">Geri, A.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154329">Mazzanti, Ettore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634201">Orlandini, C.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634282">Ropolo, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634382">Solazzi, Giuseppina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb121246">Capuana, Luigi</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>

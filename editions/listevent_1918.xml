@@ -6637,6 +6637,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13274">Aknay, Vilma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634065">Kosch, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3694">Marberg, Lili</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3201">Walden, Harry</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -9164,6 +9187,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641061" when-iso="1918-05-05">
+          <eventName n="Theaterpremiere">Premiere von Nora, 5.5.1918</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641061/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95452#1918-05-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633702">Albert, Annie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb300494">Barnay, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6145">Bassermann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12648">Schildkraut, Joseph</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb477859" when-iso="1918-05-06">
           <eventName n="Theateraufführung">Aufführung von Egmont, 6.5.1918</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/477859/</idno>
@@ -9212,6 +9281,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641070" when-iso="1918-05-06">
+          <eventName n="Theaterpremiere">Premiere von Die Wildente, 6.5.1918</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641070/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95453#1918-05-06</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb300494">Barnay, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634023">Jacobsen, Grete</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634366">Sering, Maja</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
               </location>
             </place>
           </listPlace>
@@ -10657,6 +10775,62 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2642">Speidel-Haeberle, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634065">Kosch, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634067">Krall, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19901">Kutschera, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308306">Liesenberg, Claire</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10995">Brandt, Theodor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -12432,6 +12606,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -14227,6 +14421,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13274">Aknay, Vilma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634065">Kosch, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3694">Marberg, Lili</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3201">Walden, Harry</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -16488,6 +16705,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

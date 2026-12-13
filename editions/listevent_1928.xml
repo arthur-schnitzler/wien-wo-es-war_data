@@ -8245,6 +8245,94 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641535" when-iso="1928-03-19">
+          <eventName n="Theaterpremiere">Premiere von Der Bund der Jugend, 19.3.1928</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641535/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79909#1928-03-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77001">Der Bund der Jugend</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633717">Ambach, Sonja</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633750">Berger</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633778">Brandt, Walter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11224">Edthofer, Anton</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb120689">Ehmann, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb630990">Jaray, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634080">Krones, Felix</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2868">Kutschera, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634107">Lessen, Kurt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113630">Loibner, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12190">Markus, Elisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb115420">Meixner, Karl Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634231">Ponki</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634410">Suoda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308914">Wessely, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634483">Wiegandt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634529">Ziha</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18489">Homma, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210446" when-iso="1928-03-20">
           <eventName n="Theateraufführung">Aufführung von Der Judas von Tirol, 20.3.1928</eventName>
           <note type="listorg">
@@ -8593,6 +8681,94 @@
               <placeName role="veranstaltet in" key="pmb634621">Konzerthaus Wien. Mozart-Saal</placeName>
               <location>
                 <geo>48,200642 16,377946</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641558" when-iso="1928-03-22">
+          <eventName n="Theateraufführung">Aufführung von Der Bund der Jugend, 22.3.1928</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641558/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79909#1928-03-22</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77001">Der Bund der Jugend</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633717">Ambach, Sonja</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633750">Berger</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633778">Brandt, Walter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11224">Edthofer, Anton</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb120689">Ehmann, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb630990">Jaray, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634080">Krones, Felix</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2868">Kutschera, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634107">Lessen, Kurt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113630">Loibner, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12190">Markus, Elisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb115420">Meixner, Karl Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634231">Ponki</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634410">Suoda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308914">Wessely, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634483">Wiegandt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634529">Ziha</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18489">Homma, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -12153,6 +12329,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7710">Hartmann, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8781">Maierhofer, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307654">Brahm, Hans</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -22630,6 +22829,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7710">Hartmann, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb8781">Maierhofer, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307654">Brahm, Hans</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

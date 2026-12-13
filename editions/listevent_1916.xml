@@ -13548,6 +13548,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10627">Wüllner, Ludwig</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -14494,6 +14514,40 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640703" when-iso="1916-09-27">
+          <eventName n="Theaterpremiere">Premiere von Nora, oder: Ein Puppenheim, 27.9.1916</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb339979">Volksbühne (Wien)</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640703/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98876#1916-09-27</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb634251">Reimann, Milli</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb280">Renaissancetheater</placeName>
+              <location>
+                <geo>48,201139 16,349222</geo>
               </location>
             </place>
           </listPlace>
@@ -17640,6 +17694,65 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb114999">Kratz, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19901">Kutschera, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154230">Schulz, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634363">Senders, Tini</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634499">Witzmann, Margarethe</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10995">Brandt, Theodor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

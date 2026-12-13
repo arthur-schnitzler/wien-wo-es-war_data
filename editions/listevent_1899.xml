@@ -371,6 +371,41 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633780">Brantsch, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633840">Emmerich, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18412">Hofmeister, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb179819">Wagner, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb65077">Ibsen, Sigurd</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -14689,6 +14724,110 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638392" when-iso="1899-07-05">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 5.7.1899</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638392/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86062#1899-07-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154343">Schneider, Gisela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13138">Winterstein, Eduard von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638403" when-iso="1899-07-06">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 6.7.1899</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638403/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86062#1899-07-06</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154343">Schneider, Gisela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13138">Winterstein, Eduard von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209088" when-iso="1899-07-08">
           <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 8.7.1899</eventName>
           <note type="listorg">
@@ -14714,6 +14853,27 @@
           <listPerson>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10925">Biensfeldt, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2938">Elsinger, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634142">Martin, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634179">Müller, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634491">Wilke-Kayßler, Luise</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -14752,6 +14912,58 @@
           <listPerson>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638414" when-iso="1899-07-10">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 10.7.1899</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638414/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86062#1899-07-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154343">Schneider, Gisela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13138">Winterstein, Eduard von</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -14815,6 +15027,58 @@
               <placeName role="veranstaltet in" key="pmb47660">Kunsthistorisches Museum</placeName>
               <location>
                 <geo>48,203661 16,361378</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638425" when-iso="1899-07-13">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 13.7.1899</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638425/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86062#1899-07-13</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154343">Schneider, Gisela</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13138">Winterstein, Eduard von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -16835,6 +17099,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -17386,6 +17703,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -18698,6 +19068,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

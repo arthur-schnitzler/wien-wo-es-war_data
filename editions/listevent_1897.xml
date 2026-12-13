@@ -1853,6 +1853,57 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -2016,6 +2067,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -2248,6 +2352,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -2557,6 +2714,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -3219,6 +3429,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -3810,6 +4073,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -10346,6 +10662,55 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638003" when-iso="1897-04-10">
+          <eventName n="Theateraufführung">Aufführung von Spettri, 10.4.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb200360">Ermete Zacconi mit Gesellschaft</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638003/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78546#1897-04-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633711">Aliprandi-Pieri, Emilia</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633745">Belli-Blanes, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634224">Pieri, V.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634440">Varini, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3787">Zacconi, Ermete</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb409504" when-iso="1897-04-11">
           <eventName n="Konzert">Konzertaufführung im Großen Musikvereinssaal, 11.4.1897</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/409504/</idno>
@@ -10472,6 +10837,55 @@
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb148806">Varini, Emilia</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638013" when-iso="1897-04-13">
+          <eventName n="Theateraufführung">Aufführung von Spettri, 13.4.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb200360">Ermete Zacconi mit Gesellschaft</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638013/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78546#1897-04-13</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633711">Aliprandi-Pieri, Emilia</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633745">Belli-Blanes, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634224">Pieri, V.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634440">Varini, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3787">Zacconi, Ermete</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -14481,6 +14895,91 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638023" when-iso="1897-08-25">
+          <eventName n="Theaterpremiere">Premiere von Ein Volksfeind, 25.8.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638023/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78846#1897-08-25</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb159329">Benedek, Julie Amalie von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633852">Ettner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633939">Göstl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633980">Herrmann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18890">John, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28392">Krauß, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634082">Krug</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634191">Neumann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23002">Raeder, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634295">Rée</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634277">Robert, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12651">Schildkraut, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634420">Thiemann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb552761" when-iso="1897-08-26">
           <eventName n="Opernaufführung">Aufführung von Die Walküre, 26.8.1897</eventName>
           <note type="listorg">
@@ -14593,6 +15092,91 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638045" when-iso="1897-08-27">
+          <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 27.8.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638045/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78846#1897-08-27</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb159329">Benedek, Julie Amalie von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633852">Ettner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633939">Göstl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633980">Herrmann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18890">John, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28392">Krauß, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634082">Krug</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634191">Neumann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23002">Raeder, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634295">Rée</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634277">Robert, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12651">Schildkraut, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634420">Thiemann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -14713,6 +15297,91 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638067" when-iso="1897-08-31">
+          <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 31.8.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638067/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78846#1897-08-31</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb159329">Benedek, Julie Amalie von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633852">Ettner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633939">Göstl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633980">Herrmann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18890">John, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28392">Krauß, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634082">Krug</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634191">Neumann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23002">Raeder, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634295">Rée</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634277">Robert, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12651">Schildkraut, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634420">Thiemann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb552793" when-iso="1897-09-01">
           <eventName n="Opernaufführung">Aufführung von Die Hochzeit des Figaro, 1.9.1897</eventName>
           <note type="listorg">
@@ -14767,6 +15436,76 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638111" when-iso="1897-09-02">
+          <eventName n="Theaterpremiere">Premiere von Nora, oder: Ein Puppenheim, 2.9.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638111/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78847#1897-09-02</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633772">Bonhardi</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633830">Dworak</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28400">Fenzella, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634012">Horst, Herma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19404">Klein, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3335">Petri, Lilli</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634368">Seydl, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634378">Sobieska, Georgine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634500">Woldau</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634531">Zinkenheim</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -15288,6 +16027,91 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638089" when-iso="1897-09-13">
+          <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 13.9.1897</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638089/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78846#1897-09-13</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb159329">Benedek, Julie Amalie von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633852">Ettner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633939">Göstl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633980">Herrmann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18890">John, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28392">Krauß, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634082">Krug</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634191">Neumann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23002">Raeder, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634295">Rée</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634277">Robert, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12651">Schildkraut, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634420">Thiemann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>

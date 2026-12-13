@@ -15076,6 +15076,53 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116934">Ferrari, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148544">Hallenstein, Konrad</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2464">Janisch, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634069">Krastel, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634108">Leuchert, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308315">Link, Sofie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13166">Wolter, Charlotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308775">Sulzer, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb41225">Gaul, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113009">Burghart, Hermann</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
@@ -19292,6 +19339,53 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116934">Ferrari, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148544">Hallenstein, Konrad</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2464">Janisch, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634069">Krastel, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634108">Leuchert, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308315">Link, Sofie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13166">Wolter, Charlotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308775">Sulzer, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb41225">Gaul, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113009">Burghart, Hermann</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb185621">Burgtheater [Altes Burgtheater]</placeName>

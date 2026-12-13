@@ -1481,6 +1481,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639189" when-iso="1906-01-19">
+          <eventName n="Theateraufführung">Aufführung von Maison de Poupée, 19.1.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631045">Suzanne-Desprès-Gesellschaft</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639189/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/92035#1906-01-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633800">Chéron, Louis</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3659">Desprès, Suzanne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634121">Luxeuil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634170">Moret, Henriette</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634243">Rameil, Pierre</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634300">Saillard, Georges</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5485">Prozor, Moritz</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb466797" when-iso="1906-01-20">
           <eventName n="Theateraufführung">Aufführung von Die Jüdin von Toledo, 20.1.1906</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/466797/</idno>
@@ -8736,6 +8791,64 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639226" when-iso="1906-05-05">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 5.5.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639226/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79287#1906-05-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633710">Albrecht, Margarethe</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb325885" when-iso="1906-05-06">
           <eventName n="Theateraufführung">Aufführung von Götz von Berlichingen mit der eisernen Hand, 6.5.1906</eventName>
           <note type="listorg">
@@ -9893,6 +10006,57 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633775">Borowski, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb174253">Friedrich, Jens </persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634414">Teuber, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4220">Ziener, Bruno</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -10003,6 +10167,91 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639252" when-iso="1906-05-24">
+          <eventName n="Theateraufführung">Aufführung von Die Wildente, 24.5.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639252/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79278#1906-05-24</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633775">Borowski, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb174253">Friedrich, Jens </persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634414">Teuber, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4220">Ziener, Bruno</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -10265,6 +10514,23 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -10441,6 +10707,64 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639239" when-iso="1906-05-31">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 31.5.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639239/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79287#1906-05-31</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633710">Albrecht, Margarethe</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209437" when-iso="1906-06-01">
           <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 1.6.1906</eventName>
           <note type="listorg">
@@ -10466,6 +10790,45 @@
           <listPerson>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6145">Bassermann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634503">Wolf, Elly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634504">Wolf, Klara</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -10694,6 +11057,91 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639274" when-iso="1906-06-03">
+          <eventName n="Theateraufführung">Aufführung von Die Wildente, 3.6.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639274/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79278#1906-06-03</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633775">Borowski, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb174253">Friedrich, Jens </persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634414">Teuber, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4220">Ziener, Bruno</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -14295,6 +14743,32 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634111">Liebsch, Alfred Oscar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154230">Schulz, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -15569,6 +16043,35 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb153976">Kögl, Cornelia</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -16236,6 +16739,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639309" when-iso="1906-10-26">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 26.10.1906</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb211366">Compagnia Drammatica della Città di Roma</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639309/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/80476#1906-10-26</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633774">Borgato, Agostino</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11201">Duse, Eleonora</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633897">Galliani, Antonio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb153630">Galvani, Ciro</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154329">Mazzanti, Ettore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634148">Mazzini, Annunziata</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb87947">Craig, Edward Gordon</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>

@@ -173,6 +173,45 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644096" when-iso="1905-01-03">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 3.1.1905</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644096/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0260.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIV/2 (21.01.1905), S. 25f</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631135">Die Sonne sinkt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631263">»Heiterkeit, güldene komm« Nietzsche</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631195">Jentsch</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631137">Hoffmann</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631145">Streicher</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb234785" when-iso="1905-01-04">
           <eventName n="Theateraufführung">Aufführung von Helden, 4.1.1905</eventName>
           <note type="listorg">
@@ -1084,6 +1123,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639075" when-iso="1905-01-14">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 14.1.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb211366">Compagnia Drammatica della Città di Roma</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639075/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/80336#1905-01-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633755">Bergonzio, Modesta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11201">Duse, Eleonora</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633878">Franci, Bianca</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633897">Galliani, Antonio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb153630">Galvani, Ciro</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634148">Mazzini, Annunziata</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb153609">Rosaspina, Carlo</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -3641,6 +3735,42 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644160" when-iso="1905-02-15">
+          <eventName n="Konzert">Konzert, Wien, Kleiner Musikvereins-Saal, 15.2.1905</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644160/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0267.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">WKM II/6 (21.02.1905), S. 60f.</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631269">»Schenk ein« Stolzenberg</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631137">Hoffmann</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631217">Schillings</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb289053">Kleiner Musikvereinssaal</placeName>
+              <location>
+                <geo>48,200699 16,372893</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb465882" when-iso="1905-02-16">
           <eventName n="Theateraufführung">Aufführung von Die Schloßkellerei, 16.2.1905</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/465882/</idno>
@@ -5837,6 +5967,42 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644206" when-iso="1905-03-14">
+          <eventName n="Konzert">Konzert, Wien, Kleiner Musikvereins-Saal, 14.3.1905</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644206/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0272.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIV/7 (01.04.1905), S. 104f.</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631125">Streichquartett op. 20</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631275">»Vigilien«[-Gesänge] op. 12</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631101">Quartett op. 13</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb289053">Kleiner Musikvereinssaal</placeName>
+              <location>
+                <geo>48,200699 16,372893</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb465984" when-iso="1905-03-15">
           <eventName n="Theateraufführung">Aufführung von Die Räuber, 15.3.1905</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/465984/</idno>
@@ -6217,6 +6383,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634490">Wilke, Gisella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -8909,6 +9098,88 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639087" when-iso="1905-04-28">
+          <eventName n="Theaterpremiere">Premiere von Die Wildente, 28.4.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639087/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/96050#1905-04-28</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633733">Bauer, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307807">Dürer, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2164">Gettke, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18651">Hetsey-Holzer, Alice</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19357">Kirschner, Cornelius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634056">Kneidinger, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634060">Koll, Carlo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2598">Lautenburg, Sigmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb173048">Lorma, Grete</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634255">Reiner, Marcell</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634288">Rucker, Herma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26358">Valberg, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634465">Wehle, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb299896">Brausewetter, Ernst</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb466125" when-iso="1905-04-29">
           <eventName n="Theateraufführung">Aufführung von Der G'wissenswurm, 29.4.1905</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/466125/</idno>
@@ -9038,6 +9309,88 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639108" when-iso="1905-04-30">
+          <eventName n="Theateraufführung">Aufführung von Die Wildente, 30.4.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639108/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/96050#1905-04-30</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633733">Bauer, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307807">Dürer, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2164">Gettke, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18651">Hetsey-Holzer, Alice</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19357">Kirschner, Cornelius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634056">Kneidinger, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634060">Koll, Carlo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2598">Lautenburg, Sigmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb173048">Lorma, Grete</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634255">Reiner, Marcell</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634288">Rucker, Herma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26358">Valberg, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634465">Wehle, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634523">Zeigenhofer, Edmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb299896">Brausewetter, Ernst</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -11316,6 +11669,76 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639129" when-iso="1905-05-30">
+          <eventName n="Theateraufführung">Aufführung von Nora, 30.5.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639129/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79254#1905-05-30</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634154">Meisel, Clara</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634218">Peppler, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634356">Seelen, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634400">Stolle, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634503">Wolf, Elly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634504">Wolf, Klara</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb318902" when-iso="1905-05-31">
           <eventName n="Theateraufführung">Aufführung von Ein Erfolg, 31.5.1905</eventName>
           <note type="listorg">
@@ -11856,6 +12279,76 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639146" when-iso="1905-06-05">
+          <eventName n="Theateraufführung">Aufführung von Nora, 5.6.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639146/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79254#1905-06-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634154">Meisel, Clara</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634218">Peppler, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634356">Seelen, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634400">Stolle, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634503">Wolf, Elly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634504">Wolf, Klara</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -15477,6 +15970,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639163" when-iso="1905-09-21">
+          <eventName n="Theaterpremiere">Premiere von Rosmersholm, 21.9.1905</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639163/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79266#1905-09-21</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4179">Jensen, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23002">Raeder, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9807">Schweighofer, Pauline</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26628">Wallentin, Claire</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26880">Weisse, Adolf</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>

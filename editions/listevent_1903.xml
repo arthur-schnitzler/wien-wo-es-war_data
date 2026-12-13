@@ -2679,6 +2679,23 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -7798,6 +7815,35 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12809">Sonnenthal, Adolf von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -18664,6 +18710,34 @@
               <location>
                 <geo>48,210333 16,361139</geo>
               </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb643863" when-iso="1903-11-29">
+          <eventName n="Konzert">Konzert, Wien, Festsaal des Ingenieur- und Architektenvereins, 29.11.1903</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643863/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0228.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">AMZ XXX/50 (11.12.1903), S. 804; MThZ XIV/8 (Dezember 1903), S. 3–4 NmP XIII/2 (23.01.1904), S. 29–31; Die Zeit 422 (01.12.1903), S. 2</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633368">Lieder (»Sommernacht«, »Acherontisches Frösteln«, »Mein Stern«, »Himmelfahrt«, »Geheimnis«, »Die Sonne sinkt«, »Helle Nacht«, »Ideale Landschaft«, »Vigilien II«, »Schöne Junitage«, »Aus den Knospen quellen sachte«, »Waller im Schnee II«</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb633438">Ballade</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631243">Traumbilder</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb625065">Festsaal des Ingenieur- und Architektenvereines</placeName>
             </place>
           </listPlace>
         </event>

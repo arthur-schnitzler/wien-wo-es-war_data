@@ -5272,6 +5272,83 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633792">Burg, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633825">Dreger, Gerda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633880">Franker, Hilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7430">Glossy, Blanka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7954">Höbling, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19668">Krall, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634091">König, Hanns</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20522">Bubna-Littitz, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5765">Mell, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9735">Schmöle, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634394">Stillmark, Lisl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25641">Strebinger, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -7763,6 +7840,64 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641522" when-iso="1927-03-17">
+          <eventName n="Theateraufführung">Aufführung von La Casa di Bambola (Nora), 17.3.1927</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb37179">Kammerspiele Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631024">Ensemble Emma Gramatica</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641522/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/99077#1927-03-17</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633747">Benassi, Memo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633771">Bonagura, E.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb114262">Gramatica, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634216">Pelagatti, M.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634225">Pinciroli, J.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634305">Sanguinetti, N.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634373">Simonecchi, C.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634397">Stival, G.</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb633">Kammerspiele Wien</placeName>
+              <location>
+                <geo>48,211111 16,375833</geo>
               </location>
             </place>
           </listPlace>
@@ -28347,6 +28482,80 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13492">Arndt, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6957">Eidlitz, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18030">Heim, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11659">Herterich, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634156">Mell, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308430">Neidl, Eleonore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5217">Pranger, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308696">Schütze, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634363">Senders, Tini</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26551">Wagener, Hilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7402">Geyling, Remigius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307654">Brahm, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11391">Fulda, Ludwig</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

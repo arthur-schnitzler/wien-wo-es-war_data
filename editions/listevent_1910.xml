@@ -1279,6 +1279,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100120&amp;seite=1#burgtheater-gespenster</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb470700</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94618#pmb470700</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb470700|https://ibsenstage.hf.uio.no/pages/event/94618#pmb470700</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -1289,6 +1290,23 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -2702,6 +2720,29 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb645373" when-iso="1910-02-08">
+          <eventName n="Konzert">Konzert, Wien, 8.2.1910</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/645373/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0386.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NFP 16339 (16.02.1910), Feuilleton</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631095">Cellosonate op. 24</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb50">Wien</placeName>
+              <location>
+                <geo>48,208333 16,373056</geo>
               </location>
             </place>
           </listPlace>
@@ -5596,6 +5637,35 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11423">Gerasch, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308306">Liesenberg, Claire</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23550">Rosen, Lia</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -9092,6 +9162,55 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640094" when-iso="1910-05-06">
+          <eventName n="Theateraufführung">Aufführung von Upiory, 6.5.1910</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb37683">Wiener Bürgertheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640094/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/80816#1910-05-06</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633701">Adwentowicz, Karol</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633799">Chmieliński, Józef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633859">Feldman, Ferdynand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634161">Michnowska, Stefania</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634370">Siemaszkowa, Wanda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634380">Sokolicz, Antonina</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb60854">Wiener Bürgertheater</placeName>
+              <location>
+                <geo>48,20709 16,38382</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb471057" when-iso="1910-05-07">
           <eventName n="Theateraufführung">Aufführung von Renaissance, 7.5.1910</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/471057/</idno>
@@ -12061,6 +12180,63 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -13119,6 +13295,65 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -13818,6 +14053,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640113" when-iso="1910-09-15">
+          <eventName n="Theaterpremiere">Premiere von Gespenster, 15.9.1910</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640113/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79475#1910-09-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11224">Edthofer, Anton</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11394">Galafrès, Elsa Marguerite</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18489">Homma, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181725">Ullerich, Betty</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb471270" when-iso="1910-09-16">
           <eventName n="Theateraufführung">Aufführung von Flachsmann als Erzieher, 16.9.1910</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/471270/</idno>
@@ -13886,6 +14167,68 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633911">Gerzhofer, Bella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb114999">Kratz, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308430">Neidl, Eleonore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4712">Pittschau, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154230">Schulz, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634363">Senders, Tini</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10995">Brandt, Theodor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -21326,6 +21669,65 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

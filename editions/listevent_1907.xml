@@ -2036,6 +2036,49 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639336" when-iso="1907-01-27">
+          <eventName n="Theateraufführung">Aufführung von Solness le Constructeur, 27.1.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb37683">Wiener Bürgertheater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631045">Suzanne-Desprès-Gesellschaft</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639336/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/92037#1907-01-27</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3659">Desprès, Suzanne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3690">Lugné-Poe, Aurélien-Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5485">Prozor, Moritz</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb60854">Wiener Bürgertheater</placeName>
+              <location>
+                <geo>48,20709 16,38382</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb467772" when-iso="1907-01-28">
           <eventName n="Theateraufführung">Aufführung von Quality Street (Im stillen Gäßchen), 28.1.1907</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/467772/</idno>
@@ -6285,6 +6328,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639344" when-iso="1907-03-18">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 18.3.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb211366">Compagnia Drammatica della Città di Roma</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639344/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/80480#1907-03-18</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633774">Borgato, Agostino</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11201">Duse, Eleonora</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633897">Galliani, Antonio</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb153630">Galvani, Ciro</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154329">Mazzanti, Ettore</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634148">Mazzini, Annunziata</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb87947">Craig, Edward Gordon</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb246376" when-iso="1907-03-19">
           <eventName n="Lesung">Tonbandaufnahme von Beatrice, Lebendige Stunden, 19.3.1907</eventName>
           <note type="listorg">
@@ -9552,6 +9650,74 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633812">Danegger, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb114999">Kratz, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634183">Müller, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634287">Rub, Marianne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23699">Rub, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634363">Senders, Tini</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25641">Strebinger, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10995">Brandt, Theodor</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -10063,6 +10229,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639356" when-iso="1907-05-07">
+          <eventName n="Theaterpremiere">Premiere von Baumeister Solneß, 7.5.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639356/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79346#1907-05-07</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209481" when-iso="1907-05-08">
           <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 8.5.1907</eventName>
           <note type="listorg">
@@ -10554,6 +10775,30 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -10779,6 +11024,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639368" when-iso="1907-05-16">
+          <eventName n="Theateraufführung">Aufführung von Baumeister Solneß, 16.5.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639368/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79346#1907-05-16</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
               </location>
             </place>
           </listPlace>
@@ -11331,6 +11631,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639380" when-iso="1907-05-23">
+          <eventName n="Theateraufführung">Aufführung von Baumeister Solneß, 23.5.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639380/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79346#1907-05-23</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb468186" when-iso="1907-05-24">
           <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 24.5.1907</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/468186/</idno>
@@ -11610,6 +11965,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639392" when-iso="1907-05-28">
+          <eventName n="Theateraufführung">Aufführung von Baumeister Solneß, 28.5.1907</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639392/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79346#1907-05-28</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
               </location>
             </place>
           </listPlace>
@@ -15115,6 +15525,59 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23550">Rosen, Lia</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -18820,6 +19283,50 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644731" when-iso="1907-11-06">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 6.11.1907</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644731/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0322.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NFP 15541 (26.11.1907), S. 11</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb201439">Klaviersonate As-Dur, op. 110</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb204106">Klaviersonate f-Moll, op. 2 Nr. 1</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb201921">Klaviersonate f-Moll, op. 57 »Appassionata«</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb204388">Variationen und Fuge für Klavier Es-Dur, op. 35</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb77152">Klaviersonate Nr. 32 c-Moll, op. 111</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb468504" when-iso="1907-11-07">
           <eventName n="Theateraufführung">Aufführung von Der G'wissenswurm, 7.11.1907</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/468504/</idno>
@@ -21118,6 +21625,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634490">Wilke, Gisella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

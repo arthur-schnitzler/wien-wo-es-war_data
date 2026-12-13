@@ -14618,6 +14618,107 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10780">Aslan, Raoul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb14320">Blum, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307659">Braun, Viktor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633825">Dreger, Gerda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307891">Friedl, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633924">Grosskopf, Egon</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7710">Hartmann, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11654">Hennings, Fred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633995">Hitzinger, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634015">Hufnagl, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18879">Johannsen, Ebba</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308149">Karsten, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634054">Kleiser, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12104">Lohner, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5765">Mell, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12378">Onno, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181245">Ozory, Armand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634326">Schmidt, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308696">Schütze, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181405">Siegert, Reinhold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308856">Volters, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23908">Salmhofer, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7402">Geyling, Remigius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26763">Weichert, Gustav W. Richard</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -19545,6 +19646,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19310910&amp;seite=1#burgtheater-peer-gynt</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79850#pmb499259</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/99601#pmb499259</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79850#pmb499259|https://ibsenstage.hf.uio.no/pages/event/99601#pmb499259</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -19555,6 +19657,74 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633825">Dreger, Gerda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7430">Glossy, Blanka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18030">Heim, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5217">Pranger, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9460">Reimers, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634326">Schmidt, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308696">Schütze, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634363">Senders, Tini</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634490">Wilke, Gisella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7402">Geyling, Remigius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307654">Brahm, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11391">Fulda, Ludwig</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -20776,6 +20946,107 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10780">Aslan, Raoul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb14320">Blum, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307659">Braun, Viktor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633825">Dreger, Gerda</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307891">Friedl, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633924">Grosskopf, Egon</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7710">Hartmann, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11654">Hennings, Fred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633995">Hitzinger, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634015">Hufnagl, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18879">Johannsen, Ebba</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308149">Karsten, Julius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634054">Kleiser, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12104">Lohner, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5765">Mell, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12378">Onno, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181245">Ozory, Armand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9396">Pünkösdy, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634326">Schmidt, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308696">Schütze, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181405">Siegert, Reinhold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308856">Volters, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10673">Zeska, Philipp von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23908">Salmhofer, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7402">Geyling, Remigius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26763">Weichert, Gustav W. Richard</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

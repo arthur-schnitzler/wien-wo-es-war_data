@@ -9482,6 +9482,38 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633943">Haeussermann, Reinhold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12211">Mayen, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9460">Reimers, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9858">Seidler, Alma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12939">Thimig, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21098">Martens, Valerie von</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

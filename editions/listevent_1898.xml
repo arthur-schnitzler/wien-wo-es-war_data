@@ -7930,6 +7930,58 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638163" when-iso="1898-03-18">
+          <eventName n="Theaterpremiere">Premiere von Hedda Gabler, 18.3.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638163/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78950#1898-03-18</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb154198">Furlani</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634052">Klein</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb141870">Meyer-Eigen, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23307">Reusch, Hubert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634337">Schubert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634525">Zell</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb407838" when-iso="1898-03-19">
           <eventName n="Konzert">Konzertaufführung im Bösendorfer-Saal, 19.3.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/407838/</idno>
@@ -8060,6 +8112,76 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638128" when-iso="1898-03-19">
+          <eventName n="Theateraufführung">Aufführung von Nora, oder: Ein Puppenheim, 19.3.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638128/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78847#1898-03-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633772">Bonhardi</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11046">Burg, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633830">Dworak</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb28400">Fenzella, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634012">Horst, Herma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19404">Klein, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3335">Petri, Lilli</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb101820">Popp, Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634368">Seydl, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634378">Sobieska, Georgine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634500">Woldau</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634531">Zinkenheim</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -8644,6 +8766,39 @@
           <listPerson>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633780">Brantsch, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633840">Emmerich, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18412">Hofmeister, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb179819">Wagner, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb65077">Ibsen, Sigurd</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -10629,6 +10784,54 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2859">Arnold, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb63404">Bertens, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633802">Conrad, Maurice</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633848">Ernst, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633942">Hachmann-Zipser, Martha</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634070">Krause, Moritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634104">Leibinger, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb117633">Pauli, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634221">Petza, Joseph</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634340">Schulz, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634349">Schwellach, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634455">Wallendt, Gusti</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634477">Werner, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634510">Worms, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb299896">Brausewetter, Ernst</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -11265,6 +11468,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18980501&amp;seite=1#burgtheater-die-kronpraetendenten</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016|https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
           <listBibl>
             <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
@@ -11279,6 +11483,90 @@
           <listPerson>
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb29160">Bauer, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178468">Bayer, Friedrich Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb119252">Engels, Gustav Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633891">Fuchs, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb307964">Gunther, Oswald Mathias</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18412">Hofmeister, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18595">Hruby, Elisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12099">Loewe, Konrad</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634182">Müller, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634219">Perak, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634276">Robert, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb176897">Rüden, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12714">Schreiner, Jakob</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb181425">Stätter, Philipp</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634487">Wilhelm, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb64898">Strodtmann, Adolf Heinrich</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -13747,6 +14035,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638188" when-iso="1898-06-02">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 2.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638188/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78973#1898-06-02</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634543">Reichardt, Heinrich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb160446">Heine, Carl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb297264" when-iso="1898-06-03">
           <eventName n="Museumsbesuch">Besuch des Kunsthistorischen Museums, 3.6.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/297264/</idno>
@@ -13816,6 +14159,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638200" when-iso="1898-06-03">
+          <eventName n="Theateraufführung">Aufführung von Die Frau vom Meer, 3.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638200/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78975#1898-06-03</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb40061">Die Frau vom Meer. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb160446">Heine, Carl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -13901,6 +14305,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638214" when-iso="1898-06-04">
+          <eventName n="Theateraufführung">Aufführung von Die Frau vom Meer, 4.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638214/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78975#1898-06-04</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb40061">Die Frau vom Meer. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb160446">Heine, Carl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb459852" when-iso="1898-06-05">
           <eventName n="Theateraufführung">Aufführung von Romeo und Julia, 5.6.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/459852/</idno>
@@ -13949,6 +14414,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638228" when-iso="1898-06-05">
+          <eventName n="Theateraufführung">Aufführung von Nora, 5.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638228/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78987#1898-06-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633890">Fröhlich, Lucie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633965">Heine, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -14034,6 +14554,55 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638240" when-iso="1898-06-06">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 6.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638240/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78988#1898-06-06</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb459858" when-iso="1898-06-07">
           <eventName n="Theateraufführung">Aufführung von Die versunkene Glocke, 7.6.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/459858/</idno>
@@ -14086,6 +14655,82 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638250" when-iso="1898-06-07">
+          <eventName n="Theateraufführung">Aufführung von Die Wildente, 7.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638250/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78989#1898-06-07</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633761">Berthold, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634221">Petza, Joseph</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634362">Seller, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634543">Reichardt, Heinrich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb459861" when-iso="1898-06-08">
           <eventName n="Theateraufführung">Aufführung von Baumeister Solness, 8.6.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/459861/</idno>
@@ -14134,6 +14779,64 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638288" when-iso="1898-06-08">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 8.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638288/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78942#1898-06-08</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb160446">Heine, Carl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -14219,6 +14922,82 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638269" when-iso="1898-06-10">
+          <eventName n="Theateraufführung">Aufführung von Die Wildente, 10.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638269/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78989#1898-06-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29971">Die Wildente. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633727">Bach, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633761">Berthold, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634221">Petza, Joseph</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634362">Seller, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301817">Taliansky, Leonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634543">Reichardt, Heinrich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb459867" when-iso="1898-06-11">
           <eventName n="Theateraufführung">Aufführung von Jugendfreunde, 11.6.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/459867/</idno>
@@ -14296,6 +15075,73 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638301" when-iso="1898-06-11">
+          <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 11.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638301/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78945#1898-06-11</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634014">Hublitz, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634541">Reichardt, Else von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634542">Reichardt, Hans von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -14386,6 +15232,73 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638317" when-iso="1898-06-12">
+          <eventName n="Theateraufführung">Aufführung von Ein Volksfeind, 12.6.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631022">Dr.-Carl-Heines-Ibsen-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638317/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78945#1898-06-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30445">Ein Volksfeind</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb3180">Albu, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb18129">Henze, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634014">Hublitz, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb267351">Kalkschmidt, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13068">Wedekind, Frank</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634102">Lebiodkowski, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634139">Margot, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301567">Riechers, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634541">Reichardt, Else von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634542">Reichardt, Hans von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb162706">Waldemar, Arthur</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
               </location>
             </place>
           </listPlace>
@@ -17290,6 +18203,97 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638333" when-iso="1898-09-20">
+          <eventName n="Theaterpremiere">Premiere von Der Bund der Jugend, 20.9.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb63031">Carl-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638333/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79009#1898-09-20</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb77001">Der Bund der Jugend</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633728">Barta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633760">Berthold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634032">Jules, Anton</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19357">Kirschner, Cornelius</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634052">Klein</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634151">Meinert, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634185">Naßler, Sigmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb406618">Panzer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23307">Reusch, Hubert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12651">Schildkraut, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24526">Schubert, Emma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24838">Senders, Ernestine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634385">Sommer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634389">Stehle, Rudi</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634407">Strial, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634536">Eggeling von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634495">Wiska</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634510">Worms, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2337">Léon, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb118">Carl-Theater</placeName>
+              <location>
+                <geo>48,215 16,384444</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb201012" when-iso="1898-09-21">
           <eventName n="Theateruraufführung">Uraufführung von Ewige Liebe, 21.9.1898</eventName>
           <note type="listorg">
@@ -19529,6 +20533,64 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638357" when-iso="1898-10-20">
+          <eventName n="Theaterpremiere">Premiere von Nordische Heerfahrt, 20.10.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638357/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79013#1898-10-20</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb164133">Nordische Heerfahrt. Trauerspiel in vier Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13769">Barsescu, Agathe</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634072">Krauß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634096">Lackner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634229">Poilandt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634232">Popp</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634294">Räder</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634492">Wirth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb460035" when-iso="1898-10-21">
           <eventName n="Theateraufführung">Aufführung von Baumeister Solness, 21.10.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/460035/</idno>
@@ -20319,6 +21381,64 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638370" when-iso="1898-10-29">
+          <eventName n="Theateraufführung">Aufführung von Nordische Heerfahrt, 29.10.1898</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638370/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79013#1898-10-29</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb164133">Nordische Heerfahrt. Trauerspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb13769">Barsescu, Agathe</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634072">Krauß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634096">Lackner</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634229">Poilandt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634232">Popp</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634294">Räder</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634492">Wirth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634512">Wurm</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>

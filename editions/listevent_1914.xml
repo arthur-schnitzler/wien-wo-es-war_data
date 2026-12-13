@@ -4704,6 +4704,32 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634111">Liebsch, Alfred Oscar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154230">Schulz, Antonie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -6354,6 +6380,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4061">Mayer, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24895">Siebert, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -9313,6 +9359,26 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -9775,6 +9841,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640521" when-iso="1914-05-12">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 12.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640521/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474925" when-iso="1914-05-13">
           <eventName n="Theateraufführung">Aufführung von Die Widerspänstige (= Der Widerspenstigen Zähmung), 13.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474925/</idno>
@@ -9823,6 +9950,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640535" when-iso="1914-05-13">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 13.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640535/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-13</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -9908,6 +10096,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640549" when-iso="1914-05-14">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 14.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640549/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474931" when-iso="1914-05-15">
           <eventName n="Theateraufführung">Aufführung von Das Glück im Winkel, 15.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474931/</idno>
@@ -9956,6 +10205,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640563" when-iso="1914-05-15">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 15.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640563/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -10012,6 +10322,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640577" when-iso="1914-05-16">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 16.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640577/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-16</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474937" when-iso="1914-05-17">
           <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 17.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474937/</idno>
@@ -10060,6 +10431,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640591" when-iso="1914-05-17">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 17.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640591/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-17</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -10405,6 +10837,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640605" when-iso="1914-05-23">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 23.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640605/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-23</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474958" when-iso="1914-05-24">
           <eventName n="Theateraufführung">Aufführung von Kabale und Liebe, 24.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474958/</idno>
@@ -10457,6 +10950,67 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb640619" when-iso="1914-05-24">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 24.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640619/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-24</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb474961" when-iso="1914-05-25">
           <eventName n="Theateraufführung">Aufführung von Die fünf Frankfurter, 25.5.1914</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474961/</idno>
@@ -10505,6 +11059,67 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb640633" when-iso="1914-05-25">
+          <eventName n="Theateraufführung">Aufführung von Peer Gynt, 25.5.1914</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36996">Theater an der Wien</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35053">Lessing-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/640633/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94058#1914-05-25</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31557">Peer Gynt</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb120826">Berna, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb17493">Grüning, Ilka</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12111">Lossen, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7535">Grieg, Edvard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10833">Barnowsky, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb159356">Bermann, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb37">Theater an der Wien</placeName>
+              <location>
+                <geo>48,19941 16,3642</geo>
               </location>
             </place>
           </listPlace>
@@ -14214,6 +14829,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19141124&amp;seite=1#burgtheater-john-gabriel-borkman</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79382#pmb475141</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/98935#pmb475141</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79382#pmb475141|https://ibsenstage.hf.uio.no/pages/event/98935#pmb475141</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -14224,6 +14840,35 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11423">Gerasch, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2743">Heine, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb308306">Liesenberg, Claire</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5765">Mell, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634298">Römpler-Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>
@@ -15169,6 +15814,7 @@
           <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19141215&amp;seite=1#burgtheater-hedda-gabler</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79250#pmb475186</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94615#pmb475186</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79250#pmb475186|https://ibsenstage.hf.uio.no/pages/event/94615#pmb475186</idno>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
@@ -15179,6 +15825,29 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634490">Wilke, Gisella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27259">Witt, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb14">Burgtheater</placeName>

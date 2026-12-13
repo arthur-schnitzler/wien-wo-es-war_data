@@ -5097,6 +5097,23 @@
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633723">Artmann, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633847">Ermath, Melanie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634236">Prossinagg, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb337044">Weber, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301181">Klingenfeld, Emma</persName>
+            </person>
+          </listPerson>
           <listPlace>
             <place>
               <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
@@ -11476,6 +11493,27 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -12120,6 +12158,30 @@
             <person role="hat teilnehmend">
               <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301181">Klingenfeld, Emma</persName>
+            </person>
           </listPerson>
           <listPlace>
             <place>
@@ -12332,6 +12394,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638494" when-iso="1900-05-19">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 19.5.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638494/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79059#1900-05-19</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301181">Klingenfeld, Emma</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -12630,6 +12747,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638506" when-iso="1900-05-24">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 24.5.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638506/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79059#1900-05-24</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301181">Klingenfeld, Emma</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb317699" when-iso="1900-05-25">
           <eventName n="Theateraufführung">Aufführung von Der Veilchenfresser, 25.5.1900</eventName>
           <note type="listorg">
@@ -12818,6 +12990,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638482" when-iso="1900-05-27">
+          <eventName n="Theateraufführung">Aufführung von Gespenster, 27.5.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638482/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79109#1900-05-27</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb30027">Gespenster. Ein Familiendrama in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb93012">Borch, Marie von</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -13062,6 +13289,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638518" when-iso="1900-05-31">
+          <eventName n="Theateraufführung">Aufführung von John Gabriel Borkman, 31.5.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638518/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79112#1900-05-31</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb257475">John Gabriel Borkman. Schauspiel in fünf Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11636">Heims, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -13488,6 +13770,58 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638530" when-iso="1900-06-05">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 5.6.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638530/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79062#1900-06-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
               </location>
             </place>
           </listPlace>
@@ -14616,6 +14950,146 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb638541" when-iso="1900-07-14">
+          <eventName n="Theateraufführung">Aufführung von Komödie der Liebe, 14.7.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb142554">Secessionsbühne</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638541/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86053#1900-07-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29919">Komödie der Liebe</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11093">Christians, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11636">Heims, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633993">Hiller, Asta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb260683">Thurner, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634476">Werner, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634491">Wilke-Kayßler, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634519">Zachow-Vallentin, Elise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638558" when-iso="1900-07-15">
+          <eventName n="Theateraufführung">Aufführung von Komödie der Liebe, 15.7.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb142554">Secessionsbühne</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638558/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86053#1900-07-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29919">Komödie der Liebe</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb11093">Christians, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11636">Heims, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633993">Hiller, Asta</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11895">Kayssler, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb260683">Thurner, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2235">Vallentin, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634476">Werner, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634491">Wilke-Kayßler, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634519">Zachow-Vallentin, Elise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12290">Morgenstern, Christian</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb335208" when-iso="1900-07-31">
           <eventName n="Theateraufführung">Aufführung von Brand, 31.7.1900</eventName>
           <note type="listorg">
@@ -14647,6 +15121,100 @@
             </person>
             <person role="hat mitwirkend">
               <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634109">Levermann, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634286">Rotter, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb260683">Thurner, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634450">Wagner, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634459">Walter, Felix</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634476">Werner, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27360">Wulf, Marianne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634116">Loewenfeld, Raphael</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb335201">Passarge, Ludwig</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb40">Theater in der Josefstadt</placeName>
+              <location>
+                <geo>48,209583 16,351111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638575" when-iso="1900-08-02">
+          <eventName n="Theateraufführung">Aufführung von Brand, 2.8.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39689">Theater in der Josefstadt</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb142554">Secessionsbühne</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638575/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79113#1900-08-02</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb335199">Brand. Ein dramatisches Gedicht in 5 Aufzügen (9 Bildern)</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634109">Levermann, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634286">Rotter, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb260683">Thurner, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634450">Wagner, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634459">Walter, Felix</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634476">Werner, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27360">Wulf, Marianne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634116">Loewenfeld, Raphael</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb335201">Passarge, Ludwig</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -24068,6 +24636,64 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb638604" when-iso="1900-12-21">
+          <eventName n="Theateraufführung">Aufführung von Nora, 21.12.1900</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+              <org role="veranstaltet von">
+                <orgName key="pmb631014">Agnes-Sorma-Ensemble</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638604/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79126#1900-12-21</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb634158">Meyer, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634176">Mährdel, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634252">Reimann, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634271">Rietz, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb23447">Rittig, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634301">Salter, Elly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634365">Senger, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2299">Sorma, Agnes</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>

@@ -17206,6 +17206,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641320" when-iso="1924-05-30">
+          <eventName n="Theaterpremiere">Premiere von Hedda Gabler, 30.5.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641320/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95391#1924-05-30</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633718">Ansion-Waneck, Rola</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6889">Duschinsky, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb95724">Fasser, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7389">Gessner, Adrienne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178394">Zeisel, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210673" when-iso="1924-05-31">
           <eventName n="Filmvorführung">Filmvorführung, 31.5.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210673/</idno>
@@ -17278,6 +17333,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641332" when-iso="1924-05-31">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 31.5.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641332/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95391#1924-05-31</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633718">Ansion-Waneck, Rola</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6889">Duschinsky, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb95724">Fasser, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7389">Gessner, Adrienne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178394">Zeisel, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -17414,6 +17524,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641380" when-iso="1924-06-01">
+          <eventName n="Theaterpremiere">Premiere von Rosmersholm, 1.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641380/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-01</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb485272" when-iso="1924-06-02">
           <eventName n="Theateraufführung">Aufführung von Der Kaufmann von Venedig, 2.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/485272/</idno>
@@ -17462,6 +17618,52 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641389" when-iso="1924-06-02">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 2.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641389/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-02</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -17563,6 +17765,61 @@
               <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
               <location>
                 <geo>48,200771836002 16,377197811369</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641344" when-iso="1924-06-03">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 3.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641344/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95391#1924-06-03</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633718">Ansion-Waneck, Rola</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6889">Duschinsky, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb95724">Fasser, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7389">Gessner, Adrienne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178394">Zeisel, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -17709,6 +17966,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641398" when-iso="1924-06-04">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 4.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641398/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-04</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb485284" when-iso="1924-06-05">
           <eventName n="Theateraufführung">Aufführung von Das Abenteuer in China, 5.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/485284/</idno>
@@ -17757,6 +18060,61 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641356" when-iso="1924-06-05">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 5.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641356/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95391#1924-06-05</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633718">Ansion-Waneck, Rola</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6889">Duschinsky, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb95724">Fasser, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7389">Gessner, Adrienne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178394">Zeisel, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -17831,6 +18189,52 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641407" when-iso="1924-06-06">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 6.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641407/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-06</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -17915,6 +18319,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641434" when-iso="1924-06-07">
+          <eventName n="Theaterpremiere">Premiere von Nora, 7.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641434/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-07</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -18018,6 +18471,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641444" when-iso="1924-06-08">
+          <eventName n="Theateraufführung">Aufführung von Nora, 8.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641444/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-08</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -18286,6 +18788,101 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641416" when-iso="1924-06-10">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 10.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641416/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641454" when-iso="1924-06-10">
+          <eventName n="Theateraufführung">Aufführung von Nora, 10.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641454/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-10</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb485317" when-iso="1924-06-11">
           <eventName n="Theateraufführung">Aufführung von Wölfe in der Nacht, 11.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/485317/</idno>
@@ -18418,6 +19015,61 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641368" when-iso="1924-06-11">
+          <eventName n="Theateraufführung">Aufführung von Hedda Gabler, 11.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641368/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95391#1924-06-11</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29915">Hedda Gabler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633718">Ansion-Waneck, Rola</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb6889">Duschinsky, Richard</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb95724">Fasser, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7389">Gessner, Adrienne</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb178394">Zeisel, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb35391" when-iso="1924-06-12">
           <eventName n="Theaterpremiere">Premiere von Die Kinder, 12.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35391/</idno>
@@ -18516,6 +19168,52 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641425" when-iso="1924-06-12">
+          <eventName n="Theateraufführung">Aufführung von Rosmersholm, 12.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641425/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95392#1924-06-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb29955">Rosmersholm. Schauspiel in vier Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5799">Rosenthal, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb24496">Schreiber, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb210675" when-iso="1924-06-13">
           <eventName n="Filmvorführung">Filmvorführung von Im Rausche der Leidenschaft, 13.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/210675/</idno>
@@ -18594,6 +19292,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641464" when-iso="1924-06-13">
+          <eventName n="Theateraufführung">Aufführung von Nora, 13.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641464/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-13</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>
@@ -18701,6 +19448,55 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641474" when-iso="1924-06-14">
+          <eventName n="Theateraufführung">Aufführung von Nora, 14.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641474/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-14</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb485338" when-iso="1924-06-15">
           <eventName n="Theateraufführung">Aufführung von Die Frau von vierzig Jahren, 15.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/485338/</idno>
@@ -18797,6 +19593,55 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb641484" when-iso="1924-06-15">
+          <eventName n="Theateraufführung">Aufführung von Nora, 15.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641484/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-15</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb485347" when-iso="1924-06-16">
           <eventName n="Theateraufführung">Aufführung von Hamlet, Prinz von Dänemark, 16.6.1924</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/485347/</idno>
@@ -18845,6 +19690,55 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb641494" when-iso="1924-06-16">
+          <eventName n="Theateraufführung">Aufführung von Nora, 16.6.1924</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb39666">Raimund-Theater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/641494/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/95393#1924-06-16</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb19147">Karoly, Lilly</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3004">Loos, Lina</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb9062">Neugebauer, Alfred</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb27473">Ziegler, Hans</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb77">Raimund-Theater</placeName>
+              <location>
+                <geo>48,192222 16,339722</geo>
               </location>
             </place>
           </listPlace>

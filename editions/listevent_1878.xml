@@ -3710,6 +3710,93 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb637257" when-iso="1878-02-22">
+          <eventName n="Theaterpremiere">Premiere von Die Stützen der Gesellschaft, 22.2.1878</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637257/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78018#1878-02-22</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb195360">Die Stützen der Gesellschaft. Schauspiel in vier Aufzügen</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb157382">Albrecht, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633729">Bassermann, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633822">Dietz, Ludmilla</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154287">Grève</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633967">Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633972">Hellbronn</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633984">Herzfeld, Albrecht</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634174">Morvay</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634267">Richter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634350">Schäffel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634351">Schönfeld, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb88758">Schönfeld, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634299">Saar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634416">Thalboth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12980">Tyrolt, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634438">Vaillant</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634439">Valberg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634469">Weiß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634468">Weisse</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb323185" when-iso="1878-02-23">
           <eventName n="Theateraufführung">Aufführung von Doktor Wespe, 23.2.1878</eventName>
           <note type="listorg">
@@ -3736,6 +3823,93 @@
               <placeName role="veranstaltet in" key="pmb185621">Burgtheater [Altes Burgtheater]</placeName>
               <location>
                 <geo>48,20778 16,36645</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637281" when-iso="1878-02-23">
+          <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 23.2.1878</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637281/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78018#1878-02-23</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb195360">Die Stützen der Gesellschaft. Schauspiel in vier Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb157382">Albrecht, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633729">Bassermann, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633822">Dietz, Ludmilla</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154287">Grève</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633967">Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633972">Hellbronn</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633984">Herzfeld, Albrecht</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634174">Morvay</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634267">Richter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634350">Schäffel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634351">Schönfeld, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb88758">Schönfeld, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634299">Saar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634416">Thalboth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12980">Tyrolt, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634438">Vaillant</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634439">Valberg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634469">Weiß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634468">Weisse</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
               </location>
             </place>
           </listPlace>
@@ -3916,6 +4090,93 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637305" when-iso="1878-02-25">
+          <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 25.2.1878</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637305/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78018#1878-02-25</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb195360">Die Stützen der Gesellschaft. Schauspiel in vier Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb157382">Albrecht, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633729">Bassermann, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633822">Dietz, Ludmilla</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154287">Grève</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633967">Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633972">Hellbronn</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633984">Herzfeld, Albrecht</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634174">Morvay</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634267">Richter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634350">Schäffel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634351">Schönfeld, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb88758">Schönfeld, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634299">Saar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634416">Thalboth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12980">Tyrolt, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634438">Vaillant</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634439">Valberg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634469">Weiß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634468">Weisse</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
               </location>
             </place>
           </listPlace>
@@ -4135,6 +4396,93 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637329" when-iso="1878-03-01">
+          <eventName n="Theateraufführung">Aufführung von Die Stützen der Gesellschaft, 1.3.1878</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637329/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78018#1878-03-01</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb195360">Die Stützen der Gesellschaft. Schauspiel in vier Aufzügen</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb157382">Albrecht, Hermine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633729">Bassermann, August</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633822">Dietz, Ludmilla</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154287">Grève</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633967">Heinrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633972">Hellbronn</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633984">Herzfeld, Albrecht</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634174">Morvay</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634267">Richter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634350">Schäffel</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634351">Schönfeld, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb88758">Schönfeld, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634299">Saar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634416">Thalboth</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12980">Tyrolt, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634438">Vaillant</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634439">Valberg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634469">Weiß</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634468">Weisse</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
               </location>
             </place>
           </listPlace>

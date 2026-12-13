@@ -14875,6 +14875,66 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb637451" when-iso="1881-09-08">
+          <eventName n="Theaterpremiere">Premiere von Nora, 8.9.1881</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637451/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/76627#1881-09-08</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633769">Bocklet</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633813">Dannhauser</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633950">Handt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633999">Hofmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634163">Minna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25387">Steinar, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634433">Tyrolt, Ernestine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634458">Walter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634496">Witsch</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb320768" when-iso="1881-09-09">
           <eventName n="Theateraufführung">Aufführung von keine Vorstellung, 9.9.1881</eventName>
           <note type="listorg">
@@ -15106,6 +15166,66 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb637466" when-iso="1881-09-12">
+          <eventName n="Theateraufführung">Aufführung von Nora, 12.9.1881</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/637466/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/76627#1881-09-12</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633769">Bocklet</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633813">Dannhauser</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633950">Handt</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633999">Hofmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634163">Minna</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb42015">Ranzenberg, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb25387">Steinar, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634433">Tyrolt, Ernestine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634458">Walter</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634496">Witsch</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb19">Ronacher</placeName>
+              <location>
+                <geo>48,205139 16,375</geo>
               </location>
             </place>
           </listPlace>

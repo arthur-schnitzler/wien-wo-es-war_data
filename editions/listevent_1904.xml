@@ -290,6 +290,42 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb643890" when-iso="1904-01-03">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 3.1.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643890/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0231.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NFP 14137 (04.01.1904), S. 7 ( Julius Korngold); Die Fackel V/ 152 (16.01.1904), S. 16–19 (Replik Karl Kraus auf Korngold) MThZ XV/9 (Ende Jänner 1904), S. 6f. NmP XIII/2 (23.01.1904), S. 29–31, S. 51f.</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631177">Erntelieder</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb633358">Lieder</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631107">Sonate f-Moll op. 1</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb297552" when-iso="1904-01-04">
           <eventName n="Panoramabesuch">Besuch des Kaiserpanoramas [Wien, Schubertring 4], 4.1.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/297552/</idno>
@@ -901,6 +937,42 @@
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb643910" when-iso="1904-01-12">
+          <eventName n="Konzert">Konzert, Wien, Hotel Continental, 12.1.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643910/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0234.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/3 (06.02.1904), S. 72; NFP 14148 (15.01.1904), S. 9</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633222">»Urworte Orphisch« op. 19 (Ulanowsky, Grube) Gutheil</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631129">Zemlinsky</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631145">Streicher</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb446">Hotel Continental [Wien]</placeName>
+              <location>
+                <geo>48,2129 16,37971</geo>
               </location>
             </place>
           </listPlace>
@@ -3287,6 +3359,33 @@
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb643945" when-iso="1904-02-11">
+          <eventName n="Konzert">Konzert, Wien, Festsaal des Niederösterreichischen Gewerbevereines, 11.2.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643945/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0238.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/5 (05.03.1904), S. 102; MThZ XV/11 (Ende Februar 1904), S. 3</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633380">Lieder opp. 11/3, 17/2, 17/3, 10/4, 14/V</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb633220">Valse impromptu für Klavier op. 6</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb563">Saal des Niederösterreichischen Gewerbevereins</placeName>
+              <location>
+                <geo>48,20185 16,36327</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb464889" when-iso="1904-02-12">
           <eventName n="Theateraufführung">Aufführung von Rose Bernd, 12.2.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/464889/</idno>
@@ -5196,6 +5295,69 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb643959" when-iso="1904-03-06">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 6.3.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643959/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0240.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/9 (30.04.1904), S. 158</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631261">»Gieb mir« op. 10/6</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631267">»Nacht für Nacht« op. 10/8 Marschalk</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631129">Zemlinsky</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631251">Vrieslander</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631209">Pfitzner</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631213">R. Strauss</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631207">O. Naumann</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631159">B. Köhler</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631241">Th. Streicher</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631183">G. Brecher</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631187">H. Bischoff</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb297567" when-iso="1904-03-07">
           <eventName n="Panoramabesuch">Besuch des Kaiserpanoramas [Wien, Schubertring 4], 7.3.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/297567/</idno>
@@ -6179,6 +6341,58 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb639023" when-iso="1904-03-20">
+          <eventName n="Theaterpremiere">Premiere von Wenn wir Toten erwachen, 20.3.1904</eventName>
+          <note type="listorg">
+            <listOrg>
+              <org role="veranstaltet von">
+                <orgName key="pmb36430">Volkstheater</orgName>
+              </org>
+            </listOrg>
+          </note>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639023/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/93749#1904-03-20</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31403">Wenn wir Toten erwachen. Ein dramatischer Epilog</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb4179">Jensen, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2868">Kutschera, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154011">Nemé, Ernestine</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb3335">Petri, Lilli</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26628">Wallentin, Claire</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb26873">Weiss, Theodor</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11670">Herzka, Julius</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb20">Volkstheater</placeName>
+              <location>
+                <geo>48,205142 16,3566</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb465018" when-iso="1904-03-21">
           <eventName n="Theateraufführung">Aufführung von Novella d'Andrea, 21.3.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/465018/</idno>
@@ -6769,6 +6983,29 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb643984" when-iso="1904-03-26">
+          <eventName n="Konzert">Konzert, Wien, Ehrbar-Saal, 26.3.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643984/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0243.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/9 (30.04.1904), S. 158</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633378">Lieder op. 16</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb92224">Ehrbar-Saal</placeName>
+              <location>
+                <geo>48,196913 16,362923</geo>
               </location>
             </place>
           </listPlace>
@@ -7529,6 +7766,34 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb643987" when-iso="1904-04-10">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 10.4.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643987/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0244.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">AMZ XXXI/16 (15.04.1904), S. 298 (Arthur Neisser); NmP XIII/9 (30.04.1904), S. 158; Die Wage VII/15 (14.01.1904), S. 324–327; Die Fackel VI/160 (23.04.1904), S. 19–20; NFP 14234 (11.04.1904), S. 9</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631157">Acherontisches Frösteln</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb47850" when-iso="1904-04-11">
           <eventName n="Private Lesung">Private Lesung Das Schicksal des Freiherrn von Leisenbohg, Ritterlichkeit, 11.4.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/47850/</idno>
@@ -8030,6 +8295,38 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb643991" when-iso="1904-04-14">
+          <eventName n="Konzert">Konzert, Wien, Klub der Österreichischen Eisenbahnbeamten, 14.4.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/643991/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0245.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NFP 14238 (15.04.1904), S. 7</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633372">Lieder Brahms</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631129">Zemlinsky</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb300200">Eisenbahnbeamtenclub</placeName>
+              <location>
+                <geo>48,201886 16,363363</geo>
               </location>
             </place>
           </listPlace>
@@ -8705,6 +9002,63 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
           <listPerson>
             <person role="hat mitwirkend">
               <persName key="pmb630938">Kvapilová, Hana</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb630929">Turnergasse 9</placeName>
+              <location>
+                <geo>48,19069 16,335908</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb639034" when-iso="1904-04-24">
+          <eventName n="Theaterpremiere">Premiere von Nora, 24.4.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639034/</idno>
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/76498#1904-04-24</idno>
+          <listBibl>
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+          </listBibl>
+          <listBibl>
+            <bibl>
+              <title key="pmb31395">Nora oder ein Puppenheim. Schauspiel in drei Akten</title>
+              <note type="relation-type">ist Premiere von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb633829">Dvořák</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633828">Dvorský</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb633948">Halma</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634534">Hezkých, jr.</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb630938">Kvapilová, Hana</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634134">Malých</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634215">Pecená</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634359">Sehnalova</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634375">Smetak jr</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634445">Vácha</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb634437">Vachova jr</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -19271,6 +19625,54 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644053" when-iso="1904-11-24">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 24.11.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644053/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0255.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/21-22 (03.12.1904), S. 350f. (Dr. Max Vancsa); WKM II/46 (1.12.1904), S. 404</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633228">Toccata, Adagio</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631291">Fuge C-Dur</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb77151">Klaviersonate Nr. 30 E-Dur, op. 109</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb80307">Klaviersonate Nr. 2 b-Moll, op. 35</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb632674">Impromptu c-Moll</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb202952">Klaviersonate h-Moll</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb465600" when-iso="1904-11-25">
           <eventName n="Theateraufführung">Aufführung von Maskerade, 25.11.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/465600/</idno>
@@ -19894,6 +20296,42 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644062" when-iso="1904-12-01">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal [, 1.12.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644062/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0256.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/23-24 (24.12.1904), S. 377</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb631931">Streichquartett F-Dur op. 50/5</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb31507">Klaviertrio g-Moll, op. 15</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb30371">Streichquintett C-Dur D 956</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb209349" when-iso="1904-12-02">
           <eventName n="Klavierkonzert">Konzert von Konrad Ansorge, 2.12.1904</eventName>
           <note type="listorg">
@@ -19977,6 +20415,70 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
           </listPlace>
         </event>
+        <event xml:id="pmb644068" when-iso="1904-12-02">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal [, 2.12.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644068/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0257.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/23-24 (24.12.1904), S. 377; AMZ XXXII/1 (06.01.1905), S. 13</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb203296">Klaviersonate B-Dur D 960</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb632686">Moment musical Nr. 2</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb362416">Du bist die Ruh</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb201508">Erlkönig</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb77152">Klaviersonate Nr. 32 c-Moll, op. 111</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb632106">Harmonies du soir</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631595">Nocturne cis-Moll</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb633490">Berceuse</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631621">Polnische Lieder</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb204984">Polonaise As-Dur, op. 53</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
         <event xml:id="pmb465624" when-iso="1904-12-03">
           <eventName n="Theateraufführung">Aufführung von Iphigenie auf Tauris, 3.12.1904</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/465624/</idno>
@@ -20032,6 +20534,54 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
               <placeName role="veranstaltet in" key="pmb15">Oper</placeName>
               <location>
                 <geo>48,203 16,3691</geo>
+              </location>
+            </place>
+          </listPlace>
+        </event>
+        <event xml:id="pmb644081" when-iso="1904-12-03">
+          <eventName n="Konzert">Konzert, Wien, Bösendorfer-Saal, 3.12.1904</eventName>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/644081/</idno>
+          <idno type="URL" subtype="ansorge">https://conrad-ansorge.github.io/ansorge-static/ansorge_e_0258.html</idno>
+          <listBibl>
+            <bibl type="collections" n="83">Conrad Ansorge 1862–1930. Ein Pianist des Fin de siècle</bibl>
+          </listBibl>
+          <note type="references">NmP XIII/23-24 (24.12.1904), S. 377f.</note>
+          <listBibl>
+            <bibl>
+              <title key="pmb633382">Lieder: »Heißt es viel dich bitten« op. 14/II</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631273">»Sieh, mein Kind« op. 14/III und »Waller im Schnee« op. 14/V:1-4</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631277">»Weidenwald« op. 16</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631265">»Meine weissen Ara« op. 14/IV</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb631255">»Aus den Knospen quellen sachte« op. 14/I</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+            <bibl>
+              <title key="pmb633673">Sonate Nr. 2 e-Moll op. 21</title>
+              <note type="relation-type">ist Aufführung von</note>
+            </bibl>
+          </listBibl>
+          <listPerson>
+            <person role="hat mitwirkend">
+              <persName key="pmb28247">Ansorge, Konrad</persName>
+            </person>
+          </listPerson>
+          <listPlace>
+            <place>
+              <placeName role="veranstaltet in" key="pmb4">Bösendorfer-Saal</placeName>
+              <location>
+                <geo>48,209167 16,366111</geo>
               </location>
             </place>
           </listPlace>
