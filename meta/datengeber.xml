@@ -93,24 +93,40 @@
                     <p><ref target="https://www.kraus-vorleser.wienbibliothek.at/der-vorleser" type="URL"
                             >https://www.kraus-vorleser.wienbibliothek.at/der-vorleser</ref></p>
                 </div>
-                                <div type="datengeber" xml:id="anton-kuh_vortraege">
+                <div type="datengeber" xml:id="anton-kuh_vortraege">
                     <head>Anton Kuh: Vorträge in Wien</head>
-                    <p>Eine Zusammenstellung von Walter Schübler.</p>
+                    <p>Eine Zusammenstellung der Vorträge, die <persName>Anton Kuh</persName> in
+                        Wien gehalten hat, von <persName>Walter Schübler</persName>.</p>
                 </div>
-
                 <div type="datengeber" xml:id="kalbeck">
                     <head>Max Kalbeck</head>
                     <p><title>Max Kalbeck: Praktiken des Netzwerkens in Wien um 1900</title></p>
                     <p><ref target="https://www.mdw.ac.at/imi/max-kalbeck/" type="URL"
                             >https://www.mdw.ac.at/imi/max-kalbeck/</ref></p>
                 </div>
-            
-                
+                <div type="datengeber" xml:id="ibsenstage">
+                    <head>IbsenStage – The Ibsen Performance Database</head>
+                    <p xml:lang="en">IbsenStage is a database of all known performances of Ibsen's
+                        plays worldwide. It is a quantitative research tool that contains data on
+                        more than 20,000 productions of Ibsen's plays and provides an accessible
+                        online resource for researching the performances. IbsenStage is continously
+                        updated by the Centre for Ibsen studies at the University of Oslo, and
+                        continues to grow as historical and contemporary data are entered into the
+                        database.</p>
+                    <p><ref target="https://ibsenstage.hf.uio.no/" type="URL"
+                            >https://ibsenstage.hf.uio.no/</ref></p>
+                </div>
+                <div type="datengeber" xml:id="ansorge">
+                    <head>Conrad Ansorge: Ein Pianist des Fin de siècle</head>
+                    <p>Herausgegeben von <persName>Eike Rathgeber</persName>, <persName>Christian
+                            Heitler</persName> und <persName>Manuela Schwartz</persName>, 2025.</p>
+                    <p><ref target="https://conrad-ansorge.github.io/ansorge-static/" type="URL"
+                            >https://conrad-ansorge.github.io/ansorge-static/</ref></p>
+                </div>
             </div>
             <div type="in-vorbereitung">
                 <head>In Vorbereitung</head>
                 <list>
-                    <item xml:id="ansorge">Conrad Ansorge: Ein Pianist des Fin de siècle</item>
                     <item xml:id="schoenberg-ue">Schönberg-Events, <ref
                             target="https://www.schoenberg-ue.at/ue/events/index.html" type="URL"
                             >https://www.schoenberg-ue.at/ue/events/index.html</ref></item>
