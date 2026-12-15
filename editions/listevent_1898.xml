@@ -21521,6 +21521,7 @@
         <event xml:id="pmb630801" when-iso="1898-10-30">
           <eventName n="Private Lesung">Private Lesung von Der Abenteurer und die Sängerin, 30.10.1898</eventName>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630801.html</idno>
           <listBibl>
             <bibl type="collections" n="24">manually created entity</bibl>
           </listBibl>

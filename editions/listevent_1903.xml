@@ -18133,7 +18133,7 @@
           <note type="references">None</note>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Uraufführung von</note>
             </bibl>
             <bibl>
@@ -18147,6 +18147,69 @@
             </person>
             <person role="hat teilnehmend">
               <persName key="pmb10815">Bahr, Hermann</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb2173">Schnitzler, Olga</persName>
+            </person>
+            <person role="hat teilnehmend">
+              <persName key="pmb12701">Schnitzler, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154088">Wanka, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb2249">Korff, Arnold</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+              <persName key="pmb154230">Schulz, Antonie</persName>
             </person>
           </listPerson>
           <listPlace>
@@ -18197,7 +18260,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18301,7 +18364,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18596,7 +18659,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18772,7 +18835,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -18981,7 +19044,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -19252,7 +19315,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -19565,7 +19628,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -19776,7 +19839,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20411,7 +20474,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20515,7 +20578,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>
@@ -20758,7 +20821,7 @@
           </listBibl>
           <listBibl>
             <bibl>
-              <title key="pmb29981">Novella d’Andrea</title>
+              <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
               <note type="relation-type">ist Aufführung von</note>
             </bibl>
           </listBibl>

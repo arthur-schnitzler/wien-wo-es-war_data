@@ -7652,9 +7652,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <placeName role="veranstaltet in" key="pmb634643">Konzerthaus Wien. Schubert-Saal</placeName>
               <location>
-                <geo>48,200771836002 16,377197811369</geo>
+                <geo>48,200837 16,37749</geo>
               </location>
             </place>
           </listPlace>
@@ -9131,9 +9131,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <placeName role="veranstaltet in" key="pmb634643">Konzerthaus Wien. Schubert-Saal</placeName>
               <location>
-                <geo>48,200771836002 16,377197811369</geo>
+                <geo>48,200837 16,37749</geo>
               </location>
             </place>
           </listPlace>
@@ -10020,9 +10020,9 @@
           </listPerson>
           <listPlace>
             <place>
-              <placeName role="veranstaltet in" key="pmb240">Wiener Konzerthaus</placeName>
+              <placeName role="veranstaltet in" key="pmb634643">Konzerthaus Wien. Schubert-Saal</placeName>
               <location>
-                <geo>48,200771836002 16,377197811369</geo>
+                <geo>48,200837 16,37749</geo>
               </location>
             </place>
           </listPlace>

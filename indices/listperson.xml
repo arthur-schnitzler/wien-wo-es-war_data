@@ -42177,6 +42177,16 @@
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb183975.html</idno>
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb183975.html</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1370">teilnehmend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theateraufführung" key="185201" when-iso="1903-12-10">
               <desc n="1370">teilnehmend</desc>
               <label>Aufführung Die elf Scharfrichter, 10.12.1903</label>
@@ -45125,6 +45135,16 @@
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb43248.html</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991125&amp;seite=1#burgtheater-liebelei</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991125&amp;seite=1#burgtheater-liebelei-2</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Geschlossene Aufführung" key="42714" when-iso="1905-05-29">
               <desc n="1256">mitwirkend</desc>
@@ -54285,6 +54305,16 @@
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18990318&amp;seite=1#burgtheater-der-abenteurer-und-die-saengerin-oder-die-geschenke-des</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18990318&amp;seite=1#burgtheater-der-abenteurer-und-die-saengerin</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
           </listEvent>
           <listBibl>
             <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
@@ -57426,12 +57456,6 @@
               <placeName type="pref">Wien</placeName>
               <location>
                 <geo>48,208333 16,373056</geo>
-              </location>
-            </settlement>
-            <settlement key="193398">
-              <placeName type="pref">Rudolfsheim</placeName>
-              <location>
-                <geo>48,1903 16,3289</geo>
               </location>
             </settlement>
           </birth>
@@ -62611,9 +62635,6 @@
             <date when-iso="1864-08-05">1864-08-05</date>
             <settlement key="4162">
               <placeName type="pref">Kazan</placeName>
-            </settlement>
-            <settlement key="49519">
-              <placeName type="pref">Kazan’</placeName>
               <location>
                 <geo>55,78874 49,12214</geo>
               </location>
@@ -64392,12 +64413,6 @@
                 <geo>48,208333 16,373056</geo>
               </location>
             </settlement>
-            <settlement key="50">
-              <placeName type="pref">Wien</placeName>
-              <location>
-                <geo>48,208333 16,373056</geo>
-              </location>
-            </settlement>
           </birth>
           <death>
             <date when-iso="1943-01-01" notAfter-iso="1943-12-31">1943</date>
@@ -65806,12 +65821,9 @@
             <settlement key="4955">
               <placeName type="pref">Médéa</placeName>
             </settlement>
-            <settlement key="4955">
-              <placeName type="pref">Médéa</placeName>
-            </settlement>
           </birth>
           <death>
-            <date when-iso="1926-01-01" notAfter-iso="1926-12-31">1926</date>
+            <date when-iso="1926-12-12">1926-12-12</date>
             <settlement key="182">
               <placeName type="pref">Paris</placeName>
               <location>
@@ -65839,7 +65851,7 @@
             <bibl type="collections" n="122">Spielplan Oper 1850–1945</bibl>
             <bibl type="collections" n="34">Stefan Zweig digital</bibl>
           </listBibl>
-          <note type="references">None </note>
+          <note type="references">None</note>
           <figure>
             <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jean_Richepin.png/250px-Jean_Richepin.png" />
           </figure>
@@ -65940,9 +65952,10 @@
             <forename>John</forename>
             <surname>Brahm</surname>
           </persName>
-          <persName type="person_geburtsname_vorname">Hans Abrahamson</persName>
-          <persName type="namensvariante">Brahm, John</persName>
+          <persName type="person_geburtsname_vorname">Hans Julius</persName>
           <persName type="legacy-name-merge">Brahm, Hans</persName>
+          <persName type="person_namensvariante_vorname">John</persName>
+          <persName type="person_geburtsname_nachname">Abrahamson</persName>
           <birth>
             <date when-iso="1893-08-17">1893-08-17</date>
             <settlement key="506">
@@ -65954,12 +65967,6 @@
           </birth>
           <death>
             <date when-iso="1982-10-12">1982-10-12</date>
-            <settlement key="39634">
-              <placeName type="pref">Malibu</placeName>
-              <location>
-                <geo>34,02584 -118,80481</geo>
-              </location>
-            </settlement>
             <settlement key="39634">
               <placeName type="pref">Malibu</placeName>
               <location>
@@ -66983,6 +66990,16 @@
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016|https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theateraufführung" key="466005" when-iso="1905-03-20">
               <desc n="1256">mitwirkend</desc>
@@ -68848,7 +68865,7 @@
           <birth>
             <date when-iso="1876-05-10">1876-05-10</date>
             <settlement key="61125">
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               <location>
                 <geo>47,90265 20,37329</geo>
               </location>
@@ -78426,6 +78443,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61afdd3ced60fbe1e56b6</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030208&amp;seite=1#burgtheater-gespenster</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb463950</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Konzert" key="45077" when-iso="1905-01-29">
               <desc n="1256">mitwirkend</desc>
@@ -94782,7 +94809,7 @@
           <birth>
             <date when-iso="1903-03-28">1903-03-28</date>
             <settlement key="61125">
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               <location>
                 <geo>47,90265 20,37329</geo>
               </location>
@@ -100843,6 +100870,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61affd3ced60fbe1e6186</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030424&amp;seite=1#burgtheater-die-frau-vom-meere</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theaterpremiere" key="35113" when-iso="1904-12-12">
               <desc n="1256">mitwirkend</desc>
@@ -106933,12 +106970,6 @@
                 <geo>52,52437 13,41053</geo>
               </location>
             </settlement>
-            <settlement key="253956">
-              <placeName type="pref">Ungersche Klinik</placeName>
-              <location>
-                <geo>52,5037 13,3567</geo>
-              </location>
-            </settlement>
           </death>
           <sex value="male" />
           <occupation key="103">Theaterleiter/Theaterleiterin</occupation>
@@ -112876,12 +112907,6 @@
                 <geo>48,208333 16,373056</geo>
               </location>
             </settlement>
-            <settlement key="168">
-              <placeName type="pref">Berlin</placeName>
-              <location>
-                <geo>52,52437 13,41053</geo>
-              </location>
-            </settlement>
           </birth>
           <death>
             <date when-iso="1950-03-15">1950-03-15</date>
@@ -114226,6 +114251,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61aead3ced60fbe1e1106</idno>
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb141446.html</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991201&amp;seite=1#burgtheater-prinz-friedrich-von-homburg-oder-die-schlacht-bei-fehrbellin</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theateraufführung" key="466005" when-iso="1905-03-20">
               <desc n="1256">mitwirkend</desc>
@@ -116717,6 +116752,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66707c43cd334071f75bdadb</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991012&amp;seite=1#burgtheater-die-wildente</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94602#pmb460866</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theateraufführung" key="468108" when-iso="1907-04-30">
               <desc n="1256">mitwirkend</desc>
@@ -120938,6 +120983,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61afdd3ced60fbe1e56b6</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030208&amp;seite=1#burgtheater-gespenster</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb463950</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Arrangierprobe" key="236470" when-iso="1905-09-20">
               <desc n="1256">mitwirkend</desc>
@@ -134587,6 +134642,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61aead3ced60fbe1e1339</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991217&amp;seite=1#burgtheater-der-verschwender</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theateraufführung" key="250365" when-iso="1910-06-25">
               <desc n="1256">mitwirkend</desc>
               <label>Aufführung von Wildente, 25.6.1910</label>
@@ -139739,6 +139804,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61aead3ced60fbe1e1339</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991217&amp;seite=1#burgtheater-der-verschwender</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theaterpremiere" key="63372" when-iso="1904-02-11">
               <desc n="1256">mitwirkend</desc>
               <label>Premiere von Rose Bernd, 11.2.1904</label>
@@ -142776,6 +142851,16 @@
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb182270.html</idno>
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb182270.html</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theateraufführung" key="467166" when-iso="1906-05-29">
               <desc n="1256">mitwirkend</desc>
               <label>Aufführung von Gespenster, 29.5.1906</label>
@@ -145196,12 +145281,6 @@
                 <geo>48,08611 16,24809</geo>
               </location>
             </settlement>
-            <settlement key="145165">
-              <placeName type="pref">Hauptstraße 56 [Hinterbrühl]</placeName>
-              <location>
-                <geo>48,08736 16,24924</geo>
-              </location>
-            </settlement>
           </birth>
           <death>
             <date when-iso="1982-07-12">1982-07-12</date>
@@ -146587,6 +146666,16 @@
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35107/</idno>
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35107.html</idno>
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35107.html</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1370">teilnehmend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theaterpremiere" key="35113" when-iso="1904-12-12">
               <desc n="1370">teilnehmend</desc>
@@ -151701,6 +151790,16 @@
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030424&amp;seite=1#burgtheater-die-frau-vom-meere</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theaterpremiere" key="63372" when-iso="1904-02-11">
               <desc n="1256">mitwirkend</desc>
               <label>Premiere von Rose Bernd, 11.2.1904</label>
@@ -152310,6 +152409,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61affd3ced60fbe1e6186</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19030424&amp;seite=1#burgtheater-die-frau-vom-meere</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theaterpremiere" key="35113" when-iso="1904-12-12">
               <desc n="1256">mitwirkend</desc>
@@ -157362,6 +157471,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61aead3ced60fbe1e1339</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991217&amp;seite=1#burgtheater-der-verschwender</idno>
             </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theateraufführung" key="250365" when-iso="1910-06-25">
               <desc n="1256">mitwirkend</desc>
               <label>Aufführung von Wildente, 25.6.1910</label>
@@ -160613,6 +160732,16 @@
               <label>Aufführung von John Gabriel Borkman, 15.5.1903</label>
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638976/</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79203#1903-05-15</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theateraufführung" key="468108" when-iso="1907-04-30">
               <desc n="1256">mitwirkend</desc>
@@ -166743,9 +166872,6 @@
           <persName type="legacy-name-merge">Decarli, Bruno</persName>
           <birth>
             <date when-iso="1877-01-01">1877</date>
-            <settlement key="15260">
-              <placeName type="pref">Twerton</placeName>
-            </settlement>
             <settlement key="866">
               <placeName type="pref">Dresden</placeName>
               <location>
@@ -171465,6 +171591,16 @@
               <label>Aufführung von John Gabriel Borkman, 15.5.1903</label>
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/638976/</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79203#1903-05-15</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
             <event n="Theateraufführung" key="467346" when-iso="1906-09-27">
               <desc n="1256">mitwirkend</desc>
@@ -190139,6 +190275,9 @@
             <date when-iso="1841-05-20">1841-05-20</date>
             <settlement key="4870">
               <placeName type="pref">Bordeaux</placeName>
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
             </settlement>
           </birth>
           <death>
@@ -196237,6 +196376,9 @@
             <date when-iso="1849-05-20">1849-05-20</date>
             <settlement key="4870">
               <placeName type="pref">Bordeaux</placeName>
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
             </settlement>
           </birth>
           <death>
@@ -200647,8 +200789,8 @@
           <persName type="legacy-name-merge">Schaljapin (Šaljapin), Fjodor Ivanovič</persName>
           <birth>
             <date when-iso="1873-02-13">1873-02-13</date>
-            <settlement key="49519">
-              <placeName type="pref">Kazan’</placeName>
+            <settlement key="4162">
+              <placeName type="pref">Kazan</placeName>
               <location>
                 <geo>55,78874 49,12214</geo>
               </location>
@@ -204282,6 +204424,9 @@
             <date when-iso="1891-10-04">1891-10-04</date>
             <settlement key="4870">
               <placeName type="pref">Bordeaux</placeName>
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
             </settlement>
           </birth>
           <sex value="male" />
@@ -207971,6 +208116,9 @@
           <listBibl>
             <bibl type="collections" n="22">No german Wikipedia-Site found</bibl>
           </listBibl>
+          <figure>
+            <graphic url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bust_to_Yuri_Tarich.JPG/250px-Bust_to_Yuri_Tarich.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" />
+          </figure>
         </person>
         <person xml:id="pmb25879">
           <persName>
@@ -209083,7 +209231,7 @@
           <birth>
             <date when-iso="1878-08-19">1878-08-19</date>
             <settlement key="61125">
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               <location>
                 <geo>47,90265 20,37329</geo>
               </location>
@@ -238094,21 +238242,36 @@
             <forename>Ferdinand</forename>
             <surname>Kracher</surname>
           </persName>
+          <persName type="legacy-name-merge">Kracher, Ferdinand</persName>
           <birth>
             <date when-iso="1846-10-13">1846-10-13</date>
+            <settlement key="50">
+              <placeName type="pref">Wien</placeName>
+              <location>
+                <geo>48,208333 16,373056</geo>
+              </location>
+            </settlement>
           </birth>
           <death>
-            <date when-iso="1916-01-01" notAfter-iso="1916-12-31">1916</date>
+            <date when-iso="1916-04-10">1916-04-10</date>
+            <settlement key="50">
+              <placeName type="pref">Wien</placeName>
+              <location>
+                <geo>48,208333 16,373056</geo>
+              </location>
+            </settlement>
           </death>
           <sex value="male" />
           <occupation key="105">Schauspieler/Schauspielerin</occupation>
           <occupation key="727">Dramatiker/Dramatikerin</occupation>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/113851/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154240/</idno>
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/116354593</idno>
           <idno type="URL" subtype="fackel">https://fackel.oeaw.ac.at/?p=fackelp43218</idno>
           <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q21033423</idno>
           <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Ferdinand_Kracher</idno>
           <idno type="URL" subtype="oebl">https://doi.org/10.1553/0x00282407</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154240.html</idno>
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb113851.html</idno>
           <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/6504166ba47588ad6024ab16</idno>
           <idno type="URL" subtype="oebl">https://doi.org/10.1553/0X00282407</idno>
@@ -238377,6 +238540,16 @@
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66707c43cd334071f75bdadb</idno>
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991012&amp;seite=1#burgtheater-die-wildente</idno>
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94602#pmb460866</idno>
+            </event>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
             </event>
           </listEvent>
           <listBibl>
@@ -250150,8 +250323,8 @@
           </persName>
           <birth>
             <date when-iso="1905-12-16">1905-12-16</date>
-            <settlement key="115225">
-              <placeName type="pref">Louisville (Kentucky)</placeName>
+            <settlement key="48493">
+              <placeName type="pref">Louisville</placeName>
               <location>
                 <geo>38,25424 -85,75941</geo>
               </location>
@@ -281406,6 +281579,57 @@
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
           </listBibl>
         </person>
+        <person xml:id="pmb154088">
+          <persName>
+            <forename>Otto</forename>
+            <surname>Wanka</surname>
+          </persName>
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          <birth>
+            <date when-iso="1879-01-10">1879-01-10</date>
+            <settlement key="652">
+              <placeName type="pref">Prag</placeName>
+              <location>
+                <geo>50,08333 14,46667</geo>
+              </location>
+            </settlement>
+          </birth>
+          <sex value="male" />
+          <occupation key="105">Schauspieler/Schauspielerin</occupation>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154088/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154090/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154094/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154100/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/178104/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/308875/</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154088.html</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154090.html</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154094.html</idno>
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154100.html</idno>
+          <idno type="URL" subtype="fackel">https://fackel.oeaw.ac.at/?p=fackelp55254</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/117137693</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/6504166ba47588ad6024b175</idno>
+          <listEvent>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
+          </listEvent>
+          <listBibl>
+            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+          </listBibl>
+        </person>
         <person xml:id="pmb154103">
           <persName>
             <forename>Benno</forename>
@@ -281586,12 +281810,29 @@
             <forename>Antonie</forename>
             <surname>Schulz</surname>
           </persName>
+          <persName type="legacy-name-merge">Schulz, Antonie</persName>
+          <death>
+            <date when-iso="1920-01-01" notAfter-iso="1920-12-31">1920</date>
+          </death>
           <sex value="female" />
           <occupation key="105">Schauspieler/Schauspielerin</occupation>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154230/</idno>
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/308663/</idno>
           <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154230.html</idno>
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/1140534181</idno>
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/6504166ba47588ad6024af99</idno>
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/433043</idno>
           <listEvent>
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              <desc n="1256">mitwirkend</desc>
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+            </event>
             <event n="Theateraufführung" key="467346" when-iso="1906-09-27">
               <desc n="1256">mitwirkend</desc>
               <label>Aufführung von Ein Puppenheim (= Nora), 27.9.1906</label>
@@ -281674,8 +281915,10 @@
             </event>
           </listEvent>
           <listBibl>
+            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
             <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             <bibl type="collections" n="24">manually created entity</bibl>
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
           </listBibl>
         </person>
         <person xml:id="pmb154232">
@@ -304730,10 +304973,10 @@
           </persName>
           <birth>
             <date when-iso="1817-09-03">1817-09-03</date>
-            <settlement key="43823">
+            <settlement key="4870">
               <placeName type="pref">Bordeaux</placeName>
               <location>
-                <geo>44,84044 0,5805</geo>
+                <geo>44,84044 -0,5805</geo>
               </location>
             </settlement>
           </birth>

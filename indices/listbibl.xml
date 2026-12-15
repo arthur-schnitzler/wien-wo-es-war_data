@@ -1284,7 +1284,7 @@
           <note type="work_kind">Mehraktiges Drama</note>
         </bibl>
         <bibl xml:id="pmb29981">
-          <title type="main">Novella d’Andrea</title>
+          <title type="main">Novella d’Andrea. Schauspiel in vier Akten</title>
           <title type="legacy-name-merge">Novella d'Andrea</title>
           <title type="legacy-name-merge">Novella d’Andrea</title>
           <author key="pmb11391" role="hat-geschaffen">Fulda, Ludwig</author>
@@ -1298,8 +1298,10 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29981.html</idno>
           <idno type="URL" subtype="tmp-burgtheater">bt_work_75048265c7</idno>
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29981.html</idno>
+          <note type="collections">
+            <bibl type="collections" n="24">manually created entity</bibl>
+          </note>
           <note type="work_kind">Mehraktiges Drama</note>
-          <note type="references"> </note>
         </bibl>
         <bibl xml:id="pmb29983">
           <title type="main">Der Meister. Komödie in drei Akten</title>
@@ -10819,7 +10821,7 @@ https://babel.hathitrust.org/cgi/pt?id=uva.x001064963;view=1up;seq=181</note>
           <idno type="URL" subtype="legalkraus">https://www.kraus.wienbibliothek.at/legalkraus/pmb51907.html</idno>
           <idno type="URL" subtype="semantickraus">https://sk.acdh.oeaw.ac.at/pmb51907</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60515,7 +60517,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634569/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60524,7 +60526,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634571/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60533,7 +60535,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634573/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60542,7 +60544,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634575/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60551,7 +60553,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634577/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60560,7 +60562,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634579/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60569,7 +60571,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634583/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60578,7 +60580,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634585/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60587,7 +60589,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634587/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60596,7 +60598,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634589/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60605,7 +60607,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634591/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60614,7 +60616,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634593/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60623,7 +60625,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634595/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60632,7 +60634,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634597/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60641,7 +60643,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634599/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60650,7 +60652,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634601/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60659,7 +60661,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634603/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60668,7 +60670,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634605/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
@@ -60677,7 +60679,7 @@ Deutscher Bühnenschriftsteller 1918. (81 S.)</note>
           <author key="pmb8363" role="hat-geschaffen">Kuh, Anton</author>
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/634607/</idno>
           <note type="collections">
-            <bibl type="collections" n="125">Anton Kuh: Vorträge in Wien</bibl>
+            <bibl type="collections" n="125">Vorträge von Anton Kuh in Wien</bibl>
           </note>
           <note type="work_kind">Vortrag</note>
         </bibl>
